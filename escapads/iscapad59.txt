@@ -1,0 +1,427 @@
+
+
+  ============================================================================
+  ISCApad number 59  April 8th, 2003  
+  ============================================================================
+                          
+  Dear ISCA members,
+   
+  The regular date of issue is the first week of each
+  month.  Do not forget to send the information you want to display
+  for the members in time to be included (last week of each month).  
+  Next issue will exceptionlly appear in the second week of May.
+  
+     
+  TABLE OF CONTENTS
+  =================
+  *ISCA News
+
+  *COurses, internships, data bases, softwares
+
+  *Job openings 
+   
+  *Journals and Books
+  
+  *Future ISCA Tutorial and Research Workshops (ITRW)
+
+  *Future ISCA supported events
+   
+  *Future Speech Science and technology events 
+ 
+  =============================================================================
+  ISCA NEWS
+  =========
+   
+   -New Membership Scheme in 2003. See in ISCAPad 57 or on ISCA
+    Web.(http://www.isca-speech.org)
+
+   - ISCApad publishes now a list of accepted papers for publication in 
+   Speech Communication. These papers can be also viewed on the website of
+   ScienceDirect (http://www.sciencedirect.com) if your institution has
+   subscribed to Speech Communication. 
+   
+   -ISCA Grants are available for students attending meetings. Even if 
+   no information on the  grants is advertised on the conference
+   announcement,students may apply. 
+   For more information: http://www.isca-speech.org
+
+==============================================================================
+ COURSES, DATABASES, SOFTWARES
+ =============================
+   -Information on on-going theses could be very useful for 
+    thesis  supervizors, researchers as well as PhD students.
+    A list of speech theses is available at http://HLTheses.elsnet.org
+
+  
+=============================================================================
+  JOB OPENINGS 
+  =============
+  *     RESEARCH POSITION IN SPEECH PROCESSING AND DIALOGUE SYSTEMS AT
+                 UNIVERSIDAD DE CHILE, SANTIAGO, CHILE.
+
+A three-year position as a post-doc with particular emphasis on research
+and prototype development is available at the Speech Processing and
+Transmission Lab (LPTV û Laboratorio de Procesamiento y Transmisin de
+Voz, http://www.die.uchile.cl/LPTV/) at Dept. Electrical Engineering,
+Faculty of Physical and Mathematical Sciences
+(http://ingenieria.uchile.cl/) Universidad de Chile, Santiago, Chile.
+
+The successful candidate will join LPTV team composed of one professor,
+3 research associates and research students  to carry out research and
+prototype development of speech technology (speech recognition, TTS,
+speaker verification and speech analysis), and dialogue systems in the
+framework of academic  and  applied  research projects in collaboration
+with local companies and international universities.  Other Faculty
+members also collaborate with LPTV. The successful candidate should also
+have recently completed his/her Ph.D. and be the author/co-author of
+peer-review journal papers in order to apply for the post-doc grant
+funded by  Fondecyt-Chile (http://www.fondecyt.cl/POSTDOCTORADOS.htm).
+Knowledge of Spanish is a plus, although it is not a requirement.
+
+Chile is probably the most stable country in Latin America and is
+certainly an interesting ôhead-quarterö to visit other countries in the
+region. The climate in Santiago is Mediterranean-like, cold (0-10 C¦)
+and rainy in the winter, and sunny (28-34 C¦) and dry in the summer.
+Santiago is one or
+two hours by car from sky resorts (winter) in the Andes and from the
+coast in the Pacific Ocean (summer).
+
+For more information, please contact by phone or email:
+
+Prof. N?stor Becerra Yoma
+Electrical Engineering Department , University of   Chile
+Av. Tupper  2007, Casilla 412-3 (Of. 509)
+Santiago-CHILE
+
+Tel:+56 2 678 4205
+Fax:+56 2 695 3881
+E-mail:nestor.becerra@die.uchile.cl
+http://www.die.uchile.cl/LPTV/
+http://www.die.uchile.cl/Teleco_frames.html
+___________________________________________________________________________
+*    The Artificial Intelligence and Information Analysis (AIIA) Laboratory
+      at the Department of Informatics, Aristotle University of Thessaloniki,
+                  Greece (Director Prof. Ioannis Pitas) 
+
+invites applications from nationals of European Union Member States (Greek nationals 
+are not eligible) or Associated States or any other State that have resided in the 
+European Union for the last five years prior to the appointment for the following 
+vacant research positions:
+
+                   *Postdoctoral researcher(s)
+                   *Predoctoral researcher(s). 
+
+The applicant can preferably work towards a PhD degree during his/her appointment 
+period.The minimal appointment period is one (1) year.
+
+Associated States at the date of this posting are:
+ Bulgaria, Republic of Cyprus, Czech Republic, Estonia, Hungary, Latvia,
+Lithuania, Poland, Romania, Slovakia, Slovenia, Iceland, Liechtenstein, 
+Norway, Israel.
+
+The applicants will work in the following topics:
+   *Still image analysis and segmentation
+   *Video parsing, segmentation and representation
+   *Mixed media analysis (image-audio-visual)
+
+Experience in related topics is highly desirable, especially for Post Doc applicants.
+
+The positions are financed by the European Union Research and Training
+Network (RTN) "Models for Unified Multimedia Information Retrieval''
+(MOUMIR). A very good knowledge of English is highly desirable.
+
+Prospective applicants should forward their resume (CV) and recommendation letters 
+by fax to:
+
+Prof. Ioannis Pitas
+Department of Informatics
+Aristotle University of Thessaloniki
+Thessaloniki 54006, Box 451
+GREECE
+Fax: +30-31-996304
+
+
+or contact Dr. Marios Gavrielides at=20
+<mailto:mgavriel@csd.auth.gr> mgavriel@csd.auth.gr
+
+===========================================================================
+  JOURNALS and BOOKS
+ ===================
+  -Papers accepted for future publication in Speech Communication.
+   Full text available on http://www.sciencedirect.com for Speech 
+   Communication subscribers and subscribing institutions. Click 
+   on Publications, then on Speech Communication and on Articles in press.
+   The list of papers in press appear and a .pdf file for each paper is
+   available.
+
+  1.   Speaker identification by combining multiple classifiers using 
+       DempsterûShafer theory of evidence, In Press, Uncorrected Proof, 
+       Available online 19 March 2003
+       Hakan Altn?ay and M?beccel Demirekler
+
+  2.   Hidden-articulator Markov models for speech recognition, In Press, 
+       Uncorrected Proof, Available online 18 March 2003
+       Matthew Richardson, Jeff Bilmes and Chris Diorio
+  3.   Sub-band based text-dependent speaker verification, In Press, 
+       Uncorrected Proof, Available online 11 March 2003
+       P. Sivakumaran, Aladdin M. Ariyaeeinia and M. J. Loomes
+                      
+==============================================================================
+ FUTURE INTERSPEECH CONFERENCES
+================================
+ -Eurospeech 2003, Geneva, Switzerland,  PAPER SUBMISSION DEADLINE  MARCH 28th 2003
+  Sept 1-4, 2003,   http://www.eurospeech2003.org
+  (see ISCApad55)
+
+ -ICSLP-2004 , Jeju, KOREA, OCTOBER 5-9, 2004
+------------------------------------------------------------------------------
+
+ FUTURE ISCA TUTORIAL AND RESEARCH WORKHOPS (ITRW) 
+==================================================
+  
+  Publication policy:
+  Hereunder, you will find very short announcements of future events. The
+  full call for participation appears in attached files ext#.doc or ext#.pdf
+  only once  and 
+  later referred to a previous issue of ISCApad.
+  See also our Web pages (http://www.isca-speech.org) on conferences and
+  workshops.
+
+                                     
+  -ISCA and IEEE Workshop on Spontaneous Speech Processing 
+   and Recognition,
+   Tokyo, April 14th-16th ,2003 
+   (after ICASSP 2003 in Hong Kong). 
+   http://www.crl.go.jp/pub/orc-speech/sspr03.html (see ISCApad58) 
+   
+  - First ITRW on AUDITORY QUALITY OF SYSTEMS
+   Akademie Mont-Cenis, Germany, 23-25 April 2003
+   Contact person: Ute Jekosch
+   Institute of Communication Acoustics
+   Ruhr-University Bochum
+   D-44780 Bochum, Germany
+   Email:  jekosch@ika.ruhr-uni-bochum.de
+   Phone:  +49 234 322 2495
+   Fax:    +49 234 321 4165
+   Web:    http://www.ruhr-uni-bochum.de/ika/
+
+  
+  - ITRW NOLISP 03, Le Croisic, France, May 20-23rd , 2003
+    Non Linear Speech Processing
+    Contact: nolisp03@irisa.fr (see ISCApad 53)
+    http://www.irisa.fr/nolisp03
+
+  - ISCA Tutorial and Research Workshop on                   
+    VOICE QUALITY: FUNCTIONS, ANALYSIS AND SYNTHESIS
+    University of Geneva, 27-29 August 2003 
+    (week before EUROSPEECH03) 
+    Organizer:  Christophe d'Alessandro 
+    LIMSI-CNRS
+    Christophe.D'Alessandro@limsi.fr
+    http://www.limsi.fr (see ISCApad58)
+
+
+  -ISCA Tutorial and Research Workshop on Error Handling in Spoken 
+   Dialogue Systems,  August 28-31, 2003
+   Location: Hotel Roc et Neige
+   http://www.cm.be/images/intersoc/Chateau/chateaug.htm
+   Chateau-d'Oex-Vaud, Switzerland
+   http://www.skiswitzerland.com/chateau/chateau.htm
+   Workshop website: http://www.speech.kth.se/error/
+   (see ISCApad52)
+
+
+ - ISCA Tutorial and Research Workshop on Audio Visual Speech Processing   
+   September 4-7, 2003,  St Jorioz France.
+   http://www.icp.inpg.fr/AVSP03/
+
+           
+ - DiSS03 Disfluency in Spontaneous Speech, Gotenburg University, 
+  September 2003 (to be convenient for participants to Eurospeech  2003 
+  in Geneva). (see ISCApad52) 
+
+ - 2004: A Speaker Odyssey, http://www.odyssey04.org/
+   UPMadrid  31May/4June 2004
+
+  
+===========================================================================
+FUTURE ISCA SUPPORTED EVENTS
+============================
+    
+-   HLT-NAACL 2003 (Human Language Technology/North American 
+    Association for Computational Linguistics)
+    CALL FOR PAPERS, TUTORIALS and WORKSHOPS:deadline December 30, 2002
+    http://www.hlt-naacl03.org
+    May 27-June 1, 2003
+    Edmonton, Canada  (see ISCApad52)
+
+-  4th SIGdial Workshop on Discourse and Dialogue
+   Sapporo, July 5 and 6, 2003
+   (immediately preceding the 41st annual meeting of the ACL)
+   Workshop website: http://www.speech.cs.cmu.edu/sigdial2003/ 
+   Sigdial website: http://www.sigdial.org/
+   ACL website: http://www.ec-inc.co.jp/ACL2003/
+   (see ISCApad 56)
+
+-  TSD 2003 International Conference on Text Speech and Dialogue,
+    September 8 - 11, 2003 (right after Eurospeech 2003)
+    Hotel Gomel, ½esk? Bud?jovice,Czech Republic 
+    http://www.kiv.zcu.cz/events/tsd2003/
+    Contact person: Ms. Helena Benesova
+    University of West Bohemia in Pilsen
+    Faculty of Applied Sciences
+    Department of Computer Science
+    Univerzitni 8 
+    CZ - 306 14 PLZEN Czech Republic 
+    Tel: (+420 19) 7491 212, 27 62 50 
+    Fax: (+420 19) 7491 213  (see ISCApad55)
+
+-   SPEECH AND COMPUTER (SPECOM-2003)
+    27-29 October 2003, Moscow, Russia
+    e-mail: specom2003@linguanet.ru, potapova@linguanet.ru
+    (see attached files)
+
+-  MAVEBA 2003, 
+   3rd International Workshop on Models and Analysis of Vocal
+    Emissions for Biomedical Applications
+    December 10-12, 2003, Firenze, Italy
+    http://www.maveba.org (see ISCApad54)
+
+-   Multimodal User Authentication, 
+    Santa Barbara, California, USA. 
+    December 11-12, 03
+    http://mmua.cs.ucsb.edu/
+
+
+-   Speech Prosody 2004, 
+    the second International Conference on Prosody
+    Date: March 23 (Tuesday) to 26 (Friday), 2004
+    Venue: Nara New Convention Center, Nara, Japan
+    Contact person: Keikichi HIROSE
+    e-mail: pro-office@gavo.t.u-tokyo.ac.jp
+    Web: http://www.gavo.t.u-tokyo.ac.jp/sp2004/
+    (see ISCApad 56))
+
+
+=============================================================================
+
+FUTURE SPEECH SCIENCE AND TECHNOLOGY EVENTS
+===========================================
+  
+  - EACL 2003 in Budapest, April 12-17, 2003
+    Main conference: http://www.conferences.hu/EACL03/
+    Workshops:       http://www.elsnet.org/workshops
+    (see ISCApad 54)
+  
+  - UK Speech Meeting Announcement and Call for Abstracts
+    One Day Meeting for Young Speech Researchers 
+    Thursday 24th April 2003
+    University College London 
+    www.sys.uea.ac.uk/people/sjc/one-day-meeting/ 
+    (see ISCApad57)
+
+  - sOc'2003 (smart objects conference)
+    Grenoble - France, May 15-17 2003
+    Workshop website: http://www.grenoble-soc.org/
+
+  - The Speech Technology for Linguistics/Linguistics 
+    for Speech  Technology (STL 03) conference 
+    May 17-18, 2003 at the University of Joensuu (Finland).
+    Contact: Stefan Werner
+    stl03@joensuu.fi 
+    (see ISCApad 56)
+
+  - HLT/NAACL 2003 Student Workshop
+    Edmonton, Alberta, Canada
+    Note: The exact dates of the Workshop have not been firmly
+    established yet. It may take place any time between May 27 
+    and June 1, 2003.
+    http://www.cs.cornell.edu/~ebreck/hlt-naacl03-student
+    (see attached documents)
+
+  - Phonetics and Phonology in Iberia (PAPI 2003)
+    June 11-12, 2003
+    Faculdade de Letras  University of Lisbon
+    Contact: PAPI2003@mail.telepac.pt
+    http://fl.ul.pt/eventos/PAPI
+    (see ISCApad57)
+
+  - PROPOR'2003
+    6th Workshop on Computacional Processing of the 
+    Portuguese Language - Written and Spoken
+    Universidade do Algarve-FCHS, Faro, Portugal
+    June 26-27, 2003
+    http://www.ualg.pt/propor 
+
+  - SPEECH DYNAMICS BY EAR, EYE, MOUTH AND MACHINE
+    An Interdisciplinary Workshop
+    Kyoto, Japan
+    June 27, 2003
+    For further information:
+    IEICE Workshop Secretariat
+    Professor Takayuki Arai
+    Department of Electrical and Electronics Engineering
+    Sophia University
+    arai@hoffman.cc.sophia.ac.jp
+    Workshop Web Site: http://www.ieice.or.jp/iss/sp/jpn/sp-200306workshop.htm
+    (see ISCApad57)
+
+
+   -XVII International Congress of Linguists,  
+    24-29 July 2003
+    Prague, Czeck Republic.
+    http://www.cil17.org
+
+  -15th ICPhS 2003, Barcelona, 3-9 August 2003
+    http://shylock.uab.es/icphs/
+    Submission deadline: September 15,2002   (see ISCApad49)
+
+  -Summer Workshop on Language Engineering, July 14-August 22,2003
+    The Johns Hopkins University Baltimore
+    (see ISCApad52)
+
+  -2003 International Conference on Natural Language Processing 
+   and Knowledge Engineering Oct 26-29, 2003
+   Beijing China
+   Submisson deadline June 30, 2003
+   http://www.cie-china.org/nlpke2003
+   http://www.caaai.org.cn
+
+   -Fifth International Conference on Multimodal Interfaces (ICMI-PUI'03)
+    Vancouver, BC, Canada
+    November 5-7th, 2003
+    Submission deadline: April 21st
+    CFP and further information available at: http://icmi.cs.ucsb.edu
+    Conference Chair: Sharon Oviatt
+    (see ISCAPad57)
+
+  - 3 rd IJCAI Workshop on KNOWLEDGE AND REASONING 
+    IN PRACTICAL DIALOGUE SYSTEMS
+    August 10, 2003
+    Acapulco, Mexico
+    http://www.ida.liu.se/~nlplab/ijcai-ws-03/
+    (see attached documents)
+
+  - 6th NWCL International Conference PROSODY AND PRAGMATICS
+    University of Central Lancashire (Preston)
+    14 - 16 November 2003
+    Organized by Anne Wichmann (University of Central Lancashire) &
+    Diane Blakemore (University of Salford) (see attached files)
+    http://www.nwcl.salford.ac.uk 
+
+  - Preliminary Announcement - ASRU2003
+    IEEE Workshop on Automatic Speech Recognition and Understanding
+    St. Thomas, U.S. Virgin Islands.
+    December 2003
+    CO-chairs: Jeff Bilmes,<bilmes@u.washington.edu>, University of Washington
+               Bill Byrne, <byrne@jhu.edu>,  Johns Hopkins University
+
+
+   -----------------------------------------------------------------------------
+
+  
+  
+
+
+
+

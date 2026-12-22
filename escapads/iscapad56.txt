@@ -1,0 +1,357 @@
+  ============================================================================
+  ISCApad number 56  January 10th, 2003  
+  ============================================================================
+                         HAPPY NEW YEAR.
+  
+  Dear ISCA members,
+   
+  The regular date of issue is the first week of each
+  month.  Do not forget to send the information you want to display
+  for the members in time to be included (last week of each month).  
+  Next issue will appear in the first week of February 2003.
+  
+     
+  TABLE OF CONTENTS
+  =================
+  *ISCA News
+
+  *Job openings 
+   
+  *Journals and Books
+  
+  *Future ISCA Tutorial and Research Workshops (ITRW)
+
+  *Future ISCA supported events
+   
+  *Future Speech Science and technology events 
+ 
+  =============================================================================
+  ISCA NEWS
+  =========
+
+   -Information on on-going theses could be very useful for thesis supervizors, 
+   researchers as well as PhD students.A list of speech theses is available at 
+   http://HLTheses.elsnet.org
+
+  - ISCApad publish now a list of accepted papers for publication in 
+   Speech Communication. These papers can be viewed on the website of
+   ScienceDirect (http://www.sciencedirect.com) if your institution has
+   subscribed to Speech Communication. 
+  
+  -Microsoft, AT&T and KTH Offer Speech Analysis Library For Free via
+   Web  Download.
+   Goal is to Provide Tools for Research in Speech Recognition, Analysis 
+   and Synthesis (see ISCApad53)
+ 
+
+  -ISCA Grants are available for students attending meetings. Even if 
+   no information on the 
+   grants is advertised on the conference announcement, students may apply. 
+   For more information: http://www.isca-speech.org
+
+
+  =============================================================================
+  JOB OPENINGS 
+  =============
+Advertisement
+2nd Chair in Auditory Research at MARCS Auditory Laboratories, Sydney, Australia
+MARCS Auditory Laboratories, University of Western Sydney (UWS), Sydney, Australia is 
+calling for applications for the position of Chair in Auditory Research. Applicants must have 
+an outstanding track record in an area or areas of auditory research, e.g., speech perception, 
+language development, auditory-visual speech processing, speech science (including ASR 
+and synthesis), signal processing, music technology, music perception/production, 
+mathematical modelling, hearing/hearing impairment, auditory physiology, or related areas. 
+Applicants must have a distinctly laboratory-based approach to research, and the ability to 
+work in a cross-disciplinary environment. This is a research-only position with primary 
+emphases on grant-winning, higher degree research (HDR) student (Masters & PhD) 
+supervision, and publications. There are no prescribed undergraduate teaching, or 
+administrative duties. 
+
+MARCS is a University Research Centre under the direction of Professor Denis Burnham, 
+situated within the College of Arts, Education, and Social Sciences at the University of 
+Western Sydney (UWS), Bankstown Campus (see <http://www.uws.edu.au/marcs/> for details). 
+It has close ties with the UWS School of Psychology, and with UWS Centre for Advanced 
+Systems Engineering. MARCS enjoys strong national and international collaborations with 
+universities, research institutes, and industry. MARCS has internal funding and support 
+from UWS and the College of Arts, Education, and Social Sciences, and numerous external 
+grants in various areas of auditory research from government and independent agencies 
+within and outside Australia. MARCS has state of the art laboratory and HDR student facilities, 
+extensive research staff (Adjunct Fellows, Postdocs, Research Assistants), a lively bunch of 
+HDR students, and support staff (Laboratory Manager, Business Manager, shared 
+Commercialisation Manager, Software Engineer, Administrative Assistant). MARCS is a 
+vibrant laboratory, with a strong research trajectory. The successful applicant will be a 
+productive researcher of international standing who will significantly contribute to this
+ trajectory. 
+
+The position is available now, and applications close February 28, 2003. The position a 
+continuing one and the salary AUD $106,478 pa. Interested applicants may contact 
+Professor Denis Burnham, d.burnham@uws.edu.au <mailto:d.burnham@uws.edu.au> 
+in the first instance to discuss the position and their application. 
+
+
+=============================================================================
+  JOURNALS and BOOKS
+ ===================
+
+  _  Call for Papers
+               International Journal of Speech Technology
+           Special Issue on Chinese Spoken Language Technology
+           (see ISCApad 53)
+
+ -------------------------------------------------------------------------
+   
+ -Papers accepted for future publication in Speech Communication.
+   Full text available on http://www.sciencedirect.com for Speech 
+   Communication subscribers and subscribing institutions. Click 
+   on Publications and then on Speech Communication. The list of 
+   Papers in press appear and a .pdf file for each paper is available.
+
+  1. How to find trouble in communication, In Press, Corrected Proof, 
+     Available online 6 January 2003
+     A. Batliner, K. Fischer, R. Huber, J. Spilker and E. Nöth
+       
+  2. A corpus-based speech synthesis system with emotion, In Press, 
+     Corrected Proof, Available online 6 January 2003
+     Akemi Iida, Nick Campbell, Fumito Higuchi and Michiaki Yasumura
+        
+  3. Emotions, speech and the ASR framework, In Press, Corrected Proof,
+     Available online 19 December 2002
+     Louis ten Bosch
+
+  4. Flow of information in the spoken word recognition system, In Press,
+     Corrected Proof, Available online 19 December 2002
+     James M. McQueen, Anne Cutler and Dennis Norris
+       
+  5  Affective encoding in the speech signal and in event-related brain
+     potentials, In Press, Corrected Proof, Available online 19 December 2002
+     Kai Alter, Erhard Rank, Sonja A. Kotz, Ulrike Toepel, Mireille Besson,
+     Annett Schirmer and Angela D. Friederici
+       
+  6. Evaluation of an auditory masked threshold noise suppression algorithm
+     in normal-hearing and hearing-impaired listeners, In Press, Uncorrected 
+     Proof, Available online 19 December 2002
+     Kathryn Hoberg Arehart, John H. L. Hansen, Stephen Gallant and 
+     Laura Kalstein
+      
+  7. Changes in syllable magnitude and timing due to repeated correction, 
+     In Press, Corrected Proof, Available online 19 December 2002
+     Caroline Menezes, Bryan Pardo, Donna Erickson and Osamu Fujimura
+        
+  8. Modeling drivers' speech under stress, In Press, Corrected Proof, 
+     Available online 17 December 2002
+     Raul Fernandez and Rosalind W. Picard
+        
+  9. Emotional speech: Towards a new generation of databases, In Press,
+     Corrected Proof, Available online 17 December 2002
+     Ellen Douglas-Cowie, Nick Campbell, Roddy Cowie and Peter Roach
+        
+  10. Describing the emotional states that are expressed in speech, In Press,
+      Corrected Proof, Available online 17 December 2002
+      Roddy Cowie and Randolph R. Cornelius
+                  
+                      
+==============================================================================
+ FUTURE INTERSPEECH CONFERENCES
+================================
+ -Eurospeech 2003, Geneva, Switzerland,
+  Sept 1-4, 2003,   http://www.eurospeech2003.org
+  (see ISCApad55)
+
+ -ICSLP-2004 , Jeju, KOREA, OCTOBER 5-9, 2004
+------------------------------------------------------------------------------
+
+ FUTURE ISCA TUTORIAL AND RESEARCH WORKHOPS (ITRW) 
+==================================================
+  
+  Publication policy:
+  Hereunder, you will find very short announcements of future events. The
+  full call for participation appears in attached files ext#.doc or ext#.pdf
+  only once  and 
+  later referred to a previous issue of ISCApad.
+  See also our Web pages (http://www.isca-speech.org) on conferences and
+  workshops.
+
+                                       
+  -ITRW on Multilingual Spoken Document Retrieval     
+   Macau, prior to ICASSP 2003 in Hong Kong.
+   April 4-5, 2003   (see ISCApad49)
+   http://www.se.cuhk.edu.hk/MSDR
+
+ 
+  -ISCA and IEEE Workshop on Spontaneous Speech Processing 
+   and Recognition,
+   Tokyo, April 14th-16th ,2003 
+   (after ICASSP 2003 in Hong Kong). 
+   http://www.crl.go.jp/pub/orc-speech/sspr03.html (see ISCApad49 
+   and attached files to ISCApad 54)
+
+
+  - First ITRW on AUDITORY QUALITY OF SYSTEMS
+   Akademie Mont-Cenis, Germany, 23-25 April 2003
+   Contact person: Ute Jekosch
+   Institute of Communication Acoustics
+   Ruhr-University Bochum
+   D-44780 Bochum, Germany
+   Email:  jekosch@ika.ruhr-uni-bochum.de
+   Phone:  +49 234 322 2495
+   Fax:    +49 234 321 4165
+   Web:    http://www.ruhr-uni-bochum.de/ika/
+
+  
+  -ITRW NOLISP 03, Le Croisic, France, May 20-23rd , 2003
+   Non Linear Speech Processing
+   Contact: nolisp03@irisa.fr (see ISCApad 53)
+
+  - Preliminary call for papers for
+    ISCA Tutorial and Research Workshop on                   
+    VOICE QUALITY: FUNCTIONS, ANALYSIS AND SYNTHESIS
+    University of Geneva, 27-29 August 2003 
+    (week before EUROSPEECH03) 
+    Organizer:  Christophe d'Alessandro 
+    LIMSI-CNRS
+    Christophe.D'Alessandro@limsi.fr
+    http://www.limsi.fr (see ISCApad55)
+
+
+  -ISCA Tutorial and Research Workshop on Error Handling in Spoken 
+   Dialogue Systems,  August 28-31, 2003
+   Location: Hotel Roc et Neige
+   http://www.cm.be/images/intersoc/Chateau/chateaug.htm
+   Chateau-d'Oex-Vaud, Switzerland
+   http://www.skiswitzerland.com/chateau/chateau.htm
+   Workshop website: http://www.speech.kth.se/error/
+   (see ISCApad52)
+
+ - ISCA Tutorial and Research Workshop on Audio Visual Speech Processing   
+   September 4-7, 2003,  St Jorioz France.
+   http://www.icp.inpg.fr/AVSP03/
+
+           
+ - DiSS03 Disfluency in Spontaneous Speech, Gotenburg University, 
+  September 2003 (to be convenient for participants to Eurospeech  2003 
+  in Geneva). (see ISCApad52)  
+  
+===========================================================================
+FUTURE ISCA SUPPORTED EVENTS
+============================
+    
+-   HLT-NAACL 2003 (Human Language Technology/North American 
+    Association for Computational Linguistics)
+    CALL FOR PAPERS, TUTORIALS and WORKSHOPS:deadline December 30, 2002
+    http://www.hlt-naacl03.org
+    May 27-June 1, 2003
+    Edmonton, Canada  (see ISCApad52)
+
+-  4th SIGdial Workshop on Discourse and Dialogue
+   Sapporo, July 5 and 6, 2003
+   (immediately preceding the 41st annual meeting of the ACL)
+   Workshop website: http://www.speech.cs.cmu.edu/sigdial2003/ 
+   Sigdial website: http://www.sigdial.org/
+   ACL website: http://www.ec-inc.co.jp/ACL2003/
+   (see attached files)
+
+-  TSD 2003 International Conference on Text Speech and Dialogue,
+    September 8 - 11, 2003 (right after Eurospeech 2003)
+    Hotel Gomel, Èeské Budìjovice,Czech Republic 
+    http://www.kiv.zcu.cz/events/tsd2003/
+    Contact person: Ms. Helena Benesova
+    University of West Bohemia in Pilsen
+    Faculty of Applied Sciences
+    Department of Computer Science
+    Univerzitni 8 
+    CZ - 306 14 PLZEN Czech Republic 
+    Tel: (+420 19) 7491 212, 27 62 50 
+    Fax: (+420 19) 7491 213  (see ISCApad55)
+
+-  MAVEBA 2003, 
+   3rd International Workshop on Models and Analysis of Vocal
+    Emissions for Biomedical Applications
+    December 10-12, 2003, Firenze, Italy
+    http://www.maveba.org (see attached files to ISCApad54)
+
+-   Multimodal User Authentication, Santa Barbara, California, USA. 
+    December 11-12,  03
+    http://mmua.cs.ucsb.edu/
+
+
+-   Speech Prosody 2004, 
+    the second International Conference on Prosody
+    Date: March 23 (Tuesday) to 26 (Friday), 2004
+    Venue: Nara New Convention Center, Nara, Japan
+    Contact person: Keikichi HIROSE
+    e-mail: pro-office@gavo.t.u-tokyo.ac.jp
+    Web: http://www.gavo.t.u-tokyo.ac.jp/sp2004/
+    (see attached files)
+
+
+=============================================================================
+
+FUTURE SPEECH SCIENCE AND TECHNOLOGY EVENTS
+===========================================
+  
+  - 8th INTERNATIONAL SYMPOSIUM ON SOCIAL COMMUNICATION
+    Center for applied linguistics
+    Santiago de Cuba
+    January 20-24, 2003
+    Dr. Eloina Miyares Bermudez
+    E-mail: leonel@lingapli.ciges.inf.cu  (see ISCApad46)
+
+  - Call for papers for Workshop on DSP in Mobile and  Vehicular Systems
+    April 3-4, 2003  
+    Nagoya, Japan                  
+    http://dspincars.sdsu.edu  (corrected URL)
+                                                                    
+  - EACL 2003 in Budapest, April 12-17, 2003
+    Main conference: http://www.conferences.hu/EACL03/
+    Workshops:       http://www.elsnet.org/workshops
+    (see attached files ISCApad 54) 
+
+  - The Speech Technology for Linguistics/Linguistics 
+    for Speech  Technology (STL 03) conference 
+    May 17-18, 2003 at the University of Joensuu (Finland).
+    Contact: Stefan Werner
+    stl03@joensuu.fi 
+    (see attached files)
+
+
+  - PROPOR'2003
+    6th Workshop on Computacional Processing of the 
+    Portuguese Language - Written and Spoken
+    Universidade do Algarve-FCHS, Faro, Portugal
+    June 26-27, 2003
+    http://www.ualg.pt/propor 
+
+
+   -XVII International Congress of Linguists,  
+    24-29 July 2003
+    Prague, Czeck Republic.
+    http://www.cil17.org
+
+  -15th ICPhS 2003, Barcelona, 3-9 August 2003
+    http://shylock.uab.es/icphs/
+    Submission deadline: September 15,2002   (see ISCApad49)
+
+  -Summer Workshop on Language Engineering, July 14-August 22,2003
+    The Johns Hopkins University Baltimore
+    (see ISCApad52)
+
+  -2003 International Conference on Natural Language Processing 
+   and Knowledge Engineering Oct 26-29, 2003
+   Beijing China
+   Submisson deadline June 30, 2003
+   http://www.cie-china.org/nlpke2003
+   http://www.caaai.org.cn
+
+  - Preliminary Announcement - ASRU2003
+    IEEE Workshop on Automatic Speech Recognition and Understanding
+    St. Thomas, U.S. Virgin Islands.
+    December 2003
+    CO-chairs: Jeff Bilmes,<bilmes@u.washington.edu>, University of Washington
+               Bill Byrne, <byrne@jhu.edu>,  Johns Hopkins University
+
+
+   -----------------------------------------------------------------------------
+
+  
+  
+

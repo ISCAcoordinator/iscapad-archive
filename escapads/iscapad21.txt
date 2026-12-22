@@ -1,0 +1,97 @@
+Subject: ISCApad #21
+Date: Wed, 26 Jan 2000 16:08:22 GMT
+From: Isabel Trancoso <imt@ghost.inesc.pt>
+To: isca_members@isca-speech.org
+
+============================================================================
+ISCApad                        number 21                    January 26, 2000
+============================================================================
+
+Dear ISCA members,
+
+Welcome to ISCApad #21. This issue starts with a message from the
+Secretariat concerning the results of the elections for the extended
+ISCA Board, followed by the call for bids for the organization of
+Eurospeech 2001, and includes, as usually, pointers to future
+conferences and workshops.
+
+ISCA Greetings,
+Isabel Trancoso
+
+============================================================================
+ISCA Board elections
+
+The election for five new ISCA Board members ended on December 27,
+1999.  279 ballots were received. Observing the rule decided by the
+General Assembly in Budapest in September 1999 (now part of the ISCA
+statutes) that no more than two residents of the same country can be
+members of the Board, the following candidates are duly elected. Names
+are listed in alphabetic order.
+
+- FUJISAKI, Hiroya (Japan)
+- FURUI, Sadaoki (Japan)
+- HERMANSKY, Hynek (USA)
+- HIRSCHBERG, Julia (USA)
+- WELLEKENS, Christian (France)
+
+The five elected candidates accepted the election and are now members
+of the (extended) ISCA Board. ISCA congratulates the new Board members
+on their election and is looking forward to collaborating with them in
+shaping ISCA's future.
+
+Wolfgang Hess
+Secretary, ISCA
+
+============================================================================
+Organisation of Eurospeech 2003
+
+CALL FOR PROPOSALS
+
+Individuals or organisations interested in organising Eurospeech 2003
+should submit by 31 January 2000 a brief preliminary proposal
+including the: The name and position of the proposed general chairman
+The city in Europe and information on the venue The proposed period in
+September The commercial conference organiser A preliminary budget
+Guidelines for the preparation of the proposal are available at
+http://www.isca-speech.org under the title "Conferences". Additional
+information is provided by George Kokkinakis
+(mailto:gkokkin@wcl.ee.upatras.gr).
+
+Proposals should be submitted by email at the above address.
+Candidates fulfilling basic requirements will be asked to submit a
+detailed proposal by 31 May 2000.
+
+============================================================================
+Future conferences and workshops:
+
+- VOTS-2000: Voice Operated Telecom Services:
+             Do they have a bright future?
+  http://www.elis.rug.ac.be/cost249/workshop/
+  Gent, Belgium, 11-12 May, 2000
+  Supported by ISCA.
+  DEADLINE FOR SUBMISSION OF FULL PAPER: FEBRUARY 1, 2000
+
+- Workshop on "Developing language resources for minority languages:
+  reusability and strategic priorities"
+
+  http://www.cstr.ed.ac.uk/SALTMIL/lrec00.html
+
+  Including the first meeting of the ISCA "SALTMIL" SIG
+  (Speech and Language Technology for MInority Languages)
+
+  Athens, Greece:  May 30, 14:30 - 20:00 (preceding LREC2000 conference)
+
+============================================================================
+All additional information at the ISCA web-site:
+http://www.isca-speech.org
+
+The ISCA secretariat can be contacted at: info@isca-speech.org
+
+Requests concerning membership, Speech Communication and ordering
+Proceedings should be forwarded to the Secretariat.
+
+For message distribution at isca_list contact: publicity@isca-speech.org
+Short messages will be forwarded on a monthly scheme basis to all ISCA
+members.
+
+=============================================================================

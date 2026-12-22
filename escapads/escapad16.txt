@@ -1,0 +1,475 @@
+Subject: ESCApad #16
+Date: Mon, 2 Aug 1999 12:34:45 +0100
+From: Isabel Trancoso <imt@ghost.inesc.pt>
+To: esca_list@speech.inesc.pt
+
+============================================================================
+ESCApad                        number 16                       July 31, 1999
+============================================================================
+
+Dear ESCA members,
+
+Welcome to ESCApad #16.
+Here's the list of contents of this issue:
+- Education arena at Eurospeech'99
+- Eurospeech'2001 - First announcement
+- ETRW Report: Interactive Dialogue in Multi-Modal Systems
+- Doctoral research opportunity at Vigo, Spain
+- Workshop announcements & CFPs:
+  - SWAP
+  - ASRU'99, December 99, Keystone, Colorado
+  - Fourth European Workshop on Speaker Recognition in Telephony
+  - TSD'99, September 99, Pilsen, Czech Republic
+
+Due to the their length, the last 4 documents will be presented as
+separate messages.
+
+Greetings from ESCA,
+
+Isabel Trancoso
+
+=============================================================================
+EDUCATION ARENA AT EUROSPEECH'99
+The programme of the Education ArenA is now on the web. It shows a series
+of nineteen demonstrations that should not be missed. Ten prominent authors
+will be there to talk to their readers. Come to the Pyramid Hall on Tuesday
+September 7, from 15.00-18.00. And get your free CD-ROM!
+http://www.ling.umu.se/arena/
+
+=============================================================================
+EUROSPEECH'2001 - FIRST ANNOUNCEMENT
+Eurospeech 2001 will take place in Aalborg, Denmark from September 5
+through September 8. It is organised by the Center for
+PersonKommunikation (CPK) as a collaborative effort between four
+Scandinavian speech research laboratories.
+
+A first announcement for Eurospeech 2001 has been presented at the
+ICPhS Conference in California in August. The second announcement will
+be presented in Budapest at Eurospeech'99 in September.
+
+=============================================================================
+ETRW REPORT
+The Esca Workshop on 'Interactive Dialogue in Multi-Modal Systems'
+took place at Kloster Irsee, Germany from June 22. until June 25. 81
+researcher participated among whom there were 15 students.  The
+workshop was a great success with a lot of interaction among the
+participants over the four days.  Kloster Irsee was an ideal and nice
+location for the workshop; with excellent facilities for running an
+interactive workshop, and a professional service from the local
+people.  The workshop was sponsored by the Center for
+PersonKommunikation, (Paul Dalsgaard), Aalborg University, Denmark,
+Lucent Technologies, (Chin-Hui Lee), USA and DaimlerChrysler, (Paul
+Hesiterkamp), Ulm, Germany. The two last companies also gave financial
+support, enabling students to participate at a reduced rate.
+A few Proceedings are available, and can be ordered from the ESCA
+Secretariat.
+
+OBSERVE ! All papers presented at the workshop can be downloaded
+in two formats (x.ZIP.PS and x.PDF) from the following address:
+
+http://www.cpk.auc.dk/ids99/
+
+At the same web-address you may look at and download pictures taken
+by some of the workshop attendees.
+
+============================================================================
+DOCTORAL RESEARCH OPPORTUNITY
+The Signal Processing Group (GTS) in the Communication Technology
+Department at the University of Vigo (Spain) is soliciting
+applications for a two-year research position with the appointment to
+begin in Fall, 1999.
+
+Salary is between 9,500 and 15,000 EURO per year (pro rata) depending
+on qualifications and experience. Appointees may register for a
+Ph.D. in "Telecommunication Engineering" in the Department Program at
+GTS expenses.
+
+Candidates for this position must have an M.S. degree and a
+specialization in electrical engineering, computer science or
+computational linguistics.  We welcome candidates with primary
+interests in areas like speech recognition, text-to-speech conversion
+systems, dialogue managing, etc.
+
+We are looking for researchers with some proven experience in digital
+signal processing and with excellent programming skills to work in a
+research project called "TelCorreo". This project aims at the
+development of an E-mail client with voice interface in Galician and
+Spanish (http://www.gts.tsc.uvigo.es/telcorreo/index.html).
+
+Applications should include a CV, a statement of research interests,
+and samples of recent work (journal or conference papers), and at
+least one letter of reference. Applications should be sent to: Carmen
+Garcia-Mateo, E.T.S.I. Telecomunicacion, Campus Universitario, 36200,
+VIGO, SPAIN or to: carmen@tsc.uvigo.es
+
+Information about the Department of Communication Technologies at
+University of Vigo may be found at http://www.tsc.uvigo.es,
+http://www.dtc.uvigo.es
+
+=============================================================================
+All additional information at the ESCA web-site:
+http://www.esca-speech.org
+The ESCA secretariat can be contacted at: info@esca-speech.org
+Requests concerning membership, Speech Communication and ordering
+Proceedings should be forwarded to the Secretariat.
+For message distribution at esca_list contact: publicity@esca-speech.org
+
+=============================================================================
+
+============================================================================
+ESCApad                   number 16 - part 2                   July 31, 1999
+============================================================================
+
+ESCA TUTORIAL AND RESEARCH WORKHOP (ETRW):
+
+                   SPOKEN WORD ACCESS PROCESSES
+                              (SWAP)
+
+Monday 29th May --                   Jonkerbosch Conference Centre
+Wednesday 31st May 2000              Nijmegen, The Netherlands
+
+http://www.mpi.nl/world/swap
+
+Organisers:  James McQueen and Anne Cutler
+Max-Planck-Institute for Psycholinguistics
+Wundtlaan 1, 6525 XD Nijmegen, The Netherlands
+james.mcqueen@mpi.nl        anne.cutler@mpi.nl
+
+Supported by the Max-Planck-Gesellschaft zur Foerderung der
+Wissenschaften.
+
+The SWAP workshop will focus on the process by which the speech signal
+is mapped onto the mental lexicon during spoken word recognition.
+Central themes will be the nature of prelexical representations, the
+nature of lexical representations, the mapping of the speech signal
+onto the lexicon, the process of phonemic decision-making, and whether
+there is feedback from lexical to prelexical levels of processing.
+
+The workshop will consist of talks by invited speakers and poster
+presentations.  The invited speakers are:
+
+  Ellen Bard          Paul Luce                 Janet Pierrehumbert
+  Cynthia Connine     William Marslen-Wilson    Mark Pitt
+  Alain Content       Dominic Massaro           Peter Roach
+  Jeff Elman          Joanne Miller             Arthur Samuel
+  Carol Fowler        Terry Nearey              Richard Shillcock
+  Uli Frauenfelder    Sieb Nooteboom            Michael Tanenhaus
+  Gareth Gaskell      Dennis Norris             Jean Vroomen
+  Steve Goldinger     Christophe Pallier        Doug Whalen
+  John Kingston                                 Pienie Zwitserlood
+
+This call is to solicit submissions for poster presentations.  Authors
+should prepare abstracts (no more than 400 words) on a SWAP theme, and
+submit one copy, by mail or e-mail (plain ASCII text only), by 26th
+November 1999.  Paper or electronic submissions received after 26th
+November will not be considered.  Each abstract should have a title,
+and a full list of authors, with affiliations.  The corresponding
+author should provide their full name and address, their email
+address, and their fax and phone numbers.
+
+Please send abstracts to:
+
+     Rian Zondervan
+     Max-Planck-Institute for Psycholinguistics
+     Wundtlaan 1, 6525 XD Nijmegen, The Netherlands
+
+     rian.zondervan@mpi.nl
+
+Places at the SWAP workshop are limited.  Abstracts will be reviewed
+by the organizers and the Scientific Committee (Ellen Bard, Joanne
+Miller, Dennis Norris, Arthur Samuel, Jean Vroomen and Pienie
+Zwitserlood).  Notification of acceptance for poster presentation
+will be sent out before the end of this millenium.
+
+Written versions of all contributions (both talks and posters) will be
+published in Conference Proceedings, which will be made available at
+the workshop.  Authors whose posters are accepted will be required to
+submit a four-page proceedings paper by March 31st, 2000.  A paper
+copy (four pages of double-column text, including tables, figures and
+references, on A4 or US-letter) and an electronic copy will be
+required by this date.  Further details of paper presentation format
+(and poster presentation format) will be sent out with the
+notification of acceptance.
+
+All contributors will be required to register for SWAP by March 31st,
+2000.  A registration form will accompany the notification of
+acceptance.  The registration fee will cover accommodation on the
+nights of Monday 29th and Tuesday 30th May, and full board (Monday
+lunch and dinner; Tuesday breakfast, lunch and dinner; Wednesday
+breakfast and lunch).  Registration fees will depend on choice of
+accommodation.  Per person:
+                                                   Full     Student
+Room with en-suite bathroom (single occupancy):    NLG 525  NLG 430
+Room with en-suite bathroom (2 people sharing):    NLG 475  NLG 380
+Room without en-suite bathroom (single occupancy): NLG 485  NLG 390
+Room without en-suite bathroom (2 people sharing): NLG 435  NLG 340
+
+[NLG 1 = 2.203 Euros]
+
+ESCA members will receive a discount of NLG 100 on their fee,
+ESCA student members will receive a discount of NLG 35.
+
+Additional accommodation will also be available on the nights of
+Saturday 27th, Sunday 28th and Wednesday 31st May.  Prices
+(including breakfast), per person, per night:
+
+Room with en-suite bathroom (single occupancy):    NLG 95
+Room with en-suite bathroom (2 people sharing):    NLG 70
+Room without en-suite bathroom (single occupancy): NLG 75
+Room without en-suite bathroom (2 people sharing): NLG 50
+
+Further Information: http://www.mpi.nl/world/swap
+
+The SWAP website contains this call for papers, and will be regularly
+updated, to include the registration form, information on paper and
+poster presentation, information on travelling to and from Nijmegen
+and the conference site, and provisional and final programs as they
+come available.  Further enquiries may be made to Rian Zondervan,
+Max-Planck-Institute for Psycholinguistics, Wundtlaan 1, 6525 XD
+Nijmegen, The Netherlands; rian.zondervan@mpi.nl.
+
+Important Dates:
+Deadline for Receipt of Abstracts:                   26th November 1999
+Notification of Receipt of Abstracts:                 3rd December 1999
+Notification of Acceptance:                          31st December 1999
+Deadline for Receipt of Papers and for Registration: 31st March    2000
+SWAP Workshop:                                       29th-31st May 2000
+
+============================================================================
+ESCApad                        number 16 - part 3              July 31, 1999
+============================================================================
+
+   1999 IEEE AUTOMATIC SPEECH RECOGNITION AND UNDERSTANDING WORKSHOP
+
+                             ASRU'99
+
+                       December 12 - 15, 1999
+                     Keystone, Colorado, U.S.A
+
+                   http://asru99.research.att.com
+
+                        CALL FOR PAPERS
+
+The international workshop on Automatic Speech Recognition and
+Understanding, sponsored by the IEEE Signal Processing Society, will
+be held on December 12-15, 1999, in Keystone, Colorado. The workshop
+will focus on recent advances and new paradigms and systems for
+automatic speech recognition and understanding (ASRU).
+
+Technical papers in the following areas are solicited for presentation
+at the workshop:
+- Robust Modeling in Acoustics, Lexicon and Language
+- Efficient Decoding and Search Algorithms
+- Dialogue Systems and Voice Agent Technologies
+- New Paradigms and Algorithms for ASRU
+- Applications and Systems for ASRU
+- ASRU Service, Data Collection and Field Trials
+
+Prospective authors are invited to submit a 4-page photo-ready paper
+electronically (starting July 1st, 1999). Photo-ready full-papers will
+be compiled in a compact disk and distributed at the workshop. Due to
+the limited space available, registration will be granted on a
+first-come first-serve basis with priority given to those that submit
+a written technical contributions. Please visit our web-pages to see
+the workshop schedule.
+
+The workshop will take place at the Keystone resort, situated in the
+heart of Colorado's Rocky mountains. Keystone is a winter paradise for
+everyone.  With three diverse mountains, it offers unique skiing,
+skating, and snowboard experience. Travel packages covering the cost
+of the airline and shuttle (to/from Denver/Keystone) at very low
+prices without a Saturday night stay will be made available in
+September.
+
+The workshop will host a variety of social events including a
+welcoming reception (Dec 12 evening) and a banquet in celebration of
+the Millennium (Dec 14).
+
+IMPORTANT DEADLINES
+Electronic submission of photo-ready papers    August 15
+Super early registration, before               September 1
+Notification of acceptance                     October   1
+Advance registration, before                   October   15
+(no on-site registration)
+
+Register and check your paper status through our spoken dialogue
+system.  Call 1-877-384-5134. It is fun for quick access to general
+information about hotels, transportation, activities, costs and
+papers.
+
+COMMITTEE:
+Chairman:            Mazin Rahim (mazin@resarch.att.com)
+                     AT&T Labs - Research, Shannon Laboratory
+Co-chairman:         Chin Lee (chl@research.bell-labs.com)
+                     Bell Labs, Lucent Technologies
+Sponsorship:         Alex Acero (alexac@microsoft.com)
+                     Microsoft Research
+Publication:         Rafid Sukkar (sukkar@lucent.com)
+                     Bell Labs, Lucent Technologies
+Communication:       Roberto Pieraccini (roberto@research.att.com)
+                     AT&T Labs - Research, Shannon Laboratory
+Publicity:           Isabel Trancoso (Isabel.Trancoso@inesc.pt)
+                     INESC
+Registration:        Chalapathy Neti (cvenk@watson.ibm.com)
+                     IBM T.J. Watson Research Ctr.
+Web:                 Chih-Mei Lin (cmlin@research.att.com)
+                     AT&T Labs - Research, Shannon Laboratory
+Secretary:           Dana Miller (dmm@research.att.com)
+                     AT&T Labs-Research, Shannon Laboratory
+
+GRANTS:
+In cooperation with ESCA, the workshop will be providing student
+grants to qualified applicants. The conditions and procedure for grant
+applications can be found at: www.esca-speech.org/grants.html.
+
+For more information, please send email to asru99@research.att.com
+or visit our web site at http://asru99.research.att.com/, or
+call our Spoken Dialogue System at 1-877-384-5134
+
+============================================================================
+ESCApad                        number 16 - part 4              July 31, 1999
+============================================================================
+
+Fourth European Workshop on Speaker Recognition In Telephony
+             Fondazione Ugo Bordoni, Rome, Italy
+                    10-12 November 1999
+
+        http://www.fub.it/cost250/documents/rome-workshop.html
+
+Organised by COST Action 250
+
+VENUE
+Fondazione Ugo Bordoni
+Via Baldassarre Castiglione 59
+00142 ROMA-ITALIA
+Email: pao@fub.it
+Fax: +39 6 5480 4405
+
+WORKSHOP BOARD
+Andrea Paoloni, FUB-Italy
+Mauro Falcone, FUB-Italy
+Mark Pawlewski, BT-United Kingdom
+
+ORGANISING COMMITTEE
+Andrea Paoloni, FUB-Italy
+Mauro Falcone, FUB-Italy
+Aladdin Ariyaeeinia, UH-United Kingdom
+Hakan Melin, KTH-Sweden
+Jasper Olsen,CPK-Denmark
+Simon Downey, BT-United Kingdom
+Andrzej Drygajlo, EPFL-Switzerland
+
+SPONSORS
+FUB (Fondazione Ugo Bordoni)
+COST (European Cooperation in the Field of Scientific and Technical
+Research)
+ISCTI
+ESCA
+
+AIMS
+The primary aims of the Workshop are
+  1.to disseminate the results of research and technical activities
+conducted within the framework of COST 250, and
+  2.to provide a forum for the evaluation of the state of the art in
+speaker recognition technology.
+
+TOPICS
+The Workshop is intended to cover all aspects of automatic speaker
+identification and verification. The technical programme is organised
+around the four general themes of
+
+  1.Applications
+  2.Databases
+  3.Algorithms and Parameters
+  4.Assessment and Standards
+
+Contributed papers are solicited for the above and related topics in
+the field of speaker recognition.
+
+WORKSHOP FORMAT
+The Workshop will consist of a number of keynote presentations by
+renowned scientists, and several oral sessions covering the
+contributed papers. In addition, there will be ample opportunity for
+further discussions.
+
+SUBMISSION OF PAPERS
+Full papers of no more than 6 pages in length (ICASSP format) should
+be submitted by postal mail or e-mail to the Workshop Registration
+Office by 30 September 1999. Electronic submissions must be in
+PostScript. Please note that fax submissions cannot be accepted.
+
+IMPORTANT DATES
+Submission of full paper   30 September 1999
+Notification of acceptance 15 October 1999
+Registration               22 October 1999
+
+REGISTRATION FEE
+There will be a small registration fee of 100 EURO which includes
+lunch and CD-ROM proceedings. Please note that due to limited
+available places, only the first 100 applicants will be accepted to
+the Workshop. The registration fee must be deposited into the Workshop
+account by 22 October 1999.  Electronic registration is possible
+(please visit the Workshop Web site for details).
+
+PROCEEDINGS
+The Workshop proceedings will be available on CD-ROM to delegates
+during the Workshop.
+
+HOTEL ACCOMMODATION
+More info on the workshop web page.  It is strongly advised that you
+book your accommodation as soon as possible.
+
+============================================================================
+ESCApad                        number 16 - part 5              July 31, 1999
+============================================================================
+
+                  Second International Workshop on
+            T E X T ,   S P E E C H   a n d   D I A L O G U E
+                              (T S D ' 9 9)
+
+                  Pilsen, Marianske Lazne (Czech Republic)
+                          September 13-17, 1999
+
+              C A L L   F O R   P A R T I C I P A T I O N
+
+The 2nd International TSD Workshop continues the tradition of annual
+international workshops devoted to the natural language processing
+(corpora, texts and transcription; speech analysis, recognition and
+synthesis; their intertwinnig within NL dialogue systems), started by
+the SQEL Workshop in 1997.
+
+TSD'99 is a successive event of the EUROSPEECH'99 conference
+(Budapest, 6-10 September, 1999).
+
+INVITED SPEAKERS
+- FREDERICK JELINEK (John Hopkins University of Baltimore, USA):
+  The Dawn of Statistical Speech Recognition.
+- ELMAR NOETH (University of Erlangen-Nuremberg, Germany):
+  Research Issues for the Next Generation Spoken Dialogue Systems.
+- HYNEK HERMANSKY (Oregon Graduate Institute, Portland, USA;
+    International Computer Science Institute, Berkeley, USA):
+  Data-Driven Analysis of Speech.
+- PATRICK HANKS (University of Birmingham, GB; Oxford Unversity Press, GB):
+  Do Word Meanings Exist ?
+- STEVEN KRAUWER (ELSNET/Utrecht Institute of Linguistics OTS, Netherland):
+  Towards a Road Map for Machine Translation Research.
+- EVA HAJICOVA (Charles University, Prague, Czech Republic):
+  The Prague Dependency Treebank: Crossing the Sentence Boundary.
+
+Workshop Program:
+The workshop program will include 6 invited papers by keynote
+speakers, 5 oral presentations in plenary sessions (each morning), 50
+oral presentations in parallel sessions (in the afternoon) and 30
+presentations in a poster session.  The workshop will also include
+some social events and a half-day excursion to the popular spa town of
+Karlovy Vary (Carlsbad). The trip will conclude with a visit to the
+Jan Becher Karlovarska Becherovka, a. s. Distillery and to the Moser
+Glassworks (Moser Museum and Show-room).
+
+To obtain the program in detail and the instructions for registration
+incl. the registration form check plese the web page of the workshop
+at: http://www-kiv.zcu.cz/events/tsd99/
+
+Registration deadline: July 31, 1999.
+
+

@@ -1,0 +1,470 @@
+  ============================================================================
+  ISCApad number 55  December 15th, 2002
+  ============================================================================
+  
+  Dear ISCA members,
+   
+  The regular date of issue is the first week of each
+  month.  Do not forget to send the information you want to display
+  for the members in time to be included (last week of each month).  
+  Next issue will appear in the first week of January 2003.
+  All members of ISCA board wish a very prosperous year.
+
+     
+  TABLE OF CONTENTS
+  =================
+  *ISCA News
+
+  *Job openings 
+   
+  *Journals and Books
+  
+  *Future ISCA Tutorial and Research Workshops (ITRW)
+
+  *Future ISCA supported events
+   
+  *Future Speech Science and technology events 
+ 
+  =============================================================================
+  ISCA NEWS
+  =========
+
+   -Information on on-going theses could be very useful for thesis supervizors, 
+   researchers as well as PhD students.A list of speech theses is available at 
+   http://HLTheses.elsnet.org
+
+  - ISCApad publish now a list of accepted papers for publication in 
+   Speech Communication. These papers can be viewed on the website of
+   ScienceDirect (http://www.sciencedirect.com) if your institution has
+   subscribed to Speech Communication. 
+  
+  -Microsoft, AT&T and KTH Offer Speech Analysis Library For Free via
+   Web  Download.
+   Goal is to Provide Tools for Research in Speech Recognition, Analysis 
+   and Synthesis (see ISCApad53)
+ 
+
+  -ISCA Grants are available for students attending meetings. Even if 
+   no information on the 
+   grants is advertised on the conference announcement, students may apply. 
+   For more information: http://www.isca-speech.org
+
+
+  =============================================================================
+  JOB OPENINGS 
+  =============
+UPV Bilbao
+----------
+SPANISH MCYT GRANT FOR A PHD'STUDENT
+
+RESEARCH GROUP: Pattern recognition and Speech Technologies at the 
+University of the Basque Country (Bilbao-Spain).
+
+FRAMEWORK PROJECT (coordinated with two more Spanish Universities: 
+Zaragoza and Politécnica de Valencia): "Dialog system for information 
+access trough spontaneous speech over different tasks".
+
+SUPPORTED BY: Spanish Governement under Project code TIC2002-04103-C03-02
+Period: 3 years begining on 2003.
+
+DEADLINE: December 12th 2002
+
+European and Latinamerican applicants are particulary welcomed.
+
+For further information, please contact M. Inés Torres (manes@we.lc.ehu.es 
+or +34 94 601 2715) AS SOON AS POSIBLE and have a look to institutional 
+information in: http://www.mcyt.es/becasfpi
+
+WORK PROPOSAL:
+The research work to be developed is framed on the activities and 
+responabilities of our group in the project, mainly related with specific 
+modelling of sponteaneous speech in speech understanding and dialog 
+systems. In particular we are interested to deal with two important 
+problems: the definition of robust language models to work over 
+application tasks where the avalaible training corpus is quite reduced 
+and the analysis and developement of specific language models to deal 
+with spontaneous speech and natural language.
+
+-------------------------------------------------------------------------------
+
+University of Surrey UK
+-----------------------
+PHD STUDENTSHIP: The Centre for Vision Speech and Signal Processing at 
+ the University of Surrey (www.ee.surrey.ac.uk/CVSSP) offers a PhD 
+ studentship for UK or EU citizens in Speech and Audio Processing.  See
+ http://www.ee.surrey.ac.uk/Personal/P.Jackson/PhD_SAP.html for further 
+ details.
+
+-------------------------------------------------------------------------------
+AT EPFL (Switzerland)
+----------------------
+
+Two Ph.D. students in multi-modal biometric authentication
+
+The EPFL Speech Processing Group, the National Centre of Competence in Research 
+(IM)2 and IDIAP offer two Ph.D. student positions for research on advanced 
+techniques for biometric authentication. 
+
+The work aims at developing automatic biometrics-based recognition approaches 
+towards the use and efficient modelling of uncertain information about 
+unreliable and missing sensory data for robust speaker, face, fingerprint and 
+signature recognition and optimal fusion strategies for multi-modal biometric 
+recognition.
+
+The candidates, with a university degree, are expected to have good
+knowledge of digital signal processing, particularly in the domain of
+statistical signal processing, and have a sound experience in programming. A 
+working knowledge of English and French is required.
+
+Interested candidates are invited to send a CV as soon as possible to:
+
+Dr. Andrzej Drygajlo
+EPFL-STI-ITS
+CH-1015 Lausanne
+Email: andrzej.drygajlo@epfl.ch
+Tel.: +41 21 693 43 28
+--------------------------------------------------------------------------------
+    Tenure-track Position in Speech Recognition at the Ohio State University
+    ------------------------------------------------------------------------
+
+The Department of Computer and Information Science invites applications for
+several tenure-track/tenured positions.  A target area of recruiting for 2003 is
+speech recognition, which complements existing campus-wide research activities.
+
+Appointments at all ranks will be considered. Applicants for an assistant
+professor position should hold or be completing a Ph.D. in computer science
+and engineering or a closely related field, and have a commitment to
+excellent research and quality teaching. Applicants for a senior position should
+also demonstrate a strong record of external funding and impact on their field.
+
+More information is available at www.cis.ohio-state.edu/department/CIS-Faculty-positions.html
+
+To apply, send a curriculum vita (including names and addresses of at least three references)
+and a statement of research and teaching interests, by e-mail to:
+
+fsearch@cis.ohio-state.edu (Faculty Search)
+
+or by mail to:
+
+Chair, Faculty Search Committee
+Department of Computer and Information Science
+The Ohio State University
+2015 Neil Avenue, DL395
+Columbus, OH 43210-1277
+USA
+=============================================================================
+  JOURNALS and BOOKS
+ ===================
+
+  _  Call for Papers
+               International Journal of Speech Technology
+           Special Issue on Chinese Spoken Language Technology
+           (see ISCApad 53)
+
+  - This is to remind you that the deadline for paper submission 
+    regarding SSPR-2003 is coming SOON (December 20th).
+
+        The tentative program includes:
+        Keynote and Invited talks by
+     ***  Prof. B.-H. Juang (Georgia Inst. Tech.)
+     ***  Prof. J. Hirschberg (Columbia Univ.)
+     ***  Prof. R. Grishman (NYU)
+     ***  Prof. J. Tsujii (Univ. Tokyo)
+     ***  Prof. A. Waibel (CMU/Carlsruhe Univ.)
+     ***  Prof. M. Beckman (Ohio State Univ.)
+     ***  Prof. G. Rigoll (Munich Univ. Tech.)
+
+and a Panel Discussion by several members of international scientific 
+committees (see below).
+
+There is also a plan for a SPECIAL ISSUE of IEEE Trans. Speech and Audio 
+Processing based on the workshop theme (to be published in early 2004).
+
+We invite you to participate in this special event.
+For further details, please visit the workshop Web page: 
+http://www.sspr2003.com (see attached files ISCApad54)
+-------------------------------------------------------------------------
+
+Just published (Hermès publisher, IC2 (Information, Command, Communication)
+series) in *** French ***:
+
+
+Traitement automatique du langage parlé (Spoken Language Processing)
+Edited by Joseph Mariani
+
+In two volumes :
+
+1- Speech analysis, synthesis and coding
+
+Speech analysis (C. d'Alessandro (LIMSI-CNRS)), Speech coding (Gang Feng,
+L. Girin (ICP-INPG)), speech synthesis (O. Boëffard (IRISA-ENSSAT), C.
+d'Alessandro (LIMSI-CNRS)), Talking face synthesis (T. Guiard-Marigny
+(DES/CLICS Médias Interactifs)), Computational audio scene analysis (A. de
+Cheveigné (IRCAM-CNRS)).
+
+ISBN : 2-7462-0440-1 * 60 Euros * 202 pages * 2002
+
+
+2- Speech recognition
+
+Speech recognition principles (R. de Mori (LIA), B. Bigi (CLIPS-IMAG)),
+Speech recognition systems (J.L. Gauvain, L.F. Lamel (LIMSI-CNRS)), Speaker
+recognition (F. Bimbot (IRISA)), Robust recognition methods (J.P. Haton
+(LORIA/INRIA)), Multimodal speech (J.L. Schwartz, P. Escudier, P. Teissier
+(ICP-INPG)), Speech in Human-Machine Communication (F. Néel (LIMSI-CNRS),
+W. Minker (DaimlerChrysler AG)), Speech in telecommunications (C. Gagnoulet
+(France Telecom R&D))
+
+ISBN : 2-7462-0441-X * 75 Euros * 240 pages * 2002
+
+
+Spoken language processing includes activities related to speech analysis,
+variable rate coding, in order to store or transmit speech, speech
+synthesis, especially from text, speech recognition and understanding, in
+order to transcribe it to text, and eventually index it, or in the
+framework of of human-machine dialog or human-human interaction with
+machine assistance. It also includes speaker and language recognition.
+Those various processing may be conducted in a noisy environment, which
+makes the problem even more difficult.
+
+Those two volumes dedicated to spoken language processing address the
+following topics: how to realize speech production and perception, how to
+synthesize and understand speech, with the support of the presently
+available knowledge in signal processing, pattern recognition, stochastic
+modeling, computational linguistics, human factor studies but also with the
+help of knowledge specifically related to speech.
+
+
+To send orders:
+
+Lavoisier
+14, rue de Provigny
+F-94236 Cachan cedex
+tel. : + 33 (0)1 47 40 67 00
+fax : + 33 (0)1 47 40 67 02
+Web: www.Lavoisier.fr
+   
+-------------------------------------------------------------------------
+
+
+ -Papers accepted for future publication in Speech Communication.
+   Full text available on http://www.sciencedirect.com for Speech 
+   Communication subscribers and subscribing institutions. Click 
+   on Publications and then on Speech Communication. The list of 
+   Papers in press appear and a .pdf file for each paper is available.
+  1. Experimental study of affect bursts, In Press, Corrected Proof, 
+     Available online 13 December 2002
+     Marc Schröder
+       
+  2  A psychoacoustic-masking model to predict the perception of 
+     speech-like stimuli in noise, In Press, Corrected Proof, 
+     Available online 7 December 2002
+     James J. Hant and Abeer Alwan
+        
+  3  Temporal information in gated stop consonants, In Press, 
+     Corrected Proof, Available online 7 December 2002
+     Michael Kiefte
+       
+  4. Multi-class composite N-gram language model, In Press, 
+     Uncorrected Proof, Available online 7 December 2002
+     Hirofumi Yamamoto, Shuntaro Isogai and Yoshinori Sagisaka
+        
+  5  Effects of echoic mimicry using hummed sounds on 
+     human-computer interaction, In Press, Uncorrected Proof,
+     Available online 7 December 2002
+     Noriko Suzuki, Yugo Takeuchi, Kazuo Ishii and Michio Okada
+       
+  6. Towards improving speech detection robustness for speech recognition 
+     in adverse conditions, In Press, Corrected Proof, 
+     Available online 5 December 2002
+     Lamia Karray and Arnaud Martin
+      
+  7. An LPC vocoder based on phase-equalized pitch waveform, In Press, 
+     Corrected Proof, Available online 4 December 2002
+     Yusuke Hiwasaki, Kazunori Mano and Takao Kaneko
+        
+  8.  Data-driven generation of F0 contours using a superpositional model,
+      In Press, Uncorrected Proof, Available online 4 December 2002
+      A. Sakurai, K. Hirose and N. Minematsu
+       
+  9.  Intelligibility of dual rectangular speech bands: Implications 
+      of observations concerning amplitude mismatch and asynchrony, 
+      In Press, Uncorrected Proof, Available online 21
+      November 2002
+      Richard M. Warren, James A. Bashford, Jr. and Peter W. Lenz
+        
+  10. A spectro-temporal modulation index (STMI) for assessment of 
+      speech intelligibility, In Press, Uncorrected Proof,
+      Available online 13 November 2002
+      Mounya Elhilali, Taishih Chi and Shihab A. Shamma
+        
+       
+==============================================================================
+ FUTURE INTERSPEECH CONFERENCES
+================================
+ -Eurospeech 2003, Geneva, Switzerland,
+  Sept 1-4, 2003,   http://www.eurospeech2003.org
+  (see attached files)
+
+ -ICSLP-2004 , Jeju, KOREA, OCTOBER 5-9, 2004
+------------------------------------------------------------------------------
+
+ FUTURE ISCA TUTORIAL AND RESEARCH WORKHOPS (ITRW) 
+==================================================
+  
+  Publication policy:
+  Hereunder, you will find very short announcements of future events. The
+  full call for participation appears in attached files ext#.doc or ext#.pdf
+  only once  and 
+  later referred to a previous issue of ISCApad.
+  See also our Web pages (http://www.isca-speech.org) on conferences and
+  workshops.
+
+                                       
+  -ITRW on Multilingual Spoken Document Retrieval     
+   Macau, prior to ICASSP 2003 in Hong Kong.
+   April 4-5, 2003   (see ISCApad49)
+   http://www.se.cuhk.edu.hk/MSDR
+
+ 
+  -ISCA and IEEE Workshop on Spontaneous Speech Processing 
+   and Recognition,
+   Tokyo, April 14th-16th ,2003 
+   (after ICASSP 2003 in Hong Kong). 
+   http://www.crl.go.jp/pub/orc-speech/sspr03.html (see ISCApad49 
+   and attached files to ISCApad 54)
+
+
+  - First ITRW on AUDITORY QUALITY OF SYSTEMS
+   Akademie Mont-Cenis, Germany, 23-25 April 2003
+   Contact person: Ute Jekosch
+   Institute of Communication Acoustics
+   Ruhr-University Bochum
+   D-44780 Bochum, Germany
+   Email:  jekosch@ika.ruhr-uni-bochum.de
+   Phone:  +49 234 322 2495
+   Fax:    +49 234 321 4165
+   Web:    http://www.ruhr-uni-bochum.de/ika/
+
+  -ITRW NOLISP 03, Le Croisic, France, May 20-23rd , 2003
+   Non Linear Speech Processing
+   Contact: nolisp03@irisa.fr (see ISCApad 53)
+
+  - Preliminary call for papers for
+    ISCA Tutorial and Research Workshop on                   
+    VOICE QUALITY: FUNCTIONS, ANALYSIS AND SYNTHESIS
+    University of Geneva, 27-29 August 2003 
+    (week before EUROSPEECH03) 
+    Organizer:  Christophe d'Alessandro 
+    LIMSI-CNRS
+    Christophe.D'Alessandro@limsi.fr
+    http://www.limsi.fr (see attached files)
+
+
+  -ISCA Tutorial and Research Workshop on Error Handling in Spoken 
+   Dialogue Systems,  August 28-31, 2003
+   Location: Hotel Roc et Neige
+   http://www.cm.be/images/intersoc/Chateau/chateaug.htm
+   Chateau-d'Oex-Vaud, Switzerland
+   http://www.skiswitzerland.com/chateau/chateau.htm
+   Workshop website: http://www.speech.kth.se/error/
+   (see ISCApad52)
+              
+    - DiSS03 Disfluency in Spontaneous Speech, Gotenburg University, 
+  September 2003 (to be convenient for participants to Eurospeech  2003 
+  in Geneva). (see ISCApad52)  
+  
+===========================================================================
+FUTURE ISCA SUPPORTED EVENTS
+============================
+   
+ - Spoken Language Processing, TIFR, India,
+   January 9-11, 2003.
+   Contact persons: Prof. S.S.Agrawal (shyam_agrawal@indiatimes.com)
+   Dr.Samudravijaya K. (speech@tifr.res.in)
+   http://speech.tifr.res.in/wslp
+
+ -  TSD 2003 International Conference on Text Speech and Dialogue,
+    September 8 - 11, 2003 (right after Eurospeech 2003)
+    Hotel Gomel, Èeské Budìjovice,Czech Republic 
+    http://www.kiv.zcu.cz/events/tsd2003/
+    Contact person: Ms. Helena Benesova
+    University of West Bohemia in Pilsen
+    Faculty of Applied Sciences
+    Department of Computer Science
+    Univerzitni 8 
+    CZ - 306 14 PLZEN Czech Republic 
+    Tel: (+420 19) 7491 212, 27 62 50 
+    Fax: (+420 19) 7491 213  (see attached files)
+
+-  MAVEBA 2003, 
+   3rd International Workshop on Models and Analysis of Vocal
+    Emissions for Biomedical Applications
+    December 10-12, 2003, Firenze, Italy
+    http://www.maveba.org (see attached files to ISCApad54)
+
+=============================================================================
+
+FUTURE SPEECH SCIENCE AND TECHNOLOGY EVENTS
+===========================================
+  
+  - 8th INTERNATIONAL SYMPOSIUM ON SOCIAL COMMUNICATION
+    Center for applied linguistics
+    Santiago de Cuba
+    January 20-24, 2003
+    Dr. Eloina Miyares Bermudez
+    E-mail: leonel@lingapli.ciges.inf.cu  (see ISCApad46)
+
+  - Call for papers for Workshop on DSP in Mobile and  Vehicular Systems
+    April 3-4, 2003  
+    Nagoya, Japan                  
+    http://dspincars.sdsu.edu  (corrected URL)
+                                                                    
+  - EACL 2003 in Budapest, April 12-17, 2003
+    Main conference: http://www.conferences.hu/EACL03/
+    Workshops:       http://www.elsnet.org/workshops
+    (see attached files ISCApad 54) 
+
+
+   -HLT-NAACL 2003 (Human Language Technology/North American 
+    Association for Computational Linguistics)
+    CALL FOR PAPERS, TUTORIALS and WORKSHOPS:deadline December 30, 2002
+    http://www.hlt-naacl03.org
+    May 27-June 1, 2003
+    Edmonton, Canada  (see ISCApad52)
+
+  - PROPOR'2003
+    6th Workshop on Computacional Processing of the 
+    Portuguese Language - Written and Spoken
+    Universidade do Algarve-FCHS, Faro, Portugal
+    June 26-27, 2003
+    http://www.ualg.pt/propor 
+
+
+  -Summer Workshop on Language Engineering, July 14-August 22,2003
+    The Johns Hopkins University 
+    Deadline for proposals: October 15, 2002
+    (see ISCApad52)
+
+  -XVII International Congress of Linguists,  
+    24-29 July 2003
+    Prague, Czeck Republic.
+    http://www.cil17.org
+
+  -15th ICPhS 2003, Barcelona, 3-9 August 2003
+    http://shylock.uab.es/icphs/
+    Submission deadline: September 15,2002   (see ISCApad49)
+
+  - Preliminary Announcement - ASRU2003
+    IEEE Workshop on Automatic Speech Recognition and Understanding
+    St. Thomas, U.S. Virgin Islands.
+    December 2003
+    CO-chairs: Jeff Bilmes,<bilmes@u.washington.edu>, University of Washington
+               Bill Byrne, <byrne@jhu.edu>,  Johns Hopkins University
+
+
+   -----------------------------------------------------------------------------
+
+  
+  
+

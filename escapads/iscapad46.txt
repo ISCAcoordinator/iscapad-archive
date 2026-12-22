@@ -1,0 +1,591 @@
+  ============================================================================
+  ISCApad number 46   March  6th, 2002
+  ============================================================================
+  
+  Dear ISCA members,
+   
+  The regular date of issue is the first week of each
+  month. Do not forget to send the information you want to display
+  for the members in time to be included (last week of
+  each month). Next issue will appear in the week April 8th  to 12th .
+  
+  TABLE OF CONTENTS
+  =================
+  *ISCA News
+   
+  *Call for Bids
+  
+  *Journals
+  
+  *Job openings
+  
+  *Future ISCA Tutorial and Research Workshops (ITRW)
+
+  *Future ISCA supported events
+   
+  *Future Speech Science and technology events 
+ 
+  =============================================================================
+  ISCA NEWS
+  =========
+  -Bug in the ISCA CD-ROM 2001
+
+    Dear ISCA Members:
+
+   unfortunately there is a bug in the ISCA CD-ROM 2001 which gets
+   effective when you enter the archive using Acrobat via the index
+   file ARCHIVE.PDF in the top directory of the CD. When I compiled
+   this file from the corresponding HTML file (which is OK), my
+   Acrobat inserted absolute paths instead of relative ones. Although
+   I know this error and always check it, it managed to remain
+   undetected in this file so that the links to the index files of the
+   individual workshops are broken when followed from the file
+   ARCHIVE.PDF. I regret this error. If you want to access the
+   individual workshops via PDF, please go into the individual
+   directories and open the respective PDF file with the name of
+   the workshop. There the paths are relative, and it works.
+   Access to the archive via HTML is not affected by this bug.
+
+      Wolfgang Hess, Secretary, ISCA
+
+  - ISCApad publish now a list of accepted papers for publication in 
+   Speech Communications. These papers can be viewed on the website of
+   ScienceDirect (http://www.sciencedirect.com) if your institution has
+   subscribed to Speech Communication. 
+
+  -We adopt from now on a new presentation for the future events: 
+   ISCA AND ISCA supported events are listed separately in a chronological 
+   order in each list. 	
+	      
+  - Organizers of ITRW workshops and ISCA and ISCA supported conferences
+    are invited to publish a short report after the event.
+  
+  - Proceedings of the ITRW and ISCA-conferences can be ordered at the
+   secretariat of ISCA info@isca-speech.org. An order form is also
+   available via the ISCA website.
+
+  -
+       **************************************************************
+       *                    Second Christian Benoît Award           *    
+       *                                                            *
+       *                     deadline April 30 th, 2002             *         
+       *                                                            *
+       **************************************************************
+
+The Christian Benoît Award is delivered periodically by the Association
+Christian Benoit (**). It is given to promising young scientists in the
+domain of Speech Communication. The Award provides financial support for
+the development of a multi-media project promoting the work of these
+young scientists, and is valued at 7,622 Euros.
+
+The first award was delivered to Tony Ezzat from MIT in June 2000, for
+his research in Audiovisual Speech Synthesis.
+
+The second award will be delivered this year to ANY PROJECT IN THE FIELD
+OF SPEECH COMMUNICATION. Candidates should be in the final stages of their
+doctoral research or within the five years following the obtention of
+their PhD.
+
+The Prix Benoît award will offer financial support to develop a
+multi-media project which (a) demonstrates the candidate's research in a way that helps launching that candidate's career, and (b) leverages electronic
+publishing technologies intelligently so as to facilitate the widest possible
+dissemination of this content.
+
+In the application, the candidate should provide
+             -- a statement of research interest,
+             -- a detailed curriculum vitae, and
+             -- a description of the proposed multi-media project.
+
+If the project already exists, a copy or link should be provided along
+with the application.
+
+Applications should be sent to Pascal Perrier (perrier@icp.inpg.fr) and
+received by April 30th, 2002. Electronic submissions are mandatory.
+
+The successful candidate will be notified by June 1st and invited to
+make a brief presentation of his/her work at the ICSLP'2002 Conference in
+Denver.
+Travel expenses for attendance at the Award ceremony will be provided by
+the Christian Benoît Association.
+
+For further information, please contact Pascal Perrier.
+
+
+** The Christian Benoît Association is a nonprofit organization, whose
+purpose is to facilitate the development of research projects in the
+field of speech communication. Established in honor of Christian Benoît, 
+French CNRS researcher in the field of speech communication who died on the
+26th of April, 1998, at the age of 41, the Award places special emphasis on
+multimedia representations of ongoing research.
+
+Institut de la Communication Parlee
+INPG & Université Stendhal
+46 Avenue Felix Viallet
+F-38031 Grenoble Cedex
+Tel : 33 + 476 574 825
+Fax : 33 + 476 574 710
+============================================================================
+   BIDS
+ =========
+    
+  - Call for Bids to Host Human Language Technology 2003: 3rd Meeting 
+    of the NAACL (see attached files)
+
+==============================================================================
+
+    JOURNALS
+  ============
+  
+  - Speech Communication
+  Special Issue on Adaptation Methods in Speech Recognition.
+  Submission deadline : Papers will be accepted until March 12th .
+  Guest editors: Dr Jean Claude Junqua, PSTL, S.Barbara and
+  Prof. Chris Wellekens, Institut Eurecom, Sophia Antipolis (see attached
+  files)
+  
+  -ACM Transactions on Computer-Human Interaction  (TOCHI)
+  Special Issue on Mobile and adaptive conversational interfaces
+  Submission deadline: JUNE 1st 2002
+  Gust editors:  Sharon Oviatt (oviatt@cse.ogi.edu) and Stephanie Seneff
+  (seneff@sls.lcs.mit.edu)  (see attached files)
+
+  -Speech Communication 
+  Special Issue on Recognition and Organization of Real-World Sound:
+  Papers related to the 2001 Workshop on 
+          Consistent and Reliable Acoustic Cues, CRAC-2001
+  Special issue editors:
+    Dan Ellis, Columbia University (USA) dpwe@ee.columbia.edu
+    Martin Cooke, Sheffield University (UK) m.cooke@dcs.shef.ac.uk
+  Updates/information will appear on the CRAC website, 
+  	http://www.ee.columbia.edu/crac/   (see attached files)
+
+  -Papers accepted for future publication in Speech Communication.
+   Full text available on http://www.sciencedirect.com for Speech 
+   Communication subscribers and subscribing institutions. Click 
+   on Publications and then on Speech Communication. The list of 
+   Papers in press appear and a .pdf file for each paper is available.
+      checked docs: display checked docs 
+
+  1. Age differences in the influence of metrical structure on phonetic
+    identification, In Press, Uncorrected Proof, Available online 4 March 2002
+    Shari R. Baum
+  2.Korean large vocabulary continuous speech recognition with morpheme-based 
+    recognition units, In Press, Uncorrected Proof, Available online 4 March
+    2002
+    Oh-Wook Kwon and Jun Park
+  3.Overall risk criterion estimation of hidden Markov model parameters, 
+    In Press, Uncorrected Proof, Available online 4 March 2002
+    Janez Kaiser, Bogomir Horvat and Zdravko Kai
+  4.Validation of the revised STIr method, In Press, Uncorrected Proof
+    Available online 4 March 2002
+    Herman J. M. Steeneken and Tammo Houtgast
+  5.Phoneme-group-specific octave-band weights in predicting speech 
+    intelligibility, In Press, Uncorrected Proof, Available online 
+    23 February 2002
+    Herman J. M. Steeneken and Tammo Houtgast
+  6.A hybrid syllable recognition system based on vowel spotting, In Press,
+    Uncorrected Proof, Available online 23 February 2002
+    John Sirigos, Nikos Fakotakis and George Kokkinakis
+  7.Enhancing foreign language tutors ¯ in search of the golden speaker, 
+    In Press, Uncorrected Proof, Available online 20 February 2002
+    Katharina Probst, Yan Ke and Maxine Eskenazi
+  8.Linear scaling of vowel-formant ensembles (VFE's) in consonantal contexts, 
+    In Press, Uncorrected Proof, Available online 20 February 2002
+    David J. Broad and Frantz Clermont
+  9.Use of voicing features in HMM-based speech recognition, In Press,
+    Uncorrected Proof, Available online 20 February 2002
+    David L. Thomson and R. Chengalvaraya       
+ 10.Auditory, visual, and audiovisual clear speech, In Press, Uncorrected 
+    Proof, Available online 20 February 2002
+    Jean-Pierre Gagné, Anne-Josée Rochette and Monique Charest
+ 11.Feature domain compensation of nonstationary noise for robust speech
+    recognition, In Press, Uncorrected Proof, Available online 20 February 2002
+    Nam Soo Kim
+ 12.Analysis, enhancement and evaluation of five pitch determination techniques,
+    In Press, Uncorrected Proof, Available online 20 February 2002
+    Peter Veprek and Michael S. Scordilis
+ 13.On-line incremental speaker adaptation for broadcast news transcription, 
+    In Press, Uncorrected Proof, Available online 20 February 2002
+    Zhipeng Zhang, Sadaoki Furui and Katsutoshi Ohtsuk       
+ 14.Quadratic classifier with sliding training data set in robust recursive 
+    AR speech analysis, In Press, Uncorrected Proof, Available online 
+    20 February 2002
+    Milan . Markovi, Milan M. Milosavljevi and Branko D. Kovaevi       
+ 15.Combining acoustic and articulatory feature information for robust 
+    speech recognition, In Press, Uncorrected Proof, 
+    Available online 20 February 2002
+    Katrin Kirchhoff, Gernot A. Fink and Gerhard Sagerer
+ 16.A Bayesian prediction approach to robust speech recognition and 
+    online environmental learning, In Press, Uncorrected Proof, 
+    Available online 20 February 2002
+    Jen-Tzung Chien 
+ 17.An adaptive short-term postfilter based on pseudo-cepstral representation 
+    of line spectral frequencies, In Press, Uncorrected Proof, Available 
+    online 20 February 2002
+    Hong Kook Kim and Hong-Goo Kang
+ 18.An integrated study of speaker normalisation and HMM adaptation for 
+    noise robust speaker-independent speech recognition, In Press, 
+    Uncorrected Proof, Available online 20 February 2002
+    Ramalingam Hariharan and Olli Viikki
+ 19.Estimation of the signal-to-noise ratio with amplitude modulation 
+    spectrograms, In Press, Uncorrected Proof, 
+    Available online 20 February 2002
+    Jürgen Tchorz and Birger Kollmeier
+ 20.Testing the correlation of word error rate and perplexity, 
+    In Press, Uncorrected Proof, Available online 20 February 2002
+    Dietrich Klakow and Jochen Peters
+ 21.Thematic indexing of spoken documents by using self-organizing maps, 
+    In Press, Uncorrected Proof, Available online 20 February 2002
+    Mikko Kurimo     
+ 22.Telephone speech quality prediction: towards network planning and 
+    monitoring models for modern network scenarios, In Press, Uncorrected Proof,
+    Available online 20 February 2002
+    Sebastian Möller and Alexander Raake
+ 23.Robust speaker verification with state duration modeling, In Press, 
+    Uncorrected Proof, Available online 20 February 2002
+    Nestor Becerra Yoma and Tarciano Facco Pegoraro
+ 24.A segmental speech coder based on a concatenative TTS, In Press, 
+    Uncorrected Proof, Available online 20 February 2002
+    Ki-Seung Lee and Richard V. Cox
+ 25.Cross-language use of acoustic information for automatic speech recognition,
+    In Press, Uncorrected Proof, Available online 20 February 2002
+    C. Nieuwoudt and E. C. Botha
+ 26. A segmental-feature HMM for continuous speech recognition based on a 
+     parametric trajectory model, In Press, Uncorrected Proof, 
+     Available online 20 February 2002
+     Young-Sun Yun and Yung-Hwan Oh
+ 27. User evaluation of the M kiosk, In Press, Uncorrected Proof, 
+     Available online 20 February 2002
+     L. Lamel, S. Bennacef, J. L. Gauvain, H. Dartigues and J. N. Temem      
+ 28. Systematic errors in the formant analysis of steady-state vowels, 
+     In Press, Uncorrected Proof, Available online 20 February 2002
+     Gautam K. Vallabha and Betty Tuller
+ 29. Intelligibility evaluation of GSM coder for Mandarin speech using CDRT, 
+     In Press, Uncorrected Proof, Available online 20 February 2002
+     Ian McLoughlin, Zhongqiang Ding and Eng Chong Tan
+ 30. Factors affecting the identification of concurrent and overlapping
+     approximants, In Press, Uncorrected Proof, 
+     Available online 20 February 2002
+     W. A. Ainsworth     
+ 31. Speech act modeling in a spoken dialog system using a fuzzy 
+     fragment-class Markov model, In Press, Uncorrected Proof, 
+     Available online 20 February 2002
+     Chung-Hsien Wu, Gwo-Lang Yan and Chien-Liang Lin
+ 32. Dynamic programming method for temporal registration of three-dimensional
+     tongue surface motion from multiple utterances, In Press, 
+     Uncorrected Proof, Available online 20 February 2002
+     Changsheng Yang and Maureen Stone
+ 33. Diphone subspace mixture trajectory models for HMM complementation, 
+     In Press, Uncorrected Proof, Available online 20 February 2002
+     K. Reinhard and M. Niranjan
+ 34. Automatic transcription of broadcast news data, In Press,
+     Uncorrected Proof, Available online 20 February 2002
+     David S. Pallett, Lori Lamel
+ 35. The role of the National Institute of Standards and Technology in 
+     DARPA's Broadcast News continuous speech recognition research program, 
+     In Press, Uncorrected Proof, Available online 20 February 2002
+     David S. Pallett
+ 36. An overview of broadcast news corpora, In Press, Uncorrected Proof
+     Available online 20 February 2002
+     David Graff
+ 37. Connectionist speech recognition of broadcast news, In Press, 
+     Uncorrected Proof, Available online 20 February 2002
+     A. J. Robinson, G. D. Cook, D. P. W. Ellis, E. Fosler-Lussier, 
+     S. J. Renals and D. A. G. Williams
+ 38. The development of the HTK Broadcast News transcription system: 
+     an overview, In Press, Uncorrected Proof, 
+     Available online 20 February 2002
+     P. C. Woodland
+ 39. Automatic transcription of Broadcast News, In Press, Uncorrected
+     Proof, Available online 20 February 2002
+     S. S. Chen, E. Eide, M. J. F. Gales, R. A. Gopinath, D. Kanvesky and P.
+     Olsen
+
+- Volume 31 of the Journal of the International Phonetic Association 
+  is now available online. ISSN 0025-1003
+  Published twice a year by Cambridge University Press
+  http://journals.cambridge.org/journal_journaloftheinternationalphoneticassoc
+iation
+
+ -Natural Language Engineering: Volume 7 Issue 04 now online.
+  ISSN 1351-3249
+  Published four times a year by Cambridge University Press
+  Electronic sample copy available at:
+  http://journals.cambridge.org/journal_naturallanguageengineering 
+  (see attached files)
+
+
+===============================================================================
+JOB OPENINGS
+================
+  -ASSISTANT PROFESSORSHIP IN SPEECH COMMUNICATION
+  at GRAZ UNIVERSITY OF TECHNOLOGY, GRAZ, AUSTRIA (see attached files).
+  
+  -RESEARCH POSITIONS IN NATURAL INTERACTIVE SYSTEMS AT NISLAB, DENMARK
+   (see attached files)
+
+  -Senior speech scientists and tenure track assistant professor positions
+   available at IDIAP Martigny Switzerland
+   http://www.idiap.ch/cgi-bin/w3-msql/open-positions/open-positionsNF.html
+	and
+   http://admwww.epfl.ch/pres/signal_inf.html for further information.
+   (see attached files)
+
+  -Professor in apllied physics: Speech Technology and Acoustic Communication
+   Carl von Ossietzky Universitaet, OLDENBURG FACHBEREICH 8 Physik
+   (see attached file job.pdf)
+
+==============================================================================
+
+ FUTURE ISCA TUTORIAL AND RESEARCH WORKHOPS (ITRW) 
+==================================================
+  
+  Publication policy:
+  Hereunder, you will find very short announcements of future events. The
+  full call for participation appears in attached files only once  and
+  later referred to a previous issue of ISCApad.
+  See also our Web pages (http://www.isca-speech.org) on conferences and
+  workshops.
+
+-ITRW on TEMPORAL INTEGRATION IN THE PERCEPTION OF SPEECH
+  Aix-en-Provence, France, 8-10 April 2002
+  mailto:tips@lpl.univ-aix.fr
+  http://www.lpl.univ-aix.fr/~tips
+  (see ISCApad40)
+
+   - ITRW on MULTI-MODAL DIALOGUE IN MOBILE ENVIRONMENTS(IDS'02)
+  June 17-21, 2002 , Kloster Irsee, Germany
+  http://www.sigmedia.org/ids02 (see ISCApad41)
+  EXTENDED DEADLINE  MARCH 4.
+
+  -ISCA Tutorial and Research Workshop
+  Pronunciation Modeling and Lexicon Adaptation for Spoken Language
+  Technology
+  September 14-15, 2002
+  Aspen Lodge, Estes Park, Colorado, USA
+  http://www.clsp.jhu.edu/pmla2002/ (see ISCApad42 and 44)
+
+  - ITRW on Advanced ASR for Telecom Applications
+  Palais des Papes, Avignon, France, 27-29 November 2002
+  Provisional website: http://smada.research.kpn.com
+  (Click on Events and Activities)
+  (see ISCApad40)
+
+
+  - MMSP-02 (IEEE Signal Processing Society / ISCA)
+  2002 International Workshop on Multimedia Signal Processing
+  St. Thomas, US Virgin Islands, December 9-11, 2002
+  http://mmsp02.njit.edu
+  (see ISCApad40)
+
+  - First ITRW on AUDITORY QUALITY OF SYSTEMS
+  Akademie Mont-Cenis, Germany, 23-25 April 2003
+  Contact person: Ute Jekosch
+  Institute of Communication Acoustics
+  Ruhr-University Bochum
+  D-44780 Bochum, Germany
+  Email:  jekosch@ika.ruhr-uni-bochum.de
+  Phone:  +49 234 322 2495
+  Fax:    +49 234 321 4165
+  Web:    http://www.ika.ruhr-uni-bochum.de
+
+===========================================================================
+FUTURE ISCA SUPPORTED EVENTS
+============================
+
+-HLT 2002
+  March 24-27, 2002
+  Catamaran Resort Hotel in San Diego, California
+  http://hlt2002.org. (see ISCApad42 and 44)
+
+
+  -Speech Prosody 2002
+  11-13 April 2002, Aix en Provence  (France)
+  http://www.lpl.univ-aix.fr/sp2002/
+
+  -The Fifth Symposium on Natural Language Processing 2002
+  Oriental COCOSDA Workshop 2002
+  Hua Hin, Prachuapkirikhan, Thailand, 9-11 May 2002
+  http://kind.siit.tu.ac.th/snlp-o-cocosda2002/ or
+  http://www.links.nectec.or.th/itech/snlp-o-cocosda2002/
+  (see ISCApad40)
+
+  -International Conference on Audio,Speech and Signal Processing
+  (ICASSP2002)
+  Orlando (Florida) May 13-17.
+  Chairman: Fred Taylor (University of Florida
+  Techn.Chairmen: Jose Principe (University of Florida) and Herve Bourlard
+  (IDIAP/EPFL, Switzerland).
+  http://www.icassp2002.com
+
+  -LREC 2002
+  Las Palmas,
+  27th May 2002-2nd June 2002  (see ISCApad42)
+  http://www.lrec-conf.org
+
+
+  -NATO Advanced study institute on Dynamics of Speech Production and
+  Perception
+  June 23-July 6, 2002, Il Cioccio, Italy
+  Organizing Committee:
+  Pierre L. Divenyi, Director
+  Klára Vicsi, Co-Director
+  (see ISCApad42)
+
+  - XXlVèmes Journées d'Études sur la Parole (JEP 2002)
+  24-27 juin 2002
+  NANCY, France
+  Organisées par le LORIA et l'AFCP
+  Co-organisées avec TALN
+  http://www.loria.fr/projets/JEP/
+
+  -3rd SIGdial Workshop on Discourse and Dialogue
+   Philadelphia, Pennsylvania, July 11 and 12, 2002
+   Just following the 40th Anniversary ACL. (see attached files)
+
+   -IEEE 2002 WORKSHOP ON SPEECH SYNTHESIS
+  11-13 September 2002, Santa Monica, CA
+  Dedicated to the memory of Michael Macon
+  Sponsored by the IEEE Signal Processing Society
+  A satellite event of ICSLP 2002  (see ISCApad45)
+  http://www.research.att.com/conf/ttsworkshop/
+
+ -7th International Conference on Spoken Language Processing (ICSLP 2002)
+   September 16 - 20, 2002
+   Adams Mark Hotel and Conference Center
+   Denver, Colorado
+   http://www.icslp2002.org  (see ISCApad43)
+
+  -At ICSLP 2002,
+   Special session on "NOISE ROBUST RECOGNITION - Robust Algorithms and 
+   a  Comparison of their Performance on the "Aurora 2 & 3" Databases" 
+   Submission of full paper for publication:               1 May 2002
+	(results on Aurora databases must be included)
+   Notification of acceptance:                            10 June 2002
+   ICSLP Special Session:                   day TBD in 17-20 Sept 2002 
+   http://www.icslp2002.org/papers/index.html  (see ISCApad 45)
+
+
+  -International Symposium  on Past, Present and Future of the Speech
+   Transmission Index honouring the work of Herman Steeneken and Tammo Houtgast
+   24 and 25 October 2002, Soesterberg, The Netherlands
+   http://wwww.sti-symposium.org  (see attached files)
+
+=============================================================================
+
+FUTURE SPEECH SCIENCE AND TECHNOLOGY EVENTS
+===========================================
+  
+  -InSTIL 2002 Symposium
+  http://dbs.tay.ac.uk/instil
+  Speech Technology in the Learning and Assistive Interface
+  San Diego State University
+  25-26 March 2002
+  Advance Notice, Preliminary Registration and Call for Papers
+  InSTIL is a Special Interest Group of CALICO, EUROCALL and ISCA
+  and an affiliate of IALLT (see ISCApad41)
+   
+  -Voice World Europe
+  9-11 April 2002
+  Olympia Conference Centre
+  London, UK
+  http://www.voice-world.com/voice2002EU
+      
+  -Pre-conference Workshop at CHI2002 (conference on Human-Computer
+  Interaction),
+  "Robustness in Speech Based Interfaces: Sharing the Tricks of the
+  Trade"
+  Sunday April 21,2002
+  http://www.ida.liu.se/~nlplab/chi-ws-02/cfp.shtml
+  (see ISCApad43)
+   
+  -First International Workshop on
+  Scalable Natural Language Understanding
+  ScaNaLU 2002
+  May 23-24 2002, Villa Bosch, Heidelberg, Germany
+  http://www.eml.org/SCANALU (see ISCApad43)
+  
+ 
+ -Workshop on
+  Portability Issues in Human Language Technologies
+  A satellite event of LREC 2002 ,1st June 2002, 
+  Las Palmas, Canary Islands - Spain  (see ISCApad45)
+  http://www.lrec-conf.org/lrec2002/
+  Contact person: Boyan.Petek@Uni-Lj.si
+  
+  
+  -TALN 2002
+  Traitement Automatique des Langues Naturelles
+  Palais des Congres de Nancy
+  June 24 - 27 2002
+  organized by the ATILF Laboratory  and the LORIA
+  http://www.loria.fr/projets/TALN
+  taln2002@loria.fr (see ISCApad43)
+ 
+  -Final Call for Papers: 
+   Second International Natural Language Generation Conference (INLG2002)
+   NOTE: Special Theme on Generation for Spoken Language
+   PAPER SUBMISSION DEADLINE: FEBRUARY 14, 2002.  
+   Simultaneous submission to other conferences permissible.
+   Conference web site: http://inlg02.cs.columbia.edu/
+		(see ISCApad45)
+ 
+  -COLING-2002: Call for Papers
+  19th International Conference on Computational Linguistics
+  August, 24 - September, 1, 2002
+  Howard International House, Taipei, Taiwan
+  Academia Sinica, ACLCLP and Tsing Hua University
+  The International Committee on Computational Linguistics
+  URL: http://www.coling2002.sinica.edu.tw/  (see ISCApad43)
+  
+  -7th International Workshop Speech and Computer (SPECOM'2002)
+   ROBUST SPEECH UNDERSTANDING (RSU)problem and some closely connected
+   aspects.
+   02-05 September 2002
+   St.-Petersburg, Russia
+   Organized by St-Petersburg Institute for Informatics and Automation of
+   the Russian Academy of Sciences (SPIIRAS)
+   E-mail: specom@mail.iias.spb.su
+   http://www.spiiras.nw.ru/eng/structure/speech.htm (see ISCApas41)
+
+  -EDILOG 2002   Call for papers
+        SIXTH WORKSHOP ON THE SEMANTICS AND PRAGMATICS OF DIALOGUE
+                         Edinburgh University
+                           Sept 4th-6th 2002
+                  http://www.ltg.ed.ac.uk/edilog/
+   	IMPORTANT DATES:
+	Abstracts due: May 10th
+	Acceptance notice: July 5th
+	Final version due: August 9th
+	Conference: Sept 4th-6th
+
+  -EUSIPCO-2002
+  XI European Signal Processing Conference
+  September 3-6, 2002 Toulouse, France
+  http://www.tesa.prd.fr/eusipco2002/  (see ISCApad42)
+  
+  -Fifth International Conference on TEXT, SPEECH and DIALOGUE
+  (TSD 2002)
+  Brno, Czech Republic, 9-12 September 2002  (see ISCApad43)
+  http://www.fi.muni.cz/tsd2002/
+ 
+  -3rd Biennial ICVPB:  International Conference on Voice Physiology and
+  Biomechanics  (in conjunction with the 7th ICSLP)
+  Denver, USA, 14-16 September 2002
+   http://www.nwu.edu/csd/ICVPB/   (see ISCApad43)
+  
+   -UKROBRAZ-2002 - FIRST ANNOUNCEMENT
+   The Sixth All-Ukrainian International Conference on Signal/Image Processing
+   and Pattern Recognition (UKROBRAZ-2002)
+   The Conference will be held from the 8 to 12 of October 2002 
+   in NAS Cybernetics Centre (40 Academician Hlushkov Ave, Kyjiv 03680, Ukraine)
+    Deadline 1st August 2002 (see attached files)
+
+  -8th INTERNATIONAL SYMPOSIUM ON SOCIAL COMMUNICATION
+   Center for applied linguistics
+   Santiago de Cuba
+   January 20-24, 2003
+   Dr. Eloina Miyares Bermudez
+   E-mail: leonel@lingapli.ciges.inf.cu  (see attached files)
+================================================================================
+

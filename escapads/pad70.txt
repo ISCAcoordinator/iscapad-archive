@@ -1,0 +1,912 @@
+============================================================================
+ISCApad number 70 March 11th 2004 
+============================================================================
+Dear ISCA members,
+
+The regular date of issue is the first week of each month. 
+Do not forget to send the information 
+you want to display for the members in time to be included (last week of 
+each month). 
+
+Chris Wellekens
+
+
+TABLE OF CONTENTS
+=================
+*ISCA News
+
+*COurses, internships, data bases, softwares
+
+*Job openings
+
+*Journals and Books
+
+*Future ISCA Tutorial and Research Workshops (ITRW)
+
+*Future ISCA supported events
+
+*Future Speech Science and technology events 
+
+=============================================================================
+ISCA NEWS
+=========
+
+- 
+* Third CHRISTIAN BENOIT AWARD
+*
+* deadline April 30th, 2004
+**************************************************************
+
+The Christian Benoît Award is delivered periodically
+by the Association Christian Benoit (**). It is given
+to promising young scientists in the domain of Speech
+Communication. The Award provides financial support
+for the development of a multi-media project promoting
+the work of these young scientists, and is valued at
+7,622 Euros.
+
+The first award was delivered to Tony Ezzat from MIT
+in June 2000, for his research in Audiovisual Speech
+Synthesis, and the second award to Johanna Barry from
+University of Melbourne in September 2002 for her work
+on the acquisition of lexical tones in profoundly
+hearing-impaired speakers using a cochlear implant.
+
+The third award will be delivered this year to ANY
+PROJECT IN THE FIELD OF AUDIO VISUAL SPEECH
+COMMUNICATION. Candidates should be in the final
+stages of their doctoral research or within the five
+years following their PhD.
+
+The Prix Benoît award will offer financial support to
+develop a multi-media project which (a) demonstrates
+the candidate's research in a way that helps launching
+that candidate's career, and (b) leverages electronic
+publishing technologies intelligently so as to
+facilitate the widest possible dissemination of this
+content.
+
+In the application, the candidate should provide
+-- a statement of research interest,
+-- a detailed curriculum vitae, and
+-- a description of the proposed
+multi-media project.
+
+If the project already exists, a copy or link should
+be provided along with the application.
+
+Applications should be sent to Pascal Perrier
+(perrier@icp.inpg.fr <mailto:perrier@icp.inpg.fr>) and received by Friday April
+30th, 2004. Electronic submissions are mandatory.
+
+The successful candidate will be notified by June 1st
+and invited to make a brief presentation of his/her
+work at the ICSLP'2004 Conference in Jeju (Jeju
+Island, Korea).
+Travel expenses for attendance at the Award ceremony
+will be provided by the Christian Benoît Association.
+For further information, please contact Pascal
+Perrier.
+
+** The Christian Benoît Association is a nonprofit
+organization, whose
+purpose is to facilitate the development of research
+projects in the field of speech communication.
+Established in honor of Christian Benoît, French CNRS
+researcher in the field of speech communication who
+died on the 26th of April, 1998, at the age of 41, the
+Award places special emphasis on multimedia
+representations of ongoing research
+
+=============================================================
+
+
+- CALL TO ALL MEMBERS: ISCA is looking to improve its website
+(www.isca-speech.org) and would very much welcome feedback from its
+members. If you have a few minutes to spend browsing through the current
+site, we'd be very grateful for any feedback that you could provide on its
+style and content. Please send your comments by email to the ISCA
+Secretary, Valerie Hazan, at the following address: val@phon.ucl.ac.uk
+
+
+================================================================
+
+
+-New development on membership services : online access to the Speech Communication 
+journal at a discounted rate. 
+The online subscription gives members access not only to the current year's volumes but also 
+to the Speech Communication archive dating back to 1995. If you are interested in subscribing 
+either to the paper version alone or to the paper version+online access, please indicate 
+this on the renewal form
+(http://www.isca-speech.org/Apply_member.html <http://www.isca-speech.org/Apply_member.html>) 
+and will be billed directly by Elsevier.
+
+Individual, FULL member and STUDENT : paper version only: 85 EUR
+Individual, FULL member and STUDENT : paper version + online access*: 95 EUR
+Institutional Member, paper version only : 600 EUR
+
+=============================================================
+
+-ISCApad publishes now a list of accepted papers for publication 
+in Speech Communication. These papers can be also viewed on 
+the website ofb bScienceDirect (http://www.sciencedirect.com) 
+if your institution has subscribed to Speech Communication. 
+============================================================== 
+-ISCA Grants are available for students attending meetings. 
+Even if no information on the grants is advertised on 
+the conference announcement,students may apply. 
+For more information: http://www.isca-speech.org
+
+
+==============================================================================
+COURSES, DATABASES, SOFTWARES
+=============================
+- German-French Summerschool on Cognitive and physical models of speech 
+production, perception and perception-production interaction 
+sponsored by the German French University (DFH) Saarbrucken. 
+19th-24th of September 2004 in Lubmin, Germany (Baltic Sea). 
+contact: sommer_org@zas.gwz-berlin.de
+(see ISCApad 69)
+
+-Information on on-going theses could be very useful for 
+thesis supervisors, researchers as well as PhD students.
+A list of speech theses is available at http://HLTheses.elsnet.org 
+
+
+===========================================================================
+JOB OPENINGS (have also a look at http://www;isca-speech.org Jobs as well as 
+http://www.elsnet.org Jobs)
+===========================================================================
+1.
+POST-DOC Position at Institut Eurecom. 
+Department: Multimedia Communications .
+Description:
+Eurecom (<http://www.eurecom.fr>) is an international teaching and research institute , 
+founded in 1991 as a joint initiative by Ecole Polytechnique Federale de Lausanne (EPFL) 
+and Ecole Nationale Superieure des Telecommunications (ENST- Paris).
+It welcomes students from several engineering schools and universities ENST Paris, 
+ENST Brittany, INT Evry, EPFL, ETHZ (Zurich), Helsinki University of Technology, 
+Politecnico di Torino...They receive an education in Communications Systems (Networking, 
+Multimedia, Security, Mobile Communications, Web services...)
+Professors, lecturers and PhD students conduct research in these domains. 
+Speech processing is under the responsibility of Professor Chris Wellekens 
+in the Dpt Multimedia Communications.
+Spoken languages at the Institute are French end English for the 
+lectures. English is the usual language for research exchanges.
+Speech research involves speaker identification using speaker clustering 
+or eigenvoices, phonemic variabilities of lexicons, optimal feature extraction, Bayesian 
+networks and variational techniques, navigation in audio databases (segmentation in speakers, 
+wordspotting,...).
+
+The following jobs are open in the framework of a EU project that will start 
+by February 2004.
+
+Job description: POST DOC or RESEARCH ENGINEER
+
+The European project DIVINES, a STREP/ 6th FP has been accepted 
+by the Commission and will start in January 2004. Eight labs and 
+companies are partners:
+Multitel (B), Eurecom (F), France Telecon R/D (F), University of 
+Oldenburg (D), Babeltechnologies (B), Loquendo (I),
+Politecnico di Torino (I), LIA (F).
+The aim of the project is to analyse the reasons why recognizers are 
+unable to reach the human recognition rates even in the case of 
+lack of semantic content. All weaknesses will be analyzed at the level 
+of feature extraction, phone and lexical models. Focus will be
+put on intrinsic variabilities of speech in quiet and noisy environment 
+as well as in read and spontaneous speech. The analysis will not be
+restricted to tests on several databases with different features and 
+models but will go into the detailed behavior of the algorithms
+and models. Suggestions of new solutions will arise and be 
+experimented. The duration of the project is for 3 years.
+
+The Speech group is looking for a Post-doc student who acquired a 
+hands-on practice of speech processing. He/she must have an excellent
+practice of signal and speech analysis as well as a good knowledge of 
+optimal classification using Bayesian criteria. He/she must be
+open-minded to original solutions proposed after a rigorous analysis of 
+the low level phenomena in speech processing. Fluency in
+english is mandatory (write, understand and speak). He/she should be able to 
+represent Eurecom at the periodical meetings. Ability to
+work in a small team is also required. 
+
+Application.
+-send a detailed resume (give details on your activity since your PhD 
+graduation)
+-send a copy of your thesis report (either as a a printed document or as 
+a CDROM) DO NOT attach your thesis in an e-mail!
+-send a copy of your diploma
+-send the names and email addresses of two referees.
+-send the list of your publications (you must have several)
+
+to Professor Chris J. Wellekens, Dpt of Multimedia Communications, 2229 
+route des Cretes, BP 193, F-06904 Sophia Antipolis Cedex, France
+
+
+Application.
+-send a detailed resume
+-send a copy of your graduation project report or Master thesis (either 
+as a printed document or as a CDROM) DO NOT attach your report in 
+an e-mail!
+-send a copy of your diploma
+-send the names and email addresses of two referees.
+-send the list of your publications (if any)
+
+to Professor Chris J. Wellekens, Dpt of Multimedia Communications, 2229
+route des Cretes, BP 193, F-06904 Sophia Antipolis Cedex, FRANCE
+
+Additional informations
+
+Contact Professor Chris Wellekens at christian.wellekens@eurecom.fr 
+<mailto:christian.wellekens@eurecom.fr>.
+(<http://www.eurecom.fr/~welleken>)
+
+
+_______________________________________________
+2.Speech Tech Positions at Multitel, Belgium
+
+- Junior speech technologies engineer
+- Experienced speech technologies engineer
+
+* MULTITEL:
+MULTITEL (<http://www.multitel.be>) is a competency center that
+has stepped out from the Faculté Polytechnique de Mons, Belgium
+(<http://www.fpms.ac.be>). The activities include innovative
+research and developement in the fields of speech processing, image
+processing, telecommunications and networking.
+MULTITEL has a strong expertise in speech technologies through
+participation to national and international research and development
+projects.
+
+* Positions and profiles:
+Multitel is seeking to strenghten its Speech Technologies
+Group. Candidates with M.S. or Ph.D. degrees in Electrical
+Engineering, Computer Science and related fields are invited to submit
+their application. The candidates will be fluent in english and
+willing to learn french.
+
+Junior candidates (B.S. or M.S. degree) are sought. They will have good
+programming skills (C/C++), autonomy and the required ability to work
+in an team. Qualifications and knowledge in the relevant fields
+of signal processing, speech processing, statistical inference,
+data mining and human-computer interfaces are highly encouraged.
+
+We also seek candidates with Ph.D. degree or similar R&D experience in
+the academia or industry (> 4 years). We expect candidates with
+hand-on experience an a demonstrated record of achievements in
+pre-competitive and/or applied research in the relevant fields of
+sound and speech processing, ASR decoding technology, voice-driven
+systems, natural language processing applied to ASR. The position will
+offer the opportunity to exploit and extend your talents in applied
+research projects with a pan-european dimension (EC supported and Eureka
+projects).
+
+These positions offer competitive salary and benefits.
+
+* Applications (Ref. 2004/01)
+You are invited to fax and send applications including an application
+letter with a statement of R&D interests, and a CV to the following
+address (please include the reference number in you application letter) :=MULTITEL asbl
+Service du recrutement
+Parc Scientifique Initialis
+Avenue Copernic, 1
+7000 MONS
+BELGIUM
+Fax: +32(0)65/37.47.29
+
+_____________________________________________________________________________
+
+3. PhD positions at the Computer Science Dpt of the University of Sheffield (UK)
+Funding is available for the following PhD projects:
+
+1. Learning to recognise speech in everyday noisy environments
+2. Simultaneous talk in conversation: a natural laboratory for investigating speech processing
+3. Automatic classification of merchant ship acoustic signatures
+
+See http://www.dcs.shef.ac.uk/~martin/rs2004.pdf <http://www.dcs.shef.ac.uk/~martin/rs2004.pdf> for details. 
+For further information and an application form, please contact
+
+Professor Martin Cooke
+Department of Computer Science
+University of Sheffield 
+Regent Court, 211 Portobello Street
+Sheffield S1 4DP
+
+Email: =m.cooke@dcs.shef.ac.uk <mailto:m.cooke@dcs.shef.ac.uk
+Tel: +44 (0)114 2221822
+
+
+
+4.RESEARCH OPPORTUNITIES IN THE AMI TRAINING PROGRAMME
+
+
+AMI (Augmented Multiparty Interaction, www.amiproject.org) is an integrated 
+project funded by the EC Framework 6 programme from January 2004 for 3 years.
+
+AMI is concerned with multimodal technologies to support human interaction, in 
+the context of smart meeting rooms and remote meeting assistants. The project 
+aims to develop new tools for understanding, searching and browsing meetings 
+data captured from a wide range of devices, as part of an integrated multimodal 
+group communication. AMI will thus address a range of multidisciplinary research 
+including natural speech recognition, speaker tracking and segmentation, visual 
+shape tracking, gesture recognition, multimodal dialogue modelling, meeting 
+dynamics, summarisation, browsing and retrieval.
+
+AMI supports a training programme whose objective is to provide opportunites for 
+undergraduates, masters students, Ph.D. students and postdoctoral researchers to 
+take part in AMI. 
+
+* The training programme funds internships and exchanges.
+* Visits typically occupy at least 3 months for undergraduates and masters 
+students and at least 6 months for Ph.D. students and postdoctoral researchers.
+* Funding covers travel and living expenses, but not salary. Living expenses 
+will typically be 1250 Euro/month.
+* The programme is open to all, but priority is given to 
+researchers who are members of AMI teams, 
+researchers who intend to visit AMI teams,
+researchers who can demonstrate close connections with AMI research,
+proposals with an industrial component,.
+* A specific programme funds visits of 6 months or more to the International 
+Computer Science Institute, Berkeley, CA. In this case typical living expenses 
+are 2000 Euro/Month. For Ph.D. students and postdoctoral researchers, visits to 
+ICSI will typically be at least 6 months. Senior scientists are also encouraged 
+to apply, in which case proposals for shorter visits will also be entertained.
+
+HOSTING SITES
+
+AMI's 15 partners and associated companies and institutions (details on 
+www.amiproject.org) will act as hosts for the training programme. The project is 
+jointly managed by IDIAP (CH) and The University of Edinburgh (UK). The training 
+programme is managed by the University of Sheffield (UK).
+
+HOW TO APPLY
+
+The application form can be downloaded from 
+http://www.dcs.shef.ac.uk/~linda/AMI/training.htm. 
+
+You will need the written support of your home institution and the host 
+institution. You will also need an academic reference.
+
+Enquiries may be addressed to Linda Perna, AMI training programme administrator, 
+l.perna@dcs.shef.ac.uk.
+
+WHEN TO APPLY
+
+You can apply at any time but applications will be considered on a quarterly 
+basis, with deadlines of 31st March, 15th June, 15th September and 15th 
+December.
+
+Professor Phil Green
+AMI Training Manager
+Department of Computer Science
+University of Sheffield
+Regent Court
+211 Portobello St.,
+Sheffield S1 4DP
+UK
+
+phone: (44) 114 22 21828
+fax: (44) 114 22 21810
+email: p.green@dcs.shef.ac.uk
+www: http://www.dcs.shef.ac.uk/people/P.Green/
+
+
+
+
+5.New Job Opportunities at ELRA/ELDA
+EVALUATION DEPARTMENT
+
+ELDA has been strongly expanding its activities in the
+evaluation of Human Language Technologies (HLT).
+The evaluation department at ELDA exists to promote
+HLT evaluation activities in Europe, and to act as a
+clearing house for this area with the support of a network
+of evaluation units based on a large number of European
+institutes, both public research centres and private companies.
+In the context of two projects, funded by the European Union's
+6th Framework Programme for the Information Society, ELDA is
+seeking to fill a number of positions:
+
+1/ Department director:
+
+He/she will be in charge of managing ELDA's activities related to
+evaluation and co-ordinating the work of the evaluation team and the
+ELRA network of evaluation centres.
+
+Profile:
+> - Advanced degree in computer science, computational linguistics,
+> library and information science, knowledge management or similar fields
+> - Experience and/or good knowledge of the evaluation programmes in
+> Europe, the US and Japan
+> - Experience in project management, including the management of
+> European projects
+> - Ability to work independently and as part of a team, in particular the
+> ability to supervise members of a multidisciplinary team
+> - Proficiency in English
+>
+> 2/ Junior engineers:
+>
+> The junior engineers will be involved in the specific activities of HLT
+> evaluation at ELDA in the framework of the European and international
+> projects mentioned above.
+>
+> Profile:
+> - Advanced degree in computer science, computational linguistics,
+> library and information science, knowledge management or similar fields
+> - Good knowledge of development under UNIX/Linux, including Perl
+> - Good knowledge of the evaluation programmes in Europe, the US
+> and Japan
+- Experience in project management, including the management of
+European projects
+- Ability to work independently and as part of a team
+- Proficiency in English
+
+Applications will be considered until the positions are filled. However,
+a final decision will be made by the end of January 2004. The positions
+are based in Paris and candidates should have the citizenship (or
+residency papers) of a European Union country.
+Salary: Commensurate with qualifications and experience.
+Applicants should email, fax, or post a cover letter addressing the points
+listed above together with a curriculum vitae to:
+
+Khalid CHOUKRI
+ELRA / ELDA
+55-57, rue Brillat Savarin
+75013 Paris FRANCE
+Tel: +33 1 43 13 33 33; Fax: +33 1 43 13 33 30
+Email: choukri@elda.fr <mailto:choukri@elda.fr>
+Websites: www.elda.fr <http://www.elda.fr> or www.elra.info <http://www.elra.info>
+
+The European Language Resources Association (ELRA) is a non-profit
+making organisation founded by the European Commission in 1995, with
+the mission of providing a clearing house for language resources and
+promoting Human Language Technologies.
+The Evaluations and Language resources Distribution Agency (ELDA) is 
+ELRA's operational body. ELDA identifies, collects, markets, evaluates and
+distributes language resources, and organises the evaluation of HLT, along
+with the dissemination of general information in the field of HLT.
+
+
+
+
+6. The Artificial Intelligence and Information Analysis (AIIA) Laboratory at
+the Department of Informatics, Aristotle University of Thessaloniki, Greece
+(Director Prof. Ioannis Pitas) invites applications from nationals of
+European Union Member States (Greek nationals are not elligible) or
+Associated States or any other State that have resided in the European Union
+for the last five years prior to the appointment for the following vacant
+research positions:
+Postdoctoral researcher(s)
+Predoctoral researcher(s). The applicant can preferably work towards
+a PhD degree during his/her appointment period.
+
+The minimal appointment period is one (1) year. Associated States at the
+date of this posting are: Bulgaria, Republic of Cyprus, Czech Republic,
+Estonia, Hungary, Latvia, Lithuania, Poland, Romania, Slovakia, Slovenia,
+Iceland, Liechtenstein, Norway, Israel.
+The applicants are required to prove related research experience in any of
+the following topics:
+· speech processing
+· speech recognition
+· speech synthesis
+· development of talking heads
+The positions are financed partially by the European Union Research and
+Training Network (RTN) "Multimodal Human Computer Interaction '' (MUHCI)
+and partially from other related FP6 projects. A very good knowledge of
+English is highly desirable.
+Prospective applicants should forward their resume (CV) and recommendation
+letters by fax or email to
+
+Assistant Professor Constantine Kotropoulos
+Department of Informatics
+Aristotle University of Thessaloniki
+Thessaloniki 54124, Box 451
+GREECE
+Tel: +30-2310-998225 Fax: +30-2310-998225
+E-mail: costas@zeus.csd.auth.gr
+
+
+=================================================================================
+
+JOURNALS and BOOKS
+====================
+-Call for Papers
+IEEE Signal Processing Magazine Special Issue on
+Speech Technology and Systems in Human-Machine Communication
+
+Over the past two decades, significant progresses are made in advancing
+speech technologies in multimodal/multimedia and human-machine
+communication. As the era of information age continues, the research in
+speech technologies is further acclerated by the advance of powerful
+computing devices, the data driven pattern recognition methods, and the
+need to generate machine understandable metadata for web cotents and
+other information sources. Although various speech systems are built and
+applied in numerous applications, the full potential of speech
+technologies in multimodal/multimedia communication still remains to be
+uncovered. This special issue is to fill the need of a comprehensive
+review of new approaches and advances of speech technologies under the
+broad perspective of intelligent human-machine communication. Speech
+technologies and systems touch upon many essential signal processing
+techniques, and they are in the core of multimodal/multimedia
+communication research. It is hoped that such a systematic and
+up-to-date overview of the field, including tutorials to well
+established or new techniques, can bring the awareness and applications
+of speech technologies closer to the general signal processing
+community. Review papers are solicited from the following non-exhaustive
+list of topics. The emphasis is on recent advances in current
+technologies and directions in furture research. Other related work is
+also welcome. 
+
+Scope of Topics:
++ Novel speech recognition techniques and systems
++ Novel speech understanding techniques and approaches in language
+modeling
++ Dialogue system design and architecture
++ Spoken document retrieval systems and their underlying technologies
++ Speech technologies in multimodal interaction and multimedia
+communication
++ Novel signal processing techniques for robust speech recognition
+(e.g., distant talker speech recognition) 
++ Novel techniques for audio-visual and multi-sensor, multimodal speech
+recognition
++ Facial animation synthesis and recognition 
+
+Submission Procedure:
+
+Prospective authors should submit their white papers to the web
+submission system at http://www.cspl.umd.edu/spm/, according to the
+following timetable. The desired length of white papers is 5 to 10
+pages. 
+
+White paper due: May 1, 2004
+Invitation notification: June 1, 2004
+Manuscript due: September 1, 2004
+Acceptance Notification: December 1, 2004
+Final Manuscript due: January 15, 2005
+Publication date: May, 2005
+
+Guest Editors:
+
+Li Deng,
+Microsoft Research
+Redmond, WA 98052, USA
+deng@microsoft.com
+
+Kuansan Wang
+Microsoft Research
+Redmond, WA 98052, USA
+kuansanw@microsoft.com
+
+Wu Chou
+Avaya Labs Research
+Rm. 2D34
+233 Mt. Airy Rd.
+Basking Ridge, NJ 07920
+wuchou@avaya.com 
+=================================================
+
+- Elsevier, the publisher of the official ISCA journal 
+Speech Communication, has one series of print copies 
+of all volumes of Speech Communication available for 
+a research institute that is active in speech research,
+but is not in a position to acquire the full archive 
+itself. Parties who are interested in this offer are 
+requested to state their interest to Hilde van
+der Togt (h.togt@elsevier.com <mailto:h.togt@elsevier.com>),
+who is as a Publishing Editor responsible for the 
+journal in Elsevier. ISCA and the Speech Communication 
+Editors will collaborate with Elsevier to select the 
+deserving institute amongst applicants.
+
+
+-IEEE Transactions on Speech and Audio Processing is preparing a 
+special issue on Data Mining of Speech, Audio and Dialog. 
+Submission deadline: July 1st, 2004 
+
+
+-Papers accepted for future publication in Speech Communication.
+Full text available on http://www.sciencedirect.com for Speech 
+Communication subscribers and subscribing institutions. Click 
+on Publications, then on Speech Communication and on Articles in press.
+The list of papers in press appear and a .pdf file for each paper is
+available.
+
+1. Wolfgang Minker , Udo Haiber , Paul Heisterkamp and Sven Scheible, 
+The SENECA spoken language dialogue system, Speech Communication, In Press, 
+Uncorrected Proof, Available online 9 March 2004, .
+
+
+2. Hugo Quené and Huub van den Bergh, On multi-level modeling of data from 
+repeated measures designs: a tutorial, Speech Communication, In Press, 
+Uncorrected Proof, Available online 9 March 2004, 
+
+3. Laila Dybkjær , Niels Ole Bernsen and Wolfgang Minker, Evaluation and 
+usability of multimodal spoken language dialogue systems, Speech Communication, 
+In Press, Uncorrected Proof, Available online 6 March 2004, )
+
+4. Nancie Davidson , Fergus McInnes and Mervyn A. Jack, Usability of dialogue 
+design strategies for automated surname capture, Speech Communication, In Press, 
+Uncorrected Proof, Available online 3 March 2004 .
+
+5. Chung-Hsien Wu and Yeou-Jiunn Chen, Recovery from false rejection using 
+statistical partial pattern trees for sentence verification, Speech Communication, 
+In Press, Uncorrected Proof, Available online 3 March 2004 .
+
+==============================================================================
+FUTURE INTERSPEECH CONFERENCES
+================================
+
+-Interspeech (ICSLP)-2004 , Jeju, KOREA, OCTOBER 5-9, 2004
+(see CFP in attached files)
+
+-Interspeech (Eurospeech)-2005, Lisbon, Portugal,September 4-8, 2005
+
+
+
+------------------------------------------------------------------------------
+
+FUTURE ISCA TUTORIAL AND RESEARCH WORKHOPS (ITRW) 
+==================================================
+
+Publication policy:
+Hereunder, you will find very short announcements of future events. The
+full call for participation appears in attached files ext#.doc or ext#.pdf
+only once and later referred to a previous issue of ISCApad.
+See also our Web pages (http://www.isca-speech.org) on conferences and
+workshops. 
+
+
+- 2004: A Speaker Odyssey, http://www.odyssey04.org/img/Odyssey04CFP030603.pdf
+Location: Toledo - Spain 
+31May/4June 2004
+
+
+- 5th ISCA Speech Synthesis Research Workshop
+Carnegie Mellon University
+Pittsburg USA 
+June 14-16 2004
+http://www.ssw5.org (see ISCApad68)
+
+- InSTIL/ICALL Symposium 2004
+NLP and Speech Technologies in Advanced Language Learning Systems
+17-19 June 2004
+Venice, Italy
+Submission deadline: February 21st, 2004 (see ISCApad 66)
+
+- COST278 Workshop on Robustness Issues in Conversational Interaction
+30th and 31st August 2004 
+University of East Anglia, Norwich, UK
+Further details are available on www.cmp.uea.ac.uk/robust2004 
+Email enquiries can be sent to robust04@cmp.uea.ac.uk
+Participation to the workshop will be restricted to around 50 people.
+(see attached files) 
+
+
+-Statistical and Perceptual Audio Processing 
+<http://journal.speech.cs.cmu.edu/SAPA2004/>
+October 2-3, 2004 Jeju, Korea 
+
+- NOLISP'05: Non linear speech processing,
+April 19-22 April 2005, Barcelona, Spain
+organized by Cost 277
+Contact person: Marcos Faundez-Zanuy (faundez@eupmt.es)
+(see ISCApad 66 )
+
+
+===========================================================================
+FUTURE ISCA SUPPORTED EVENTS
+============================
+
+- Speech Prosody 2004, 
+the second International Conference on Prosody
+Date: March 23 (Tuesday) to 26 (Friday), 2004
+Venue: Nara New Convention Center, Nara, Japan
+Contact person: Keikichi HIROSE
+e-mail: pro-office@gavo.t.u-tokyo.ac.jp
+Web: http://www.gavo.t.u-tokyo.ac.jp/sp2004/
+(see ISCApad 56))
+
+- International Symposium on Tonal Aspect of Languages: 
+Emphasis on Tone Languages (Tonal Symposium China 2004), 
+March 28-30, 2004, Beijing, R.P.China
+A satellite of Speech Prosody 2004
+Organizer: The Institute of Linguistics, Chinese Academy of Social Sciences (CASS).
+Symposium website: http:\\www.tal2004.com
+
+
+- Second COST275 Workshop on 
+BIOMETRICS ON THE INTERNET:
+Fundamentals, Advances and Applications 
+25-26 March 2004, Vigo (Spain)
+http://cost275.gts.tsc.uvigo.es
+(see ISCApad 68 for important updated informations)
+
+- The XXVth Journées d'Etude sur la Parole (JEP) 
+Fes, Morocco, April 19-22 2004. (in conjunction with TALN 2004 (Traitement
+automatique des langues naturelles)). 
+contact: Noel Nguyen (mailto:jep-taln@lpl.univ-aix.fr)
+URL: http://www.lpl.univ-aix.fr/jep-taln04/
+electronic list: http://mailup.univ-mrs.fr/wws/info/jep-taln
+(see ISCApad 61)
+
+- 5th SIGdial Workshop on Discourse and Dialogue <http://sigdial04.eml-research.de/>
+April 30 - May 1, 2004, Boston, USA
+
+
+- ICA 2004 International Congress on Acoustics
+April 4-9, 2004 Kyoto Japan 
+Theme: Acoustic science for quality of life
+http://www.ica2004.or.jp/
+Congress secretariat: Dpt of of Environmental Psychology
+Graduate School of Human Sciences
+Osaka University
+1-2 Yamadaoka, Suita, Osaka, 565-0871 Japan
+Fax: +81 6 6879 8025
+Email: secretariat@ica2004.or.jp (see ISCApad 63)
+
+- HLT-NAACL Workshop on Interdisciplinary Approaches to 
+Speech Indexing and Retrieval
+Boston, May 6 Deadline FEBRUARY 8th 2004
+(see CFP in ISCApad 68)
+
+- LREC2004 
+Lisbon (Portugal) 24-30 May 2004 
+Chairman: Khaled Choukri choukri@elda.fr
+http://www.lredc-conf.org (see ISCApad 62)
+
+- 4th International SALTMIL (ISCA SIG) LREC workshop on
+First Steps for Language Documentation of Minority Languages:
+Computational Linguistic Tools for
+Morphology, Lexicon and Corpus Compilation
+24 May 2004, Lisbon, Portugal (see ISCApad 68)
+
+- Affective Dialog Systems (ADS'04)
+Kloster Irsee, Germany
+June 14-16, 2004
+http://www.sigmedia.org/ADS04
+(see ISCApad 66)
+
+
+-International Workshop on Spoken Language Translation 
+Evaluation campaignon spoken language translation
+A satellite event of INterspeech-ICSLP 2004
+September 30 - October 1, 2004, Kyoto, Japan 
+<http://www.slt.atr.jp/IWSLT2004/>
+(see atached files)
+
+
+-4th International Symposium on Chinese Spoken Language Processing (ISCSLP'04) 
+December 16-18, 2004, Hong Kong, China <http://www.iscslp2004.com/>
+
+
+
+=============================================================================
+
+FUTURE SPEECH SCIENCE AND TECHNOLOGY EVENTS
+=========================================== 
+
+- The 1st International Joint Conference of Natural Language Processing
+organized by the Asia Federation of NLP associations (AFNLP)
+Website: www.cipsc.org.cn/IJCNLP-04/
+Main Conference: March 22-24, 2004
+Workshops: March 25, 2004
+Sanya, Hainan island, China
+http://www.regenttour.com/chinaplanner/hainan/
+(see ISCApad 66)
+
+- The 4th Workshop on Asian Language Resources (sattelite workshop of AFNLP)
+(<http://www.crl-asia.org/tcl/alr-04>)
+Extension of paper submission deadline:
+Paper submission deadline: January 3, 2004 (extended)
+Notification of acceptance: January 15, 2004 (extended)
+Camera ready papers due: January 24, 2004
+Workshop date: March 25, 2004 (Thursday)
+
+- UK Speech Meeting Announcement and Call for Abstracts
+One Day Meeting for Young Speech Researchers
+Thursday 22nd April 2004
+University College London
+www2.cmp.uea.ac.uk/people/sjc/one-day-meeting/
+organizers: Prof Stephen Cox and Dr M. Huckvale
+(see attaches files)
+
+- HLT/NAACL 2004
+Human Language Technology Conference of the
+North American Chapter of the Association for 
+Computational Linguistics
+http://www.hlt-naacl04.org 
+May 2-7, 2004
+Boston, Mass USA
+(see ISCApad 64) 
+
+- HLT/NAACL 2004 Workshop on
+Spoken Language Understanding for Conversational Systems
+<http://www.research.att.com/~dtur/NAACL04-Workshop/>
+The Park Plaza Hotel, Boston, Massachusetts
+May 7, 2004
+(see ISCApad 67)
+
+- HLT/NAACL 2004 Student Research Workshop at
+The Human Language Technology Conference of the
+North American Chapter of the Association for
+Computational Linguistics, May 2-7, 2004
+Boston, Massachusetts, USA
+<http://inismor.ucd.ie/~nstokes/hlt-naacl04-student>
+Submission deadline: February 8th, 2004 (extended)
+Notification: March 1, 2004
+Camera-ready papers: March 15, 2004
+Tentative workshop date: May 2, 2004 (final date will be posted on web site)
+
+- Voice World Europe
+3rd annual conference and exhibition
+5 - 6 May 2004
+(see attached document)
+www.voice-world.com <http://www.voice-world.com/> 
+
+- HIGHER-LEVEL LINGUISTIC AND OTHER KNOWLEDGE FOR AUTOMATIC SPEECH PROCESSING 
+(Workshop in conjunction with NAACL/HLT 2004) 
+The Park Plaza Hotel, Boston, Massachusetts 
+Thursday, May 6, 2004 (see ISCApad 68)
+
+
+- ICASSP 2004, Montreal, CANADA, MAY 17-21, 2004
+http://icassp2004.org
+
+- Workshop: User Oriented Evaluation of Knowledge Discovery Systems
+Centro Cultural de Belem, Lisbon, Portugal.
+25th May, 2004, afternoon
+in association with the 4th International Conference on Language Resources
+and Evaluation: LREC 2004 - Main conference May 26th 28th, 2004
+(see attached files)
+
+
+- From sound to sense: Fifty+ Years of Discoveries in Speech Communication
+12-13 June at MIT Cambridge , MA, USA
+http://www.rle.mit.edu/soundto sense/ 
+
+- Incremental parsing: bringing engineering and cognition together
+Workshop at ACL 2004
+Barcelona Spain 
+25 july 2004 (see ISCApad 68)
+
+
+- Inter-Noise 2004, 33rd International Congress and Exposition on Noise Control Engineering, 
+Prague, Czech Republic, 2004, August 22 - 25.
+<http://www.internoise2004.cz> 
+Abstract submission with the deadline January 31, 2004. 
+(see ISCApad 68)
+
+- EUSIPCO 2004. 12th European Signal Processing Conference. 
+September 7-10, 2004 Vienna, Austria
+http://www.nt.tuwien.ac.at/eusipco2004/
+Chair: Prof. Wolfgang Mecklenbrauker, 
+Institute of Communications and Radio-Frequency Engineering
+Vienna University of Technology 
+Gusshausstrasse 25/389 A-1040 Vienna
+w.mecklenbraeuker@tuwien.ac.at 
+(see ISCApad 63)
+
+
+- Seventh International Conference on TEXT, SPEECH and DIALOGUE
+(TSD 2004) http://nlp.fi.muni.cz/tsd2004/ (see ISCApad 67)
+Brno, Czech Republic, 8-11 September 2004
+
+- CLEF 2004 Workshop 16-17 september 2004 (see ISCApad 68)
+Evaluation campaign.
+
+- 2004 IEEE International Workshop on Multimedia Signal Processing
+(MMSP 04) http://mmsp.unisi.it
+September 29-October 1 2004
+Sienna Italy
+
+- ACM Multimedia 2004
+October 10-15, New York, NY USA
+http://www.mm2004.org (see ISCApad68)
+
+-6th International Conference 
+on Multimodal Interfaces(ICMI'04)
+October 13-15, 2004
+The Atherton Hotel/State College, PA, USA
+http://www.icmiplace.org
+
+

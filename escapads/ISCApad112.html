@@ -1,0 +1,778 @@
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head><meta charset="utf-8"/>
+<title>
+          ISCApad112</title>
+<style>
+          *{
+              margin:0;
+              padding:0;
+          }
+          body {
+              font-family: Verdana;
+              font-size:12px;
+              text-align:center;
+          }
+          h1{
+              color:#4F9CEF;
+              font-size:30px;
+              margin-top:20px;
+          }
+          #wrap {
+              width: 790px;
+              margin: 40px auto;
+              text-align: left;
+          }
+          #main {
+              float:left;
+              width:550px;
+          }
+          #header{
+              width:550px;
+              height:76px;
+              background-color:#4F9CEF;
+          }
+          #info {
+              margin:10px 0 0 30px;
+              color:white;
+              font-size:14px;
+          }
+          #info td{
+              padding-left:20px;
+          }
+          #info .lefttd{
+              width:260px;
+          }          
+          #info span {
+              font-size:20px;
+          }
+          #info a{
+          	  color:white;
+          }
+          #content {
+              padding:20px 20px 20px 30px;
+              color:#333333;
+          }
+          #content p {
+              margin-bottom:10px;
+          }
+          #content h2{
+              margin-top:10px;
+              margin-bottom:20px;
+          }
+          #content h3{
+              margin-top:10px;
+              margin-bottom:10px;
+              color:#4F9CEF;
+          }
+          #content ul li{
+          	  margin-bottom:40px;
+          }
+          #siderbar {
+              float:left;
+              width:230px;
+          }
+          #logo {
+              height:76px;
+              float:left;
+              width:100%;
+              text-align:center;
+          }
+          #list {
+              border:3px solid #4F9CEF;
+              float:left;
+              width:224px;
+              *width:230px;
+          }
+          #list ul {
+            list-style:none;
+          }
+          #list ul li  {
+
+          }
+          #list ul li a{
+            display:block;
+            width:214px;
+            *width:224px;
+            line-height:25px;
+            padding-left:10px;
+            font-size: 15px;
+            font-weight:bold;
+            color:#4F9CEF;
+            text-decoration:none;
+            border-bottom:solid 1px #4F9CEF;
+          }
+          #list ul li a:hover {
+            background:#cde8fb;
+          }
+          .on{
+            background:#cde8fb;
+          }
+          #footer {
+            clear:both;
+            float:left;
+            font-size:12px;
+            margin-top:50px;
+            margin-bottom:40px;
+            border-top:3px solid #4F9CEF;
+            width:789px;
+            text-align:right;
+            color:gray;
+          }
+        </style>
+<script type="text/javascript">
+          function reviseLinks(){
+	          var hLinks=document.getElementsByTagName("a");
+	          for(var i=0;i!=hLinks.length;i++){
+	          	  if(hLinks[i].className.indexOf("notLink")==-1)
+			          if(hLinks[i].target!=="_blank")
+			          	  hLinks[i].target="_blank";
+	          }
+          }
+          window.onload=reviseLinks;
+
+          var currentSection="message";
+
+          function showSection(secName,a){
+	          var current=document.getElementById(currentSection);
+	          var currentNav=document.getElementById(currentSection+"Nav");
+	          current.style.display="none";
+	          currentNav.className="";
+
+
+	          var show=document.getElementById(secName);
+	          var showNav=document.getElementById(secName+"Nav");
+	          show.style.display="block";
+	          showNav.className="on";
+
+	          currentSection=secName;
+          }
+        </script>
+</head>
+<body>
+<div id="wrap">
+<div id="siderbar">
+<div id="logo">
+<h1>
+                  ISCApad
+                </h1>
+</div>
+<div id="list">
+<ul>
+<li>
+<a class="on notLink" href="javascript:showSection('message')" id="messageNav">Message</a>
+</li>
+<li>
+<a class="notLink" href="javascript:showSection('editorial')" id="editorialNav">Editorial</a>
+</li>
+<li>
+<a class="notLink" href="javascript:showSection('ISCA News')" id="ISCA NewsNav">ISCA News</a>
+</li>
+<li>
+<a class="notLink" href="javascript:showSection('SIG&amp;#39;s activities')" id="SIG&amp;#39;s activitiesNav">SIG's activities</a>
+</li>
+<li>
+<a class="notLink" href="javascript:showSection('Courses, Internships')" id="Courses, InternshipsNav">Courses, Internships</a>
+</li>
+<li>
+<a class="notLink" href="javascript:showSection('Books, Databases, Softwares')" id="Books, Databases, SoftwaresNav">Books, Databases, Softwares</a>
+</li>
+<li>
+<a class="notLink" href="javascript:showSection('Job openings')" id="Job openingsNav">Job openings</a>
+</li>
+<li>
+<a class="notLink" href="javascript:showSection('Journals')" id="JournalsNav">Journals</a>
+</li>
+<li>
+<a class="notLink" href="javascript:showSection('Future Conferences')" id="Future ConferencesNav">Future Conferences</a>
+</li>
+<li>
+<a class="notLink" href="javascript:showSection('Future Interspeech conferences')" id="Future Interspeech conferencesNav">Future Interspeech conferences</a>
+</li>
+<li>
+<a class="notLink" href="javascript:showSection('Future ISCA Technical and Research Workshops')" id="Future ISCA Technical and Research WorkshopsNav">Future ISCA Technical and Research Workshops</a>
+</li>
+<li>
+<a class="notLink" href="javascript:showSection('Forthcoming events supported (but not organized) by ISCA')" id="Forthcoming events supported (but not organized) by ISCANav">Forthcoming events supported (but not organized) by ISCA</a>
+</li>
+<li>
+<a class="notLink" href="javascript:showSection('Future Speech Science and Technology Events')" id="Future Speech Science and Technology EventsNav">Future Speech Science and Technology Events</a>
+</li>
+</ul>
+</div>
+</div>
+<div id="main">
+<div id="header">
+<table id="info">
+<tbody>
+<tr>
+<td class="lefttd">
+                      Number:
+                      <span>112</span>
+</td>
+<td>
+                      Date:
+                      <span>10/10/2007</span>
+</td>
+</tr>
+<tr>
+<td colspan="2">
+                      Author:
+                      <a class="notLink" href="mailto:wellekens@eurecom.fr">
+<span>Chris Wellekens</span>
+</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="content">
+<a class="notLink" name="top"></a>
+<div id="message">
+<h2></h2>
+<p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</div>
+<div id="editorial" style="display:none;">
+<h3>
+                    Editor:
+                    <a class="notLink" href="mailto:wellekens@eurecom.fr">Chris Wellekens</a>
+</h3>
+<p><p>Dear Members,</p>
+<p>After Interspeech 2007, a partially renewed ISCA board has been installed. You will very soon discover that the new team has taken its new esponsibilities and has alreay given a new impetus to ISCA action. </p>
+<p>Interesting enough is the new style of ISCApad. This first step towards an easier reading and transfer to members : the new version hasben worked by Laurence Liu, a Helen Meng's student in Hong Kong. I warmly thank her for the job and her willingness to service this new version in  this running in  period.</p>
+<p>Maybe you are aware that even as a past member of the board, I will continue to edit the newsletter in collaboration with Helen Meng and Julia Hirschberg. As a consequence,  I invite you to send me all informations you want to display in ISCApad at <a href="mailto:public@isca-speech.org">public@isca-speech.org</a>.</p>
+<p> Prof.em. Chris Wellekens                                                                                              Institut Eurecom France</p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p>
+<p> </p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</div>
+<div id="ISCA News" style="display:none;">
+<h2>ISCA News</h2>
+<ul>
+<li>
+<h3>The new ISCA Board</h3>
+<p><p><br/>The composition of the new board can also be seen on our website <a href="http://www.isca-speech.org/">http://www.isca-speech.org</a></p>
+<p><br/>New President: Isabel Trancoso<br/><br/>New Vice-President Jean Francois Bonastre</p>
+<p>New members:</p>
+<p>Alan Black (USA),  Grants and Awards</p>
+<p>Helen Meng (China), Education corrdinator, Coordinator for Publications</p>
+<p>Bernd Möbius (Germany), Treasurer</p>
+<p>Yoshinori Sagisaka (Japan), Coordinator for Liason with other organisations</p>
+<p>Tanja Schultz (Germany),  Coordinator for Conferences</p>
+<p>Continuing members:</p>
+<p>Eva Hajicova , Membership services</p>
+<p>David House, Secretary</p>
+<p>Lin-shan Lee,  Coordinator for International affairs</p>
+<p>Michael Picheny,  cordinator for Special Interest Groups, Industry Liason</p>
+<p>etiring members (all were members of the board for two 4-year terms): </p>
+<p>Hiroya Fujisaki, </p>
+<p>Sadaoki Furui, </p>
+<p>Julia Hirschberg, </p>
+<p>Michael Wagner, </p>
+<p>Chris Wellekens</p>
+<p> </p><br/>
+<p> </p><br/>
+<p> </p>
+<p> </p>
+<p> </p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>ISCA Distinguished lecturers Program</h3>
+<p><p><strong>Announcement and Call for Nominations</strong><br/><br/>Introduction<br/><br/>ISCA has started a new Distinguished Lecturers Program in 2006 to send Distinguished Lecturers to travel to different parts of the world to give lectures to help promote research activities on speech science <br/>and technologies. Two Distinguished Lecturers have been selected at the end of 2006, Professor Chin-Hui Lee, Georgia Institute of Technology, USA and Professor Marc Swerts, Tilburg University, <br/>the Netherlands, with 2-year terms of 2007-2008. Professor Marc Swerts has finished the first Distinguished Lecturer Tour to go to Latin America in June 2007, and the next by professor Chin-Hui Lee <br/>to go to South Asia will be realized in Nov 2007.</p>
+<p> </p>
+<p>In 2007, ISCA will begin its Fellow Program to recognize and honor outstanding members who have made significant contributions to the field of speech communication science and technology. <br/>To qualify for this distinction, a candidate must have been an ISCA member for five years or more with a minimum of ten years experience in the field. Nominations may be made by any ISCA member (see Nomination Form). <br/>The nomination must be accompanied by references from three current ISCA Fellows (or, during the first three years of the program, by ISCA Board members). A Fellow may be recognized by his/her outstanding technical <br/>contributions and/or continued significant service to ISCA. The candidate's technical contribution should be summarized in the nomination in terms of publications, patents, projects, prototypes and their impact in the community.</p>
+<p>Fellows will be selected by a Fellow Selection Committee of nine members who each serve three-year terms. In the first year of the program, the Committee will be formed by ISCA Board members. <br/>Over the next three years, one third of the members of the Selection Committee will be replaced by ISCA Fellows until the Committee consists entirely of ISCA Fellows. Members of the Committee will <br/>be chosen by the ISCA Board. <br/>The committee will hold a virtual meeting during June to evaluate the nominations submitted until the past month. The total number selected in any one year will not exceed one-third percent <br/>of the total ISCA membership in that year. Since ISCA will be initiating this process from its present membership, there will be a larger pool to consider initially. As such, ISCA would select fellows <br/>not to exceed 1% of the membership for the first three years, and then adopt the 0.33% for subsequent years.</p>
+<p> </p>
+<p>Nominations and Selection<br/><br/>A Distinguished Lecturers Committee has been organized. The chair of the Committee for 2006-2009 is Professor Sadaoki Furui. Nominations of candidates for 2008-2009 terms are called. Each nomination <br/>should include information (short biography, selected publications, website, etc. plus topics/titles of up to 3 possible lectures) of no more than 2 pages to be sent to the Committee Chair (furui@cs.titech.ac.jp). <br/>Only those who receive the highest votes by the Committee, exceeding a minimum threshold of 2/3, are selected. Nominations for this year should be received before the deadline of Nov 15 2007.</p>
+<p>Commitments of the Lecturers<br/><br/>The candidates selected by the Committee will be contacted and asked for the commitment of making time available for Lecture Tours, including the possibility of traveling to some regions specially <br/>identified as under-represented in ISCA programs (China, India, Eastern Europe, Latin America, South and West Asia, Africa). Those who agree are announced as ISCA Distinguished Lecturers.</p>
+<p>Distinguished Lecturers Tours<br/><br/>Distinguished Lecturers Tours are arranged by ISCA upon invitation only. The local hosts should be responsible for making and funding the local arrangements including accommodation and meals, <br/>and ISCA will pay travel costs. A Distinguished Lecturer Tour is realizable when at least three lectures are included, preferably in at least two different locations.<br/><br/>More details of this Program can be found at <a href="http://www.isca-speech.org/DistinguishedLec.html">ISCA website </a>.</p>
+<p> </p>
+<p>More details of this Program can be found at &lt;a href="http://www.isca-speech.org/DistinguishedLec.html"&gt;ISCA website &lt;/a&gt;.&lt;br&gt;</p>
+<p> </p>
+<p> </p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>ISCA Fellow Program</h3>
+<p><p>In 2007, ISCA will begin its Fellow Program to recognize and honor outstanding members who have made significant contributions to the field of speech communication science and technology. <br/>To qualify for this distinction, a candidate must have been an ISCA member for five years or more with a minimum of ten years experience in the field. Nominations may be made by any ISCA member (see Nomination Form). <br/>The nomination must be accompanied by references from three current ISCA Fellows (or, during the first three years of the program, by ISCA Board members). A Fellow may be recognized by his/her outstanding technical <br/>contributions and/or continued significant service to ISCA. The candidate's technical contribution should be summarized in the nomination in terms of publications, patents, projects, prototypes and their impact in the community.</p>
+<p>Fellows will be selected by a Fellow Selection Committee of nine members who each serve three-year terms. In the first year of the program, the Committee will be formed by ISCA Board members. <br/>Over the next three years, one third of the members of the Selection Committee will be replaced by ISCA Fellows until the Committee consists entirely of ISCA Fellows. Members of the Committee will <br/>be chosen by the ISCA Board. <br/>The committee will hold a virtual meeting during June to evaluate the nominations submitted until the past month. The total number selected in any one year will not exceed one-third percent <br/>of the total ISCA membership in that year. Since ISCA will be initiating this process from its present membership, there will be a larger pool to consider initially. As such, ISCA would select fellows <br/>not to exceed 1% of the membership for the first three years, and then adopt the 0.33% for subsequent years.</p>
+<p> </p>
+<p> </p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>Organization of INTERSPEECH 2011 : CALL FOR PROPOSALS</h3>
+<p><br/><strong>Organization of INTERSPEECH 2011 : CALL FOR PROPOSALS</strong> <br/>Individuals or organizations interested in organizing:<br/>INTERSPEECH 2011 <br/>should submit by 15 November 2007 a brief preliminary proposal, including: <br/>* The name and position of the proposed general chair and other principal organizers. <br/>* The proposed period in September/October 2011 when the conference would be held.<br/>* The institution assuming financial responsibility for the conference and any other cooperating institutions.<br/>* The city and conference center proposed (with information on that center's capacity). <br/>* The commercial conference organizer (if any).<br/>* Information on transportation and housing for conference participants. <br/>* Likely support from local bodies (e.g. governmental).<br/>* A preliminary budget.<br/>Interspeech conferences may be held in any country, although they generally should not occur in the same continent in two consecutive years. The coming Interspeech events will take place in Antwerp (Belgium, 2007), Brisbane (Australia, 2008), Brighton (UK, 2009) and Makuhari (Japan, 2010). <br/>Guidelines for the preparation of the proposal are available on our <a href="http://www.isca-speech.org/guidelinesInterspeech.html">website</a>. <br/>Additional information can be provided by <a href="mailto:conferences@isca-speech.org">Tanja Schultz</a>.<br/>Those who plan to put in a bid are asked to inform ISCA of their intentions as soon as possible. They should also consider attending Interspeech 2007 in Anwerp to discuss their bids, if possible.<br/>Proposals should be submitted by email to the above address. Candidates fulfilling basic requirements will be asked to submit a detailed proposal by 28 February 2008</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>GOOGLE SCHOLAR AND ISCA PROCEEDINGS</h3>
+<p>GOOGLE SCHOLAR AND ISCA PROCEEDINGS <br/><br/>The September ISCApad stated that ISCA's online proceedings Archive (<a href="http://www.isca-speech.org/archive/">http://www.isca-speech.org/archive/</a>) has been indexed by Google Scholar (<a href="http://scholar.google.com/">http://scholar.google.com/</a>).  It turns out that the indexing is incomplete. <br/><br/>The title, author list, and abstract for every paper in the Archive appear to be indexed as of September 2007, although the search results sometimes point to a copy elsewhere on the web rather than to the Archive. <br/><br/>However, there are many papers for which the full text in the PDF file is not indexed.  This affects keyword searches as well as citation extraction for citation tracking.  We are working with the Google Scholar team to resolve this. <br/><br/>Also, please note that there may be a time lag between when a new <br/>event is added to the Archive in the future and when it appears in the <br/>Google Scholar index.</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+</ul>
+</div>
+<div id="SIG&amp;#39;s activities" style="display:none;">
+<h2>SIG's activities</h2>
+<ul>
+<li>
+<h3></h3>
+<p><p> </p>
+<p>A list of Speech Interest Groups can be found on <a href="http://www.isca-speech.org/sig.html">our web</a>.</p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+</ul>
+</div>
+<div id="Courses, Internships" style="display:none;">
+<h2>Courses, Internships</h2>
+<ul>
+<li>
+<h3></h3>
+<p><p><strong>Jeudi 18 octobre 2007, 13h30 - Séminaire externe</strong><br/>Lou BOVES<br/>Department of Language and Speech<br/>Nijmegen<br/>Pays-bas<br/>Titre et résumé à venir<br/>Amphi C<br/>Bâtiment C - 1er étage<br/>INPG<br/>46 avenue Félix Viallet</p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+</ul>
+</div>
+<div id="Books, Databases, Softwares" style="display:none;">
+<h2>Books, Databases, Softwares</h2>
+<ul>
+<li>
+<h3>Books</h3>
+<p><br/>
+<p><strong>La production de la parole</strong><br/>Author: Alain Marchal, Universite d'Aix en Provence, France<br/>Publisher: Hermes <a href="mailto:%20info@lavoisier.fr">Lavoisier</a><br/>Year: 2007</p>
+<p><strong>Speech enhancement-Theory and Practice</strong><br/>Author: Philipos C. Loizou, University of Texas, Dallas, USA<br/>Publisher: CRC Press<br/>Year:2007</p>
+<p><strong>Speech and Language Engineering</strong><br/>Editor: Martin Rajman<br/>Publisher: EPFL Press, distributed by CRC Press<br/>Year: 2007</p>
+<p><strong>Human Communication Disorders/ Speech therapy</strong><br/>This interesting series can be listed on <a href="http://eu.wiley.com/WileyCDA/Section/id-300159.html">Wiley website</a></p>
+<p><strong>Incurses em torno do ritmo da fala</strong><br/>Author: <a href="mailto:plinio@iel.unicamp.br">Plinio A. Barbosa </a><br/>Publisher: Pontes Editores (city: Campinas)<br/>Year: 2006 (released 11/24/2006)<br/>(In Portuguese, abstract attached.) <a href="file:///O:/user/welleken/Desktop/">Website</a> </p>
+<p><strong>Speech Quality of VoIP: Assessment and Prediction</strong><br/>Author: Alexander Raake<br/>Publisher: John Wiley &amp; Sons, UK-Chichester, September 2006<br/><a href="http://eu.wiley.com/WileyCDA/WileyTitle/productCd-0470030607.html">Website</a> </p>
+<p><strong>Self-Organization in the Evolution of Speech, Studies in the Evolution of Language</strong><br/>Author: Pierre-Yves Oudeyer<br/>Publisher:Oxford University Press<br/><a href="http://www.csl.sony.fr/~py/book.htm">Website</a> </p>
+<p><strong>Speech Recognition Over Digital Channels</strong><br/>Authors: Antonio M. Peinado and Jose C. Segura<br/>Publisher: Wiley, July 2006<br/><a href="http://eu.wiley.com/WileyCDA/WileyTitle/productCd-0470024003.html">Website</a> </p>
+<p><strong>Multilingual Speech Processing</strong><br/>Editors: Tanja Schultz and Katrin Kirchhoff ,<br/>Elsevier Academic Press, April 2006<br/><a href="http://www.elsevier.com/wps/find/bookdescription.cws_home/706862/description#description">Website</a> </p>
+<p><strong>Reconnaissance automatique de la parole: Du signal a l'interpretation</strong><br/>Authors: Jean-Paul Haton<br/>Christophe Cerisara<br/>Dominique Fohr<br/>Yves Laprie<br/>Kamel Smaili<br/>392 Pages <br/>Publisher: <a href="http://www.dunod.com/">Dunod</a></p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+</ul>
+</div>
+<div id="Job openings" style="display:none;">
+<h2>Job openings</h2>
+<ul>
+<li>
+<h3></h3>
+<p>We invite all laboratories and industrial companies which have job offers to send them to the <a href="mailto:publ@isca-speech.org">ISCApad editor</a>: they will appear in the newsletter and on our website for free. (also have a look at <a href="http://www.isca-speech.org/jobs.html">http://www.isca-speech.org/jobs.html</a> as well as <a href="http://www.elsnet.org/">http://www.elsnet.org/</a> Jobs)</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>Speech Engineer/Senior Speech Engineer at Microsoft, Mountain View, CA,USA</h3>
+<p>Job Type: Full-Time<br/>Send resume to <a href="mailto:brubunt@microsoft.com">Bruce Buntschuh </a><br/>  <strong>Responsibilities: </strong><br/>Tellme, now a subsidiary of Microsoft, is a company that is focused on delivering the highest quality voice recognition based applications while providing the highest possible automation to its clients. Central to this focus is the speech recognition accuracy and performance that is used by the applications. The candidate will be responsible for the development, performance analysis, and optimization of grammars, as well as overall speech recognition accuracy, in a wide variety of real world applications in all major market segments. This is a unique opportunity to apply and extend state of the art speech recognition technologies to emerging spaces such as information search on mobile devices.<br/><strong>Requirements:</strong><br/>· Strong background in engineering, linguistics, mathematics, machine learning, and or computer science. <br/>· In depth knowledge and expertise in the field of speech recognition.<br/>· Strong analytical skills with a determination to fully understand and solve complex problems.<br/>· Excellent spoken and written communication skills.<br/>· Fluency in English (Spanish a plus).<br/>· Programming capability with scripting tools such as Perl.<br/><strong>Education:</strong><br/>MS, PhD, or equivalent technical experience in an area such as engineering, linguistics, mathematics, or computer science.</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>Software Development Engineer, Automatic Speech Recognition at Microsoft Redmond WA, USA</h3>
+<p>Send resume to <a href="mailto:Yifan.Gong@microsoft.com">Yifan Gong</a><br/>Speech Technologies and Modeling- Speech Component Group <br/>Microsoft Corporation<br/>Redmond WA, USA<br/><strong>Background:</strong><br/>Microsoft's Speech Component Group has been working on automatic speech recognition (SR) in real environments. We develop SR products for multiple languages for mobile devices, desktop computers, and communication servers. The group now has an open position for software development engineers to work on our acoustic and language modeling technologies. The position offers great opportunities for innovation and technology and product development.<br/><strong>Responsibilities:</strong><br/>Design and implement speech/language modeling and recognition algorithms to improve recognition accuracy. <br/>Create, optimize and deliver quality speech recognition models and other components tailored to our customers' needs. <br/>Identify, investigate and solve challenging problems in the areas of recognition accuracy from speech recognition system deployments. <br/>Improve speech recognition language expansion engineering process that ensures product quality and scalability. <br/><strong>Required competencies and skills:</strong><br/>Passion about speech technology and quality software, demonstrated ability relative to the design and implementation of speech recognition algorithms. <br/>Strong desire for achieving excellent results, strong problem solving skills, ability to multi-task, handle ambiguities, and identify issues in complex SR systems. <br/>Good software development skills, including strong aptitude for software design and coding. 3+ years of experience in C/C++. Programming with scripting languages highly desirable. <br/>MS or PhD degree in Computer Science, Electrical Engineering, Mathematics, or related disciplines, with strong background in speech recognition technology, statistical modeling, or signal processing. <br/>Track record of developing SR algorithms, or experience in linguistic/phonetics, is a plus.</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>PhD Research Studentship in Spoken Dialogue Systems- Cambridge UK</h3>
+<p>Applications are invited for an EPSRC sponsored studentship in Spoken Dialogue Systems leading to the PhD degree. The student will join a team lead by Professor Steve Young working on statistical approaches to building Spoken Dialogue Systems. The overall goal of the team is to develop complete working end-to-end systems which can be trained from real data and which can be continually adapted on-line. The PhD work will focus specifically on the use of Partially Observable Markov Decision Processes for dialogue modelling and techniques for learning and adaptation within that framework. The work will involve statistical modelling, algorithm design and user evaluation. The successful candidate will have a good first degree in a relevant area. Good programming skills in C/C++ are essential and familiarity with Matlab would be useful.<br/>The studentship will be for 3 years starting in October 2007 or January 2008. The studentship covers University and College fees at the Home/EU rate and a maintenance allowance of 13000 pounds per annum. Potential applicants should email <a href="mailto:sjy@eng.cam.ac.uk">Steve Young</a> with a brief CV and statement of interest in the proposed work area</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>Elektrobit seeks SW-Engineers (m/f) for multimodal HMI Solutions (Speech Dialog)</h3>
+<p>Elektrobit Automotive Software is located in Erlangen, Germany and delivers ready-to-mass product implementations of a variety of software standards of the automotive industry and services to implement large software projects. The spectrum is enhanced with tools for HMI and control device development and in-house development, such as a navigation solution. We are developing solutions for multimodal HMIs in automotive infotainment/navigation systems. One focus are speech dialog systems. The challenge lies in realizing natural speech dialogue systems for different applications (navigation, mp3 player etc.) in an embedded environment. You will be designing and developing such speech solutions.<br/><br/><strong>You have know how in one or more of the following areas:</strong><br/>Experience project co-ordination <br/>Programming C/C++, perl, (Java) for windows and/or Linux<br/>Speech recognition<br/>Multimodal dialog systems<br/>Speech synthesis /TTS<br/>SW- Processes and SW-Tests<br/>Experience in Object oriented Programming<br/>Experience with Embedded Operating Systems<br/><br/><strong>Your job description </strong><br/>Project coordination<br/>Coordination of supplier and requirements from different applications<br/>Development and specification of concepts for speech-related SW modules for different applications in embedded environments<br/>Implementation of multimodal HMIs<br/>Integration of speech modules in HMIs<br/>Testing<br/><strong>We expect from you:</strong><br/>A degree in IT, electrical/electronic engineering, computational linguistics or similar<br/>Good working knowledge of German and English<br/>Innovative streak<br/>Willingness to take responsibility in international Teams<br/><strong>We offer you:</strong><br/>A motivating working environment<br/>Challenging work<br/>Support in advancement <br/><br/>Please apply at www.elektrobit.com -&gt; Automotive Software -&gt; jobs<br/>If you have any further questions Mr. Schrör (Tel.-Nr. +49 (9131) 7701-516) or Mr. Huck (-217) will gladly answer them.</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>Chef de Projet technique TAL / Text Mining - basé dans le Nord Pas de Calais</h3>
+<p><strong>Société : </strong><br/>Vous intégrez la division digitalisation du leader Européen du traitement de l'information (1200 collaborateurs en France, Europe, Asie et aux USA), internationalement reconnu pour ses expertises et ses savoir-faire au service du client. Ses clients sont principalement les institutions (centres de recherche, grandes bibliothèques, offices des brevets,...) et les grands acteurs internationaux de l'édition. L'activité Content Mining s'adresse notamment à une clientèle appartenant aux secteurs de l'industrie pharmaceutique et de la bioinformatique.<br/><strong>Offre :</strong><br/>En coordination avec le service commercial et la production, vous êtes responsable de la bonne réalisation des projets, et de la mise en oeuvre des solutions les mieux adaptées aux besoins des clients, et aux contraintes économiques des projets. Pour cela, vous vous investissez dans une parfaite connaissance des moyens et solutions de l'entreprise et de leurs applications. Vos missions s'articulent autour de trois activités:<br/>1/ Consultant Avant Vente (25% du poste)<br/>- Accompagner l'équipe commerciale auprès des clients et prospects, dans un objectif d'information, de compréhension, d'identification des besoins, et leur apporter une réponse technique complète;<br/>- Définir la ou les solutions adaptées pour couvrir l'ensemble des besoins en adéquation avec les moyens techniques à disposition; le cas échéant, reformuler la demande du client en fonction des savoir-faire de l'entreprise; - En coordination avec le commercial, présenter la proposition technique et financière au client, s'accorder sur la solution retenue;<br/>- Savoir repérer auprès des clients les besoins non satisfaits ou futurs;<br/>- Assurer une fonction de veille tant commerciale que technologique.<br/>2/ Gestion de Projet Technique (75% du poste):<br/>- Apporter les solutions techniques et financières aux besoins des clients avec la collaboration des services techniques de l'entreprise (production, R&amp;D, Méthodes,...);<br/>- Assurer la mise en œuvre de la solution en s'appuyant sur l'ensemble des acteurs de l'entreprise, avec pour objectif la satisfaction client.<br/>3/ Administratif:<br/>- Établir des comptes-rendus d'activité sur l'ensemble des projets pris en charge;<br/>- Assurer l'interface entre les services commerciaux, de production, et le client.<br/><strong>Profil : </strong><br/>- Formation supérieure (Bac+4/5) en informatique.<br/>- Vous avez acquis une expérience de 3 à 5 ans en tant que Chef de Projet technique, dans les domaines suivants:<br/>Text Mining, Reconnaissance des formes, Traitement du Langage, Linguistique, TAL.<br/>Une connaissance du domaine de la GED ou du Knowledge Management serait un plus.<br/>- Autonome en Anglais dans un contexte professionnel (oral et écrit).<br/><strong>Comment candidater?</strong><br/>Entrez votre profil sur le <a href="http://www.ematch-consulting.com/">site Web </a>du cabinet de recrutement e-Match consulting en mentionnant la reference 73<br/><strong>Contact</strong><br/>Olivier Grootenboer +33.6.88.39.37.39<br/>cabinet de Recrutement &amp; Chasse e-Match consulting</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>Expert Linguistique, basé à Nancy, FRANCE</h3>
+<p>travaillant typiquement dans un laboratoire dédié TAL. <br/><strong>Profil recherché</strong> <br/>- Formation d'origine: Ingénieur ou DEA/DESS informatique / Intelligence Artificielle de formation<br/>- 5 à 10 ans d'expérience min <br/>- Salaire jusqu'à 45/48K€ en fonction du profil<br/>- Fibre ou expérience en R&amp;D<br/>- Compétences reconnues en Text Mining (étiquetage morpho syntaxique, Reconnaissance de forme, Analyse sémantique, Traduction automatique, Apprentissage naturel et Linguitique)<br/>- Profil humain: MANAGER, leader d'équipe.<br/><strong>Comment candidater:</strong><br/>Entrez votre profil sur le <a href="http://www.ematch-consulting.com/">site Web </a>du cabinet de recrutement e-Match consulting<br/><strong>Contact</strong><br/>Olivier Grootenboer +33.6.88.39.37.39<br/>cabinet de Recrutement &amp; Chasse e-Match consulting</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>Senior Speech Engineer in UK</h3>
+<p>Presented by <a href="http://www.voxid.co.uk/">http://www.voxid.co.uk/</a><br/>This description is NOT exhaustive and we would welcome applications from any speech developers who feel they can add value to this company. Please forward your CV with salary expectations as we may have an alternative position for you.<br/><strong>Job Role: </strong><br/>To develop and deliver products, meeting customer needs and expectations.<br/>To undertake areas of research and development on speech recognition technology within the constraints/direction of the Client Business development plan.<br/><strong>Duties and Responsibilities:</strong><br/>*To assist in the ongoing development of speech technologies for commercial deployment.<br/>*To further improve existing client products<br/>*Organise and manage own work to meet goal and objectives<br/>*Use personal judgement and initiative to develop effective and constructive solutions to challenges and obstacles <br/>*Provide technical support to customers of the company on projects and activities when required.<br/>*Document and maintain such records as required by the company operating procedures.<br/>*Maintain an understanding of Speech recognition technology in general and the client products and technology specifically<br/>*Communicate and present to customers and others, information about the client product range and its technology.<br/>*Providing technical expertise to other members of the team and staff at the client<br/>*R&amp;D in various aspects of automatic speech recognition and related speech technologies (e.g. speech data mining, Keyword/phrase spotting, multilingual speech recognition, LVCSR).<br/>*Adhere to local and externally relevant health and safety laws and policies and bring any matters to the attention of local management without delay <br/>*Take responsibility for self-development and continuing personal development<br/><strong>Person specification</strong><br/>Good degree in a relevant subject<br/>Further degree in the Speech Recognition field or 2 years experience<br/>Experience in a product based environment <br/><strong>Special Skills:</strong><br/>Product orientated <br/>Experienced C++<br/>Ability to work in an interdisciplinary team (Speech Scientists and software engineers)<br/><strong>Special Aptitudes:</strong><br/>Ability to put theory in to practice to apply knowledge to develop products<br/>Can work and communicate effectively with colleagues outside their own area of expertise. <br/>Quick to develop new skills where required<br/>Analytical, with good problem solving ability.<br/>High level of attention to detail<br/>Experience of multi-threaded and computational intensive algorithms<br/><strong>Disposition:</strong><br/>Team Player but also able to work independently<br/>Self - starter<br/>Motivated &amp; Enthusiastic<br/>Results orientated<br/><strong>Location:</strong> UK<br/><strong>Salary :</strong> Dependent On experience<br/>We are a specialist UK recruitment company seeking speech recognition developers to join one of our many UK speech companies. This description is NOT exhaustive and we would welcome applications from any speech developers who feel they can add value to this company. Please forward your CV with salary expectations as we may have an alternative position for you</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>R&amp;D Engineer</h3>
+<p>Presented by <a href="http://www.voxid.co.uk/">http://www.voxid.co.uk/</a><br/><strong>Job Description</strong><br/>As a member of a small team of research and development engineers you will work both independently and in teams developing algorithms and models for large vocabulary speech recognition. Good C and Linux shell scripting skills are essential, as is experience of either digital signal processing or statistical modelling. The ability to administer a network of Linux PCs is highly desirable, as are language/linguistic skills. Knowledge of Python and Perl would be advantageous. <br/>In addition to the technical skills mentioned above, the successful candidate will have a proactive personality, excellent oral and written communication skills, and a desire to learn all aspects of speech recognition.<br/><strong>Key Skills </strong><br/>1st/2.1 degree in numerate subject.<br/>2+ years of C and Linux shell programming.<br/>Excellent communication skills.<br/>Experience of digital signal processing or statistical modelling (this could be an undergraduate/masters project).<br/>Additional Skills Linux system administration.<br/>Experience with HTK.<br/>Python and/or Perl programming.<br/>Language/linguistic knowledge.<br/><strong>Salary </strong>: Commensurate with experience + discretionary share option scheme.</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>R&amp;D Language Modeller in UK</h3>
+<p>An excellent opportunity presented by <a href="http://www.voxid.co.uk/">http://www.voxid.co.uk/</a>,we are looking for a self-motivated speech engineer, who enjoys working in the dynamic and flexible environment of a successful company.<br/><strong>Requirements</strong><br/>*3+ years relevant industrial / commercial experience or very relevant academic experience<br/>In-depth knowledge about probabilistic language modelling, including estimation methods, smoothing, pruning, efficient representation, interpolation, trigger-based models<br/>*Experience in development and/or deployment of a speech recognition engines, with emphasis on efficient training techniques and large vocabulary systems<br/>*Understanding of the technology and techniques used in ASR engines<br/>*A good degree in an appropriate subject, PhD preferred<br/>*Good software engineering skills, knowledge of scripting languages (e.g. shell scripting, Perl) and experience working under both Linux and Windows<br/><strong>Desirable</strong><br/>*Experience working with HTK, Sphinx and/or Julius<br/>*Experience with probabilistic lattice parsing<br/>*Have worked on a live application or service that includes speech recognition<br/><strong>Salary </strong>: 40K BP<br/>Any speech candidates who believe they can add value to our global clients , we would be happy to represent you.</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>Sound to Sense: 18 Fellowships in speech research</h3>
+<p>Sound to Sense (S2S) is a Marie Curie Research Training Network involving collaborative speech research amongst 13 universities in 10 countries. 18 Training Fellowships are available, of which 12 are predoctoral and 6 postdoctoral (or equivalent experience). Most but not all are planned to start in September or October 2007.<br/>A research training network's primary aim is to support and train young researchers in professional and inter-disciplinary scientific skills that will equip them for careers in research. S2S's scientific focus is on cross-disciplinary methods for modelling speech recognition by humans and machines. Distinctive aspects of our approach include emphasis on richly-informed phonetic models that emphasize communicative function of utterances, multilingual databases, multiple time domain analyses, hybrid episodic-abstract computational models, and applications and testing in adverse listening conditions and foreign language learning.<br/>Eleven projects are planned. Each can be flexibly tailored to match the Fellows' backgrounds, research interests, and professional development needs, and will fall into one of four broad themes.<br/>1: Multilinguistic and comparative research on Fine Phonetic Detail (4 projects) <br/>2: Imperfect knowledge/imperfect signal (2 projects)<br/>3: Beyond short units of speech (2 projects)<br/>4: Exemplars and abstraction (3 projects)<br/>The institutions and senior scientists involved with S2S are as follows:<br/>* University of Cambridge, UK (S. Hawkins (Coordinator), M. Ford, M. Miozzo, D. Norris. B. Post)<br/>* Katholieke Universiteit, Leuven, Belgium (D. Van Compernolle, H. Van Hamme, K. Demuynck)<br/>* Charles University, Prague, Czech Republic (Z. Palková, T. Dub?da, J. Volín)<br/>* University of Provence, Aix-en-Provence, France (N. Nguyen, M. d'Imperio, C. Meunier)<br/>* University Federico II, Naples, Italy (F. Cutugno, A. Corazza)<br/>* Radboud University, Nijmegen, The Netherlands (L. ten Bosch, H. Baayen, M. Ernestus, C. Gussenhoven, H. Strik)<br/>* Norwegian University of Science and Technology (NTNU), Trondheim, Norway (W. van Dommelen, M. Johnsen, J. Koreman, T. Svendsen)<br/>* Technical University of Cluj-Napoca, Romania (M. Giurgiu)<br/>* University of the Basque Country, Vitoria, Spain (M-L. Garcia Lecumberri, J. Cenoz)<br/>* University of Geneva, Switzerland (U. Frauenfelder)<br/>* University of Bristol, UK (S. Mattys, J. Bowers)<br/>* University of Sheffield, UK (M. Cooke, J. Barker, G. Brown, S. Howard, R. Moore, B. Wells)<br/>* University of York, UK. (R. Ogden, G. Gaskell, J. Local)<br/>Successful applicants will normally have a degree in psychology, computer science, engineering, linguistics, phonetics, or related disciplines, and want to acquire expertise in one or more of the others.<br/>Positions are open until filled, although applications before 1 May 2007 are recommended for starting in October 2007.<br/>Further details are available from the web about:<br/>+ <a href="http://www.ling.cam.ac.uk/s2s/s2sJobAd.pdf">the research network</a> (92kB) and how to apply, + <a href="http://www.ling.cam.ac.uk/s2s/s2sProjects.pdf">the research projects</a>(328 kB).</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>AT&amp;T - Labs Research: Research Staff Positions - Florham Park, NJ</h3>
+<p>  
+<p><span style="FONT-FAMILY: Arial">AT&amp;T - Labs Research is seeking exceptional candidates for Research Staff positions. AT&amp;T is the premiere broadband, IP, entertainment, and wireless communications company in the U.S. and one of the largest in the world. Our researchers are dedicated to solving real problems in speech and language processing, and are involved in inventing, creating and deploying innovative services. We also explore fundamental research problems in these areas. Outstanding Ph.D.-level candidates at all levels of experience are encouraged to apply. Candidates must demonstrate excellence in research, a collaborative spirit and strong communication and software skills. Areas of particular interest are                 </span></p>
+<ul>
+<li><span style="FONT-FAMILY: Arial">Large-vocabulary automatic speech recognition </span></li>
+<li><span style="FONT-FAMILY: Arial">Acoustic and language modeling</span></li>
+<li><span style="FONT-FAMILY: Arial">Robust speech recognition </span></li>
+<li><span style="FONT-FAMILY: Arial">Signal processing</span></li>
+<li><span style="FONT-FAMILY: Arial">Speaker recognition </span></li>
+<li><span style="FONT-FAMILY: Arial">Speech data mining </span></li>
+<li><span style="FONT-FAMILY: Arial">Natural language understanding and dialog </span></li>
+<li><span style="FONT-FAMILY: Arial">Text and web mining </span></li>
+<li><span style="FONT-FAMILY: Arial">Voice and multimodal search</span></li></ul>
+<p style="MARGIN-LEFT: 18pt"><span style="FONT-FAMILY: Arial">AT&amp;T Companies are Equal Opportunity Employers. All qualified candidates will receive full and fair consideration for employment. More information and application instructions are available on our website at <a href="http://www.research.att.com/" title="http://www.research.att.com/">http://www.research.att.com/</a>. Click on "Join us". For more information, contact Mazin Gilbert (<a href="mailto:mazin@research.att.com" title="mailto:mazin@research.att.com">mazin at research dot att dot com</a>).</span></p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>Research Position in Speech Processing at UGent, Belgium</h3>
+<p>  <strong><span>Background</span></strong>
+<p style="TEXT-JUSTIFY: inter-ideograph; TEXT-ALIGN: justify"><span>Since March 2005, the universities of Leuven, Gent, Antwerp and Brussels have joined forces in a big research project, called SPACE (SPeech Algorithms for Clinical and Educational applications). The project aims at contributing to the broader application of speech technology in educational and therapeutic software tools. More specifically, it pursues the automatic detection and classification of reading errors in the context of an automatic reading tutor, and the objective assessment of disordered speech (e.g. speech of the deaf, dysarthric speech, ...) in the context of computer assisted speech therapy assessment. Specific for the target applications is that the speech is either grammatically and lexically incorrect or a-typically pronounced. Therefore, standard technology cannot be applied as such in these applications.</span></p>
+<p style="TEXT-JUSTIFY: inter-ideograph; TEXT-ALIGN: justify"><strong><span>Job description</span></strong></p>
+<p style="TEXT-JUSTIFY: inter-ideograph; TEXT-ALIGN: justify"><span>The person we are looking for will be in charge of the data-driven development of word mispronunciation models that can predict expected reading errors in the context of a reading tutor. These models must be integrated in the linguistic model of the prompted utterance, and achieve that the speech recognizer becomes more specific in its detection and classification of presumed errors than a recognizer which is using a more traditional linguistic model with context-independent garbage and deletion arcs.<span>  </span>A challenge is also to make the mispronunciation model adaptive to the progress made by the user. </span></p>
+<p style="TEXT-JUSTIFY: inter-ideograph; TEXT-ALIGN: justify"><strong><span>Profile</span></strong></p>
+<p style="TEXT-JUSTIFY: inter-ideograph; TEXT-ALIGN: justify"><span>We are looking for a person from the EU with a creative mind, and with an interest in speech &amp; language processing and machine learning. The work will require an ability to program algorithms in C and Python. Having experience with Python is not a prerequisite (someone with some software experience is expected to learn this in a short time span). Demonstrated experience with speech &amp; language processing and/or machine learning techniques will give you an advantage over other candidates. </span></p>
+<p style="TEXT-JUSTIFY: inter-ideograph; TEXT-ALIGN: justify"><span>The job is open to a pre-doctoral as well as a post-doctoral researcher who can start in November or December. The job runs until February 28, 2009, but a pre-doctoral candidate aiming for a doctoral degree will get opportunities to do follow-up research in related projects.<span>  </span></span></p>
+<p style="TEXT-JUSTIFY: inter-ideograph; TEXT-ALIGN: justify"><span>Interested persons should send their CV to Jean-Pierre Martens (<a href="mailto:martens@elis.ugent.be">martens@elis.ugent.be</a>). There is no real deadline, but as soon as a suitable person is found, he/she will get the job. </span></p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+</ul>
+</div>
+<div id="Journals" style="display:none;">
+<h2>Journals</h2>
+<ul>
+<li>
+<h3>Papers accepted for FUTURE PUBLICATION in Speech</h3>
+<p>Full text available on <a href="http://www.sciencedirect.com/">http://www.sciencedirect.com/</a> for Speech Communication subscribers and subscribing institutions. Free access for all to the titles and abstracts of all volumes and even by clicking on <a href="http://www.sciencedirect.com/science/journal/01676393">Articles in press</a> and then Selected papers. 
+<p> </p>
+<p><a href="file:///O:/user/welleken/ISCA/Iscapad/Pad111.html#top">top</a></p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>Special Issue on Non-Linear and Non-Conventional Speech Processing-Speech Communication</h3>
+<p><p align="left"><strong>Speech Communication</strong></p>
+<p align="left"><strong>Call for Papers: Special Issue on Non-Linear and Non-Conventional Speech Processing</strong></p>
+<p align="left">Editors: Mohamed CHETOUANI, UPMC</p>
+<p align="left">Marcos FAUNDEZ-ZANUY, EUPMt (UPC)</p>
+<p align="left">Bruno GAS, UPMC</p>
+<p align="left">Jean Luc ZARADER, UPMC</p>
+<p>Amir HUSSAIN, Stirling</p>
+<p align="left">Kuldip PALIWAL, Griffith University</p>
+<p align="left">The field of speech processing has shown a very fast development in the past twenty years, thanks to both technological progress and to the convergence of research into a few mainstream approaches. However, some specificities of the speech signal are still not well addressed by the current models. New models and processing techniques need to be investigated in order to foster and/or accompany future progress, even if they do not match immediately the level of performance and understanding of the current state-of-the-art approaches.</p>
+<p align="left">An ISCA-ITRW Workshop on "Non-Linear Speech Processing" will be held in May 2007, the purpose of which will be to present and discuss novel ideas, works and results related to alternative techniques for speech processing departing from the mainstream approaches:  http://www.congres.upmc.fr/nolisp2007</p>
+<p align="left">We are now soliciting journal papers not only from workshop participants but also from other researchers for a special issue of Speech Communication on "Non-Linear and Non-Conventional Speech Processing"</p>
+<p align="left">Submissions are invited on the following broad topic areas:</p>
+<p align="left">I. Non-Linear Approximation and Estimation  </p>
+<p align="left">II. Non-Linear Oscillators and Predictors</p>
+<p align="left">III. Higher-Order Statistics</p>
+<p align="left">IV. Independent Component Analysis </p>
+<p align="left"> V. Nearest Neighbours</p>
+<p align="left"> VI. Neural Networks </p>
+<p align="left"> VII. Decision Trees</p>
+<p align="left"> VIII. Non-Parametric Models  </p>
+<p align="left">IX. Dynamics of Non-Linear Systems                                                                                     X. Fractal Methods                                                                                                               XI. Chaos Modelling                                                                                                             XII. Non-Linear Differential Equations</p>
+<p align="left">All fields of speech processing are targeted by the special issue, namely :</p>
+<p align="justify">1. Speech Production                                                                                                            2. Speech Analysis and Modelling                                                                                          3. Speech Coding                                                                                                                  4. Speech Synthesis                                                                                                              5. Speech Recognition                                                                                                           6. Speaker Identification / Verification                                                                                   7. Speech Enhancement / Separation                                                                                    8. Speech Perception</p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+</ul>
+</div>
+<div id="Future Conferences" style="display:none;">
+<h2>Future Conferences</h2>
+<ul>
+<li>
+<h3></h3>
+<p><p>Publication policy: Hereunder, you will find very short announcements of future events. The full call for participation can be accessed on the conference websites <br/>See also our Web pages (<a href="http://www.isca-speech.org/">http://www.isca-speech.org/</a>) on conferences and workshops. </p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+</ul>
+</div>
+<div id="Future Interspeech conferences" style="display:none;">
+<h2>Future Interspeech conferences</h2>
+<ul>
+<li>
+<h3>INTERSPEECH 2008-ICSLP</h3>
+<p>September 22-26, 2008, Brisbane, Queensland, Australia<br/><a href="http://www.interspeech2008.org/">Conference Website</a><br/>Chairman: <a href="mailto:denis.burnham@uws.edu.au">Denis Burnham</a>, <a href="http://apps.uws.edu.au/marcs/">MARCS</a>, University of West Sydney. 
+<p> </p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>INTERSPEECH 2009-EUROSPEECH</h3>
+<p>Brighton, UK, <br/><a href="http://www.interspeech2009.org/">Conference Website</a><br/>Chairman: <a href="mailto:r.k.moore@dcs.shef.ac.uk">Prof. Roger Moore</a>, University of Sheffield. 
+<p> </p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>INTERSPEECH 2010-ICSLP</h3>
+<p>Chiba, Japan<br/><a href="http://www.interspeech2010.org/">Conference Website</a><br/>ISCA is pleased to announce that INTERSPEECH 2010 will take place in Makuhari-Messe, Chiba, Japan, September 26-30, 2010. The event will be chaired by Keikichi Hirose (Univ. Tokyo), and will have as a theme "Towards Spoken Language Processing for All - Regardless of Age, Health Conditions, Native Languages, Environment, etc." 
+<p> </p>
+<p><a href="file:///O:/user/welleken/ISCA/Iscapad/Pad111.html#top">top</a></p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+</ul>
+</div>
+<div id="Future ISCA Technical and Research Workshops" style="display:none;">
+<h2>Future ISCA Technical and Research Workshops</h2>
+<ul>
+<li>
+<h3>ITRW Odyssey 2008</h3>
+<p>The Speaker and Language Recognition Workshop <br/>21-25 January 2008, Stellenbosch, South Africa<br/><strong>Topics</strong><br/>* Speaker recognition(identification, verification, segmentation, clustering)<br/>* Text dependent and independent speaker recognition<br/>* Multispeaker training and detection<br/>* Speaker characterization and adaptation<br/>* Features for speaker recognition<br/>* Robustness in channels<br/>* Robust classification and fusion<br/>* Speaker recognition corporaand evaluation<br/>* Use of extended training data<br/>* Speaker recognition with speaker recognition<br/>* Forensics, multimodality and multimedia speaker recogntion<br/>* Speaker and language confidence estimation<br/>* Language, dialect and accent recognition<br/>* Speaker synthesis and transformation<br/>* Biometrics<br/>* Human recognition<br/>* Commercial applications<br/><strong>Paper submission</strong><br/>Proaspective authors are invited to submit papers written in English via the <a href="http://www.speakerodyssey.com/">Odyssey website</a>. The style guide, templates,and submission form can be downloaded from the Odyssey website. Two members of the scientific committee will review each paper. Each accepted paper must have at least one registered author. The Proceedings will be published on CD<br/><strong>Schedule</strong><br/>Draft paper due July 15, 2007<br/>Notification of acceptance September 15,2007<br/>Final paper due October 30, 2007<br/>Preliminary program November 30, 2007<br/>Workshop January 21-25, 2008<br/><strong>Futher informations: venue, registation...</strong><br/>On the workshop <a href="http://www.speakerodyssey.com/">website</a><br/><strong>Chairs</strong><br/>Niko Brummer, Spescom Data Voice, South Africa<br/>Johan du Preez.Stellenbosch University,South Africa</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>ISCA TR Workshop on Experimental Linguistics</h3>
+<p>August 2008, Athens, Greece<br/><a href="http://www.phil.uoa.gr/~abotinis/2008/home2008.htm">Website</a><br/><a href="mailto:bota@iki.his.se">Prof. Antonis Botinis </a></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>ITRW on Evidence-based Voice and Speech Rehabilitation in Head</h3>
+<p>May 2008, Amsterdam, The Netherlands, <br/>Cancer in the head and neck area and its treatment can have debilitating effects on communication. Currently available treatment options such as radiotherapy, surgery, chemo-radiation, or a combination of these can often be curative. However, each of these options affects parts of the vocal tract and/or voice to a more or lesser degree. When the vocal tract or voice no longer functions optimally, this affects communication. For example, radiotherapy can result in poor voice quality, limiting the speaker's vocal performance (fatigue from speaking, avoidance of certain communicative situations, etc.). Surgical removal of the larynx necessitates an alternative voicing source, which generally results in a poor voice quality, but further affects intelligibility and the prosodic structure of speech. Similarly, a commando procedure (resection involving portions of the mandible / floor of the mouth / mobile tongue) can have a negative effect on speech intelligibility. This 2 day tutorial and research workshop will focus on evidence-based rehabilitation of voice and speech in head and neck oncology. There will be 4 half day sessions, 3 of which will deal with issues concerning total laryngectomy. One session will be devoted to research on rehabilitation of other head and neck cancer sites. The chairpersons of each session will prepare a work document on the specific topic at hand (together with the two keynote lecturers assigned), which will be discussed in a subsequent round table session. After this there will be a 30' poster session, allowing 9-10 short presentations. Each presentation consists of maximally 4 slides, and is meant to highlight the poster's key points. Posters will be visited in the subsequent poster visit session. The final work document will refer to all research presently available, discuss its (clinical) relevance, and will attempt to provide directions for future research. The combined work document, keynote lectures and poster abstracts/papers will be published under the auspices of ISCA.<br/><strong>Organizers</strong><br/>prof. dr. Frans JM Hilgers<br/>prof. dr. Louis CW Pols, <br/>dr. Maya van Rossum.<br/><strong>Sponsoring institutions:</strong><br/>Institute of Phonetic Sciences - Amsterdam Center for Language and Communication,<br/>The Netherlands Cancer Institute - Antoni van Leeuwenhoek Hospital<br/><strong>Dates and submission details</strong> as well as a website address will be announced in a later issue.</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>Audio Visual Speech Processing Workshop (AVSP )</h3>
+<p>Tentative location:Queensland coast near Brisbane (most likely South Stradbroke Island)<br/>Tentative date: 27-29 September 2008 (immediately after Interspeech 2008)<br/>Following in the footsteps of previous AVSP workshops / conferences, AVSP workshop (ISCA Research and Tutorial Workshop) will be hold concomitantly to Interspeech2008, Brisbane, Australia, 22-26 September 2008. The aim of AVSP2008 is to bring together researchers and practitioners in areas related to auditory-visual speech processing. These include human and machine AVSP, linguistics, psychology, and computer science. One of the aims of the AVSP workshops is to foster collaborations across disciplines, as AVSP research is inherently multi-disciplinary. The workshop will include a number of tutorials / keynote addresses by internationally renowned researchers in the area of AVSP.<br/><strong>Organizers</strong><br/>Roland Goecke, Simon Lucey, Patrick Lucey<br/>Australian National University,RSISE, Bldg. 115, Australian National University, Canberra, ACT 0200, Australia</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>ISCA ITRW speech analysis and processing for knowledge discovery</h3>
+<p>June 4 - 6, 2008<br/>Aalborg, Denmark<br/><a href="http://www.es.aau.dk/ITRW/">Workshop website </a><br/>Humans are very efficient at capturing information and messages in speech, and they often perform this task effortlessly even when the signal is degraded by noise, reverberation and channel effects. In contrast, when a speech signal is processed by conventional spectral analysis methods, significant cues and useful information in speech are usually not taken proper advantage of, resulting in sub-optimal performance in many speech systems. There exists, however, a vast literature on speech production and perception mechanisms and their impacts on acoustic phonetics that could be more effectively utilized in modern speech systems. A re-examination of these knowledge sources is needed. On the other hand, recent advances in speech modelling and processing and the availability of a huge collection of multilingual speech data have provided an unprecedented opportunity for acoustic phoneticians to revise and strengthen their knowledge and develop new theories. Such a collaborative effort between science and technology is beneficial to the speech community and it is likely to lead to a paradigm shift for designing next-generation speech algorithms and systems. This, however, calls for a focussed attention to be devoted to analysis and processing techniques aiming at a more effective extraction of information and knowledge in speech.<br/><strong>Objectives:</strong><br/>The objective of this workshop is to discuss innovative approaches to the analysis of speech signals, so that it can bring out the subtle and unique characteristics of speech and speaker. This will also help in discovering speech cues useful for improving the performance of speech systems significantly. Several attempts have been made in the past to explore speech analysis methods that can bridge the gap between human and machine processing of speech. In particular, the time varying aspects of interactions between excitation and vocal tract systems during production seem to elude exploitation. Some of the explored methods include all-pole and polezero modelling methods based on temporal weighting of the prediction errors, interpreting the zeros of speech spectra, analysis of phase in the time and transform domains, nonlinear (neural network) models for information extraction and integration, etc. Such studies may also bring out some finer details of speech signals, which may have implications in determining the acoustic-phonetic cues needed for developing robust speech systems.<br/><strong>The Workshop:</strong><br/>G will present a full-morning common tutorial to give an overview of the present stage of research linked to the subject of the workshop<br/>G will be organised as a single series of oral and poster presentations<br/>G each oral presentation is given 30 minutes to allow for ample time for discussion<br/>G is an ideal forum for speech scientists to discuss the perspectives that will further future research collaborations.<br/><strong>Potential Topic areas:</strong><br/>G Parametric and nonparametric models<br/>G New all-pole and pole-zero spectral modelling<br/>G Temporal modelling<br/>G Non-spectral processing (group delay etc)<br/>G Integration of spectral and temporal processing<br/>G Biologically-inspired speech analysis and processing<br/>G Interactions between excitation and vocal tract systems<br/>G Characterization and representation of acoustic phonetic attributes<br/>G Attributed-based speaker and spoken language characterization<br/>G Analysis and processing for detecting acoustic phonetic attributes<br/>G Language independent aspects of acoustic phonetic attributes detection<br/>G Detection of language-specific acoustic phonetic attributes<br/>G Acoustic to linguistic and acoustic phonetic mapping<br/>G Mapping from acoustic signal to articulator configurations<br/>G Merging of synchronous and asynchronous information<br/>G Other related topics<br/><strong>Call for papers. Notification of review:</strong><br/>The submission deadline is January 31, 2008.<br/><strong>Registration</strong><br/>Fees for early and late registration for ISCA and non-ISCA members will be made available on the website during September 2007.<br/><strong>Venue:</strong><br/>The workshop will take place at Aalborg University, Department of Electronic Systems, Denmark. See the workshop website for further and latest information.<br/><strong>Accommodation:</strong><br/>There are a large number of hotels in Aalborg most of them close to the city centre. The list of hotels, their web sites and telephone numbers are given on the workshop website. Here you will also find information about transportation between the city centre and the university campus.<br/><strong>How to reach Aalborg:</strong><br/>Aalborg Airport is half an hour away from the international Copenhagen Airport. There are many daily flight connections between Copenhagen and Aalborg. Flying with Scandinavian Airlines System (SAS) or one of the Star Alliance companies to Copenhagen enables you to include Copenhagen-Aalborg into the entire ticket, and this way reducing the full transportation cost. There is also an hourly train connection between the two cities; the train ride lasts approx. five hours<br/><strong>Organising Committee:</strong><br/>Paul Dalsgaard, B. Yegnanarayana, Chin-Hui Lee, Paavo Alku, Rolf Carlson, Torbjørn Svendsen,<br/><strong>Important dates</strong><br/>Submission of full and final: January 31, 2008 on the <a href="http://www.es.aau.dk/ITRW/">Website</a><br/>http://www.es.aau.dk/ITRW/ <br/>Notification of review results: No later than March 30., 2008.</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>Robust ASR Workshop</h3>
+<p>Santiago, Chile<br/>October-November 2008<br/><a href="mailto:nbecerra@ing.uchile.cl">Dr. Nestor Yoma </a>
+<p> </p>
+<p><a href="file:///O:/user/welleken/ISCA/Iscapad/Pad111.html#top">top</a></p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+</ul>
+</div>
+<div id="Forthcoming events supported (but not organized) by ISCA" style="display:none;">
+<h2>Forthcoming events supported (but not organized) by ISCA</h2>
+<ul>
+<li>
+<h3>The 12th International Conference on Speech and Computer</h3>
+<p>October 15-18, 2007<br/>Organized by Moscow State Linguistic University<br/>General Chair:<br/>Prof. Irina Khaleeva (Moscow State Linguistic University)<br/>Chair:<br/>Prof. Rodmonga Potapova (Moscow State Linguistic University)<br/>SPECOM'07 is the twelfth conference in the annual series of SPECOM events. It is organized by Moscow State Linguistic University and will be held in Moscow, Russia, under the sponsorship of Russian Foundation for Basic Research (RFBR), Ministry of Education and Science of Russian Federation, the International Speech Communication Association (ISCA) and others. SPECOM'07 will cover various aspects of speech science and technology. The program of the conference will include keynote lectures by internationally renowned scientists, parallel oral and poster sessions and an exhibition. The sci-tech exhibition that will be held during the conference will be open to companies and research institutions. The official language of the Conference will be English.<br/><strong>Important Dates (Extended)</strong><br/>Paper submission opening February 1, 2007<br/>Full paper deadline (EXTENDED) June 20, 2007<br/>Paper acceptance notification: July 1, 2007 <br/>Conference October 15-18, 2007<br/><strong>Topics</strong><br/>o Speech signal coding and decoding; multi-channel transmitted speech intelligibility; speech information security <br/>o Speech production and perception modeling <br/>o Automatic processing of multilingual, multimodal and multimedia information <br/>o Linguistic, para- and extralinguistic communicative strategies <br/>o Development and testing of automatic voice and speech systems for speaker verification; speaker psychoemotional state and native language identification <br/>o Automatic speech recognition and understanding systems <br/>o Language and speech information processing systems for robotechnics <br/>o Automated translation systems <br/>o New information technologies for spoken language acquisition, development and learning <br/>o Text-to-speech conversion systems <br/>o Spoken and written natural language corpora linguistics <br/>o Multifunctional expert and information retrieval systems <br/>o Future of multi-purpose and anti-terrorist speech technologies <br/><strong>PAPER SUBMISSION</strong><br/>The deadline for full paper submission (4-6 pages) is April 25, 2007. Papers are to be sent by e-mail to specom2007@mail.ru. All manuscripts must be in English. Please note that the size of a single letter must not exceed 10 Megabytes (that is, the total size of all the attached files should not be greater than 7 Megabytes to leave room for recoding operations performed by the e-mail software). In case the paper files are larger than 7 Megabytes, it is recommended to pack them into a split WinRar or WinZip archive and send part by part in a series of letter.<br/>All the papers will be reviewed by an international scientific committee. Each author will be notified by e-mail of the acceptance or rejection of her/his paper by May 30, 2007. Minor updates of accepted papers will be allowed during May 30 - June 15, 2007.<br/><strong>EVALUATION CRITERIA</strong><br/>Submission of a paper or poster is more likely to be accepted if it is original, innovative, and contributes to the practice of worldwide scientific communication. Quality of work, clarity and completeness of the submitted materials will be considered.<br/><strong>REGISTRATION</strong><br/>Registration will be available at the Conference on arrival. Early registration deadline: July 10, 2007. The registration fees are planned to be approximately as follows:<br/>Regular 500 EUR<br/>Students/PG Students 200 EUR<br/>NIS (New Independent States), Regular 300 EUR<br/>NIS, Students/PG Students 100 EUR<br/>Russia, Regular 150 EUR<br/>Russia, Students/PG Students (no Proceedings) Free Extra Copy of Proceedings (hard copy) 20 EUR<br/>Extra Proceedings CD/DVD 10 EUR<br/>Information regarding accommodation costs will be available later. All the registration and accommodation payments will be accepted in cash during the registration procedure on arrival.<br/><strong>PAPER PREPARATION GUIDELINES</strong><br/>In the following you will find guidelines for preparing your full paper to SPECOM'07 electronically.<br/>· To achieve the best viewing experience both for the Proceedings and the CD (or DVD), we strongly encourage you to use Times Roman font. This is needed in order to give the Proceedings a uniform look. Please use the attached printable version of this newsletter as a model.<br/>· Authors are requested to submit PDF files of their manuscripts, generated from the original Microsoft Word sources. PDF files can be generated with commercially available tools or with free software such as PDFCreator. <br/>· Paper Title - The paper title must be in boldface. All non-function words must be capitalized, and all other words in the title must be lower case. The paper title is centered. <br/>· Authors' Names - The authors' names (italicized) and affiliations (not italicized) appear centered below the paper title.<br/>· Abstract - Each paper must contain an abstract that appears at the beginning of the paper. <br/>· Major Headings - Major headings are in boldface. <br/>· Sub Headings - Sub headings appear like major headings, except that they are in italics and not bold face. <br/>· References - Number and list all references at the end of the paper. The references are numbered in order of appearance in the document. When referring to them in the text, type the corresponding reference number in square brackets as shown at the end of this sentence [1]. <br/>· Illustrations - Illustrations must appear within the designated margins, and must be positioned within the paper margins. Caption and number every illustration. All half-tone or color illustrations must be clear when printed in black and white. Line drawings must be made in black ink on white paper. <br/>· Do NOT include headers and footers. The page numbers, session numbers and conference identification will be inserted automatically in a post processing step, at the time of printing the Proceedings. <br/>· Apart from the paper in PDF format, authors can upload multimedia files to illustrate their submission. Multimedia files can be used to include materials such as sound files or movies. The proceedings CD (DVD) will NOT contain readers or players, so only widely accepted file formats should be used, such as MPEG, Windows WAVE PCM (.wav) or Windows Media Video (.wmv), using only standard codecs to maximize compatibility. Authors must ensure that they have sufficient author rights to the material that they submit for publication. Archives (RAR, ZIP or ARJ format) are allowed. The archives will be unpacked on the CD (DVD), so that authors can refer to the file name of the multimedia illustration from within their paper. The submitted files will be accessible from the abstract card on the CD (DVD) and via a bookmark in the manuscript. We advise to use SHORT but meaningful file names. The total unzipped size of the multimedia files should be reasonable. It is recommended that they do not exceed 32 Megabytes.<br/>· Although no copyright forms are required, the authors must agree that their contribution, when accepted, will be archived by the Organizing Committee.<br/>· Authors must proofread their manuscripts before submission and they must proofread the exact files which they submit.<br/><strong>POSTERS AND PRESENTATIONS</strong><br/>Only electronic presentations are accepted. PowerPoint presentations can be supplied on CD, DVD, FD or USB Flash drives. Designated poster space will be wooden or felt boards. The space allotted to one speaker will measure 100 cm (width) x 122 cm (height). Posters will be attached to the boards using pushpins. Pins will be provided. Thanks for following all of these instructions carefully! If you have any questions or comments concerning the submission, please don't hesitate to <a href="mailto:specom2007@mail.ru">contact </a>the conference organizers. Please address all technical issues or questions regarding paper submission or presentation to our technical assistant <a href="mailto:specomtech@yandex.ru">Nikolay Bobrov</a>.</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>IEEE ASRU 2007</h3>
+<p>Automatic Speech Recognition and Understanding Workshop<br/>The Westin Miyako Kyoto, Japan<br/>December 9 -13, 2007<br/><a href="http://www.asru2007.org/">Conference website</a><br/>The tenth biannual IEEE workshop on Automatic Speech Recognition and Understanding (ASRU) cooperated by ISCA will be held during December 9-13, 2007. The ASRU workshops have a tradition of bringing together researchers from academia and industry in an intimate and collegial setting to discuss problems of common interest in automatic speech recognition and understanding.<br/><strong>WORKSHOP TOPICS</strong><br/>Papers in all areas of human language technology are encouraged to be submitted, with emphasis placed on:<br/>- automatic speech recognition and understanding technology <br/>- speech to text systems<br/>- spoken dialog systems<br/>- multilingual language processing<br/>- robustness in ASR<br/>- spoken document retrieval<br/>- speech-to-speech translation<br/>- spontaneous speech processing<br/>- speech summarization,<br/>- new applications of ASR.<br/><strong>SUBMISSIONS FOR THE TECHNICAL PROGRAM</strong><br/>The workshop program will consist of invited lectures, oral and poster presentations, and panel discussions. Prospective authors are invited to submit full-length, 4-6 page papers, including figures and references, to the <a href="http://www.asru2007.org/">ASRU 2007 website</a>. All papers will be handled and reviewed electronically. The website will provide you with further details. There is also a demonstration session, which has become another highlight of the ASRU workshop. Demonstration proposals will be handled separately. Please note that the submission dates for papers are strict deadlines.<br/><strong>IMPORTANT DATES</strong><br/>Paper submission deadline July 16, 2007 <br/>Paper acceptance/rejection notification September 3, 2007 <br/>Demonstration proposal deadline September 24, 2007 <br/>Workshop advance registration deadline October 15, 2007 <br/>Workshop December 9-13, 2007 <br/><strong>REGISTRATION AND INFORMATION</strong><br/>Registration will be handled via the <a href="http://www.asru2007.org/">ASRU 2007 website</a> . <br/><strong>ORGANIZING COMMITTEE</strong><br/>General Chairs:<br/>Sadaoki Furui (Tokyo Inst. Tech.)<br/>Tatsuya Kawahara (Kyoto Univ.)<br/>Technical Chairs:<br/>Jean-Claude Junqua (Panasonic)<br/>Helen Meng (Chinese Univ. Hong Kong)<br/>Satoshi Nakamura (ATR)<br/>Publication Chair:<br/>Timothy Hazen, MIT, USA<br/>Publicity Chair:<br/>Tomoko Matsui, ISM, Japan<br/>Demonstration Chair:<br/>Kazuya Takeda, Nagoya U, Japan</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>3rd International Conference on Large-scale Knowledge Resources (LKR 2008)</h3>
+<p>3-5 March, 2008, Tokyo Institute of Technology, Tokyo Japan<br/><a href="http://www.coe21-lkr.titech.ac.jp/lkr2008">Website</a><br/>Sponsored by: <a href="http://www.coe21-lkr.titech.ac.jp/">21st Century Center of Excellence (COE) Program </a>"Framework for Systematization and Application of Large-scale",Tokyo Institute of Technology <br/>In the 21st century, we are now on the way to the knowledge-intensive society in which knowledge plays ever more important roles. Research interest should inevitably shift from information to knowledge, namely how to build, organize, maintain and utilize knowledge are the central issues in a wide variety of fields. The 21st Century COE program, "Framework for Systematization and Application of Large-scale Knowledge Resources (COE-LKR)" conducted by Tokyo Institute of Technology is one of the attempts to challenge these important issues. Inspired by this project, LKR2008 aims at bringing together diverse contribution in cognitive science, computer science, education and linguistics to explore design, construction, extension, maintenance, validation, and application of knowledge.<br/><strong>Topics</strong> of Interest to the conference includes:<br/>Infrastructure for Large-scale Knowledge<br/>Grid computing<br/>Network computing<br/>Software tools and development environments<br/>Database and archiving systems<br/>Mobile and ubiquitous computing<br/>Systematization for Large-scale Knowledge<br/>Language resources<br/>Multi-modal resources<br/>Classification, Clustering<br/>Formal systems<br/>Knowledge representation and ontology<br/>Semantic Web<br/>Cognitive systems<br/>Collaborative knowledge<br/>Applications and Evaluation of Large-scale Knowledge<br/>Archives for science and art<br/>Educational media<br/>Information access<br/>Document analysis<br/>Multi-modal human interface<br/>Web applications<br/>Organizing committee General conference chair: Furui, Sadaoki (Tokyo Institute of Technology)<br/>Program co-chairs: Ortega, Antonio (University of Southern California)<br/>Tokunaga, Takenobu (Tokyo Institute of Technology)<br/>Publication chair: Yonezaki, Naoki (Tokyo Institute of Technology)<br/>Publicity chair: Yokota, Haruo (Tokyo Institute of Technology)<br/>Local organizing chair: Shinoda, Koichi (Tokyo Institute of Technology)<br/><strong>Submission</strong><br/>Since we are aiming at an interdisciplinary conference covering wide range of topics concerning large-scale knowledge resources, authors are requested to add general introductory description in the beginning of the paper so that readers of other research area can understand the importance of the work. Note that one of the reviewers of each paper is assigned from other topic area to see if this requirement is fulfilled.<br/>There are two categories of paper presentation: oral and poster. The category of the paper should be stated at submission. Authors are invited to submit original unpublished research papers, in English, up to 12 pages for oral presentation and 4 pages for poster presentation, strictly following the LNCS/LNAI format guidelines available at the Springer LNCS <a href="http://www.springer.de/comp/lncs/authors.html">Web page</a>. . Details of the submission procedure will be announced later on.<br/><strong>Reviewing</strong><br/>The reviewing of the papers will be blind and managed by an international Conference Program Committee consisting of Area Chairs and associated Program Committee Members. Final decisions on the technical program will be made by a meeting of the Program Co-Chairs and Area Chairs. Each submission will be reviewed by at least three program committee members, and one of the reviewers is assigned from a different topic area.<br/><strong>Publication</strong><br/>The conference proceedings will be published by Springer-Verlag in their Lecture Notes in Artificial Intelligence (LNAI), which will be available at the conference.<br/><strong>Important dates</strong><br/>Paper submission deadline: 30 August, 2007<br/>Notification of acceptance: 10 October, 2007<br/>Camera ready papers due: 10 November, 2007<br/><a href="file:///O:/user/welleken/Desktop/lkr2008@coe21-lkr.titech.ac.jp">e-mail correspondence</a></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>Call for Papers (Preliminary version) Speech Prosody 2008</h3>
+<p>Campinas, Brazil, May 6-9, 2008<br/>Speech Prosody 2008 will be the fourth conference of a series of international events of the Special Interest Groups on Speech Prosody (ISCA), starting by the one held in Aix-en Provence, France, in 2002. The conferences in Nara, Japan (2004), and in Dresden, Germany (2006) followed the proposal of biennial meetings, and now is the time of changing place and hemisphere by trying the challenge of offering a non-stereotypical view of Brazil. It is a great pleasure for our labs to host the fourth International Conference on Speech Prosody in Campinas, Brazil, the second major city of the State of São Paulo. It is worth highlighting that prosody covers a multidisciplinary area of research involving scientists from very different backgrounds and traditions, including linguistics and phonetics, conversation analysis, semantics and pragmatics, sociolinguistics, acoustics, speech synthesis and recognition, cognitive psychology, neuroscience, speech therapy, language teaching, and related fields. Information: sp2008_info@iel.unicamp.br. Web site: http://sp2008.org. We invite all participants to contribute with papers presenting original research from all areas of speech prosody, especially, but nor limited to the following.<br/><strong>Scientific Topics</strong><br/>Prosody and the Brain<br/>Long-Term Voice Quality<br/>Intonation and Rhythm Analysis and Modelling<br/>Syntax, Semantics, Pragmatics and Prosody<br/>Cross-linguistic Studies of Prosody<br/>Prosodic variability<br/>Prosody in Discourse<br/>Dialogues and Spontaneous Speech<br/>Prosody of Expressive Speech<br/>Perception of Prosody<br/>Prosody in Speech Synthesis<br/>Prosody in Speech Recognition and Understanding<br/>Prosody in Language Learning and Acquisition<br/>Pathology of Prosody and Aids for the Impaired<br/>Prosody Annotation in Speech Corpora<br/>Others (please, specify)<br/><strong>Organising institutions</strong><br/>Speech Prosody Studies Group, IEL/Unicamp | Lab. de Fonética, FALE/UFMG | LIACC, LAEL, PUC-SP<br/><strong>Important Dates</strong><br/>Call for Papers: May 15, 2007<br/>Full Paper Submission: Nov. 2nd, 2007<br/>Notif. of Acceptance: Dec. 14th, 2007<br/>Early Registration: Jan. 14th, 2008<br/>Conference: May 6-9, 2008<br/>
+<p> </p>
+<p><a href="file:///O:/user/welleken/ISCA/Iscapad/Pad111.html#top">top</a></p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+</ul>
+</div>
+<div id="Future Speech Science and Technology Events" style="display:none;">
+<h2>Future Speech Science and Technology Events</h2>
+<ul>
+<li>
+<h3>2007 IEEE International Conference on Signal Processing and Communications, United Arab Emirates</h3>
+<p>24-27 November 2007<br/>Dubai, United Arab Emirates<br/>The IEEE International Conference on Signal Processing and Communications (ICSPC 2007) will be held in Dubai, United Arab Emirates (UAE) on 24-27 November 2007. The ICSPC will be a forum for scientists, engineers, and practitioners throughout the Middle East region and the World to present their latest research results, ideas, developments, and applications in all areas of signal processing and communications. It aims to strengthen relations between industry, research laboratories and universities. ICSPC 2007 is organized by the IEEE UAE Signal Processing and Communications Joint Societies Chapter. The conference will include keynote addresses, tutorials, exhibitions, special, regular and poster sessions. All papers will be peer reviewed. Accepted papers will be published in the conference proceedings and will be included in IEEE Explore. Acceptance will be based on quality, relevance and originality.<br/><strong>SCOPE</strong><br/>Topics will include, but are not limited to, the following:<br/>
+<ul class="unIndentedList">
+<li>Digital Signal Processing </li>
+<li>Analog and Mixed Signal Processing </li>
+<li>Audio/Speech Processing and Coding</li>
+<li>Image/Video Processing and Coding</li>
+<li>Watermarking and Information Hiding</li>
+<li>Multimedia Communication</li>
+<li>Signal Processing for Communication</li>
+<li>Communication and Broadband Networks</li>
+<li>Mobile and Wireless Communication</li>
+<li>Optical Communication</li>
+<li>Modulation and Channel Coding</li>
+<li>Computer Networks</li>
+<li>Computational Methods and Optimization</li>
+<li>Neural Systems</li>
+<li>Control Systems</li>
+<li>Cryptography and Security Systems</li>
+<li>Parallel and Distributed Systems</li>
+<li>Industrial and Biomedical Applications</li>
+<li>Signal Processing and Communications Education</li></ul><strong>SUBMISSION</strong><br/>Prospective authors are invited to submit full-length (4 pages) paper proposals for review. Proposals for tutorials, special sessions, and exhibitions are also welcome. The submission procedures can be found on the <a href="http://www.icspc.info/">conference web site:</a><br/>All submissions must be made on-line and must follow the guidelines given on the web site.<br/>ICSPC 2007 Conference Secretariat,<br/>P. O. Box: 573, Sharjah, United Arab Emirates (U.A.E.),<br/>Fax: +971 6 5611789<br/><strong>ORGANIZERS</strong><br/>Honorary Chair <br/>Arif Al-Hammadi, Etisalat University College, UAE<br/>General Chair<br/>Mohammed Al-Mualla Etisalat University College, UAE<br/><strong>IMPORTANT DATES</strong><br/>Submission of proposals for tutorials, special sessions, and exhibitions March 5th, 2007 <br/>Submission of full-paper proposals April 2nd, 2007<br/>Notification of acceptance June 4th, 2007<br/>Submission of final version of paper October 1st, 2007</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>Premier appel à communications-Workshop AFCP-Montpellier France</h3>
+<p>Montpellier 7 décembre 2007<br/>Workshop AFCP <br/><strong>Sujets</strong><br/>Les communications affichées pourront aborder la coarticulation sous les angles suivants :<br/>1- Les méthodes d'observation et instrumentation, les modèles théoriques ; <br/>2- Les aspects moteurs et les contraintes articulatoires ;<br/>3- La directionnalité de la coarticulation en fonction de la langue, des particularités phonologiques et prosodiques ;<br/>4- Les effets spatio-temporels, les mécanismes de contrôle et de coordination dans les positions des articulateurs ;<br/>5- Les indices acoustiques dans divers contextes phonétiques ;<br/>6- La perception et la sensibilité des sujets à la variation coarticulatoire ;<br/>7- La représentation phonologique de la coarticulation ;<br/>8- L'émergence et le développement de la coarticulation chez l'enfant.<br/><strong>Conférenciers invités</strong><br/>Daniel RECASENS, Department of Catalan Philology, Universitat Autònoma de Barcelona, and Phonetics Laboratory, Institut d'Estudis Catalans, Spain: "Mechanisms of segmental adaptation in VCV and CC sequences in the light of the DAC model".<br/>Björn LINDBLOM, Department of Linguistics, Stockholm University, Sweden / Department of Linguistics, University of Texas, Austin Texas, USA, "An H&amp;H perspective on coarticulation". <br/>Christian ABRY, Université Stendhal, Grenoble III : « Le Modèle d'Expansion du Mouvement (MEM) : un modèle d'anticipation universel, individuel et développemental pour la parole ». <br/>René CARRE, DDL UMR 5596 CNRS-Lyon II : « Coarticulation en production de parole : aspects acoustiques ». <br/>Edward FLEMMING, Department of Linguistics and Philosophy, MIT, Cambridge, USA, "The grammar of coarticulation". <br/><strong>Comité d'organisation</strong><br/>Jalal AL-TAMIMI, DDL UMR 5596 CNRS-Lyon II <br/>Josiane CLARENC, Dipralang EA 739, Montpellier III <br/>Christelle DODANE, Dipralang EA 739, Montpellier III <br/>Mohamed EMBARKI, Praxiling UMR 5267 CNRS-Montpellier III <br/>Christian GUILLEMINOT, Centre Tesnière EA 2283, Université de Franche-Comté <br/>Mohamed YEOU, Université Chouaib Doukkali, El Jadida (Maroc) <br/><strong>Soumissions</strong><br/>Les soumissions portent sur des articles complets, rédigés en français ou en anglais, d'une longueur maximale de 4 pages. Les articles devront être soumis au format PDF impérativement. Les soumissions se feront uniquement par <a href="mailto:%20mohamed.embarki@univ-montp3.fr">courriel</a><br/><strong>Dates à retenir</strong><br/>Soumission article complet : 15 octobre 2007 <br/>Notification d'acceptation ou de rejet : 31 octobre 2007<br/>Envoi version définitive : 15 novembre 2007.<br/><strong>Inscriptions</strong><br/>Membre AFCP : 60 euros <br/>Etudiant AFCP : 35 euros<br/>Normal : 120 euros<br/>Etudiant : 70 euros<br/><a href="http://recherche.univ-montp3.fr/praxiling/spip.php?rubrique35">Site web</a></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>5th International Workshop on Models and Analysis of Vocal Emissions for Biomedical Applications MAVEBA 2007</h3>
+<p>December 13 - 15, 2007<br/>Conference Hall - Ente Cassa di Risparmio di Firenze<br/>Via F. Portinari 5r, Firenze, Italy<br/><strong>DEADLINES:</strong><br/>EXTENDED DEADLINE: 15 June 2007 - Submission of extended abstracts (1-2 pages, 1 column), special session proposal<br/>30 July, 2007 - Notification of paper acceptance<br/>30 September 2007 - Final full paper submission (4 pages, 2 columns, pdf format) and early registration<br/>13-15 December 2007 <br/>- Conference venue<br/><strong>CONTACT:</strong><br/>Dr. Claudia Manfredi - Conference Chair<br/>Dept. of Electronics and Telecommunications<br/>Universita degli Studi di Firenze<br/>Via S. Marta 3<br/>50139 Firenze, Italy<br/>Phone: +39-055-4796410<br/>Fax: +39-055-494569</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>e-Forensics 2008:  The 1st International Conference on Forensic Applications and Techniques in   Telecommunications, Information and Multimedia</h3>
+<p>with associated Workshops: <br/>WKDD: First International Workshop on Knowledge Discovery and Data Mining<br/>and WFST: First International Workshop on Forensics Sensor Technology<br/>Adelaide, Australia, January 21-23, 2008<br/><a href="http://www.e-forensics.eu/">Website</a><br/>The birth of the Internet as a commercial entity and the development of increasingly sophisticated digital consumer technology has led to new opportunities for criminals and new challenges for law enforcement. Those same technologies also offer new tools for scientific investigation of evidence.<br/>In telecommunications, Voice over IP raises significant challenges for call intercept and route tracing. Information systems are becoming overwhelmingly large and the challenges of associating relevant information from one source with another require new sophisticated tools. And consumer multimedia devices, especially video and still cameras, are increasingly becoming the tools of choice to create potentially illegal content. At the same time, the scientific gathering and investigation of evidence at a crime scene is being pushed towards digital techniques, raising questions of the veracity and completeness of evidence.<br/>PAPERS: The aim of this conference is to bring together state of the art research contributions in the development of tools, protocols and techniques which assist in the investigation of potentially illegal activity associated with electronic communication and electronic devices. Investigative practice and requirements for presentation of evidence in court are to be considered key underlying themes. This might include discovery, analysis, handling and storage of digital evidence; meeting the legal burden of proof; and the establishment of the forensic chain of evidence. <br/>Technical papers describing original, previously unpublished research, not currently under review by another conference or journal, are solicited. Technical papers which clearly identify how the specific contributions fit to an overall working solution are particularly of interest. <br/>Topics include, but are not limited to, the following:<br/>* Voice over IP call tracing and intercept <br/>* Records tracing and data mining<br/>* Fraud management in commercial transactions<br/>* Techniques for addressing identity theft<br/>* Geo-location techniques for cellular, ad-hoc, wireless and IP network communications<br/>* Distributed data association across massive, disparate database systems<br/>* Data carving<br/>* Multimedia source identification<br/>* Image tamper identification<br/>* Image association and recognition<br/>* Motion analysis<br/>* Voice analysis<br/>* Watermarking and applications<br/>* Transaction tracking<br/>* Digital evidence storage and handling protocols<br/>General papers on electronic security will be considered where there is a clear application to the underlying topic of forensic investigation. <br/><strong>Important Dates:</strong><br/>Paper Registration Deadline: September 28, 2007<br/>Notification of Acceptance: November 16, 2007<br/>Final paper submission and author's registration: December 3, 2007<br/>Conference Dates: January 21-23, 2008<br/><strong>Committee</strong><br/>General Chair - Matthew Sorell, University of Adelaide, Australia<br/>Technical Program Committee Chair - Chang-Tsun Li, University of Warwick, UK<br/>Publicity Chair - Gale Spring, RMIT University, Australia<br/>For details of the Workshops, and further information regarding paper submission and the conference, please refer to the <a href="http://www.e-forensics.eu/">conference website</a><br/>Please direct all enquiries by <a href="mailto:contact@e-forensics.eu">e-mail</a></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>LangTech2008</h3>
+<p>The language and speech technology conference.<br/>Rome, 28-29 February 2008<br/>San Michele a Ripa conference centre. <br/><a href="http://www.langtech.it/">Website</a><br/>We are most delighted to welcome you to join us at the LangTech2008 conference which will be held at the San Michele a Ripa convention center in Rome, February 28-29, 2008. After two successful national conferences on speech and language technology (2002, 2006), the ForumTal decided to promote an international event in the field. A follow up of the previous LangTech conferences (Berlin, Paris), LangTech2008 aims at giving a chance to the industrial and research communities, and public administration, to share and discuss language and speech technologies. The conference will feature world-class speakers, exhibits, lecture and poster sessions.<br/><a href="http://www.langtech.it/en/call_for_papers/call_for_papers.htm">1st CALL FOR PAPERS is now open</a><br/><a href="http://www.langtech.it/en/registration/olr/onlineregistration.htm">REGISTRATION AND PAPER SUBMISSION is now open</a><br/><a href="http://www.langtech.it/en/exhibitors/exhibitors.htm">EXHIBITORS BOOTH RESERVATION is now open</a>
+<p> </p>
+<h6>AVIOS </h6></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>AVIOS</h3>
+<p>San Diego, March 10 - 12, 2008<br/>The defining conference on Voice Search<br/>From the Applied Voice Input Output Society and Bill Meisel's TMA Associates<br/>Voice Search 2008 will be held at the San Diego Marriott Hotel and Marina, San Diego, California, March 10 - 12, 2008. Voice Search is a rapidly evolving technology and market. AVIOS (the Applied Voice Input Output Society) and Bill Meisel (president of TMA Associates and Editor of Speech Strategy News) are joining together to launch this new conference as a definitive resource for companies that will be impacted by this important trend.<br/>"Voice Search" suggests an analogy to "Web Search," which has been a runaway success for both users and providers. The maturing of speech recognition and text-to-speech synthesis--and the recent involvement of large companies--has validated the availability of the core functionality necessary to support this analogy. The conference explores the possibilities, limitations, and differences of Voice Search and Web search.<br/>Web search made the Web an effective and required marketing tool. Will Voice Search do the same for the telephone channel? The potential impact on call centers is another key issue covered by the conference.<br/>The agenda covers:<br/>§ What Voice Search is and will become <br/>§ Applications of Voice Search<br/>§ The appropriate use of speech technology to support voice search<br/>§ Insight for service providers, enterprises, Web services, and call centers that want to take advantage of this new resource<br/>§ Marketing channels and business models in Voice Search<br/>§ Emerging supporting technology, development tools, and delivery platforms supporting Voice Search<br/>§ Dealing with the surge of calls created by Voice Search.<br/>Specific topics that will be covered at Voice Search 2008 include:<br/>Applications<br/>- Automated directory assistance and local search<br/>- Voice information searches by telephone<br/>- Ad-supported information access by phone<br/>- Audio/Video searches on the Web and enterprises<br/>- Speech analytics-extracting business intelligence from audio files <br/>- Converting voicemail to searchable text<br/>- Other new applications and services<br/>- Application examples and demonstrations<br/>Markets<br/>- How the voice search market is developing<br/>- The changing role of the telephone in marketing<br/>- Business models<br/>- The right way to deliver audio ads<br/>- Justifying subscriber fees<br/>Delivery<br/>- Platforms, tools, and services for effectively delivering these applications<br/>- Implementation examples and demonstrations<br/>- Hosted versus customer-premises solutions<br/>- Supporting multiple modes of interaction<br/>- Key sources of technology and service<br/>Contact centers<br/>- The impact of Voice Search on contact centers<br/>- Speech automation to handle the increased call flow<br/>- Moving from handling problems to building customer relationships<br/>Technology<br/>- Speech recognition methods supporting voice search<br/>- Text-to-speech quality and alternatives<br/>- Supporting multimodal solutions<br/>- Supporting standards<br/>- Delivering responsive applications<br/>- Voice User Interface issues and solutions in voice search<br/>Sponsorships are available:<br/><a href="http://www.voicesearchconference.com/sponsor.htm">http://www.voicesearchconference.com/sponsor.htm</a><br/>We're interested in proposals for speaking (available slots are limited):<br/><a href="http://www.voicesearchconference.com/talk.htm">http://www.voicesearchconference.com/talk.htm</a><br/>Registration is open with an early-registration discount:<br/><a href="http://www.voicesearchconference.com/registration.htm">http://www.voicesearchconference.com/registration.htm</a><br/>Other information:<br/>What is Voice Search?<br/>Voice Search News<br/>About AVIOS<br/>About Bill Meisel and TMA Associates<br/>Or contact <a href="mailto:info@voicesearchconference.com">cONTACT</a>.</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>CfP-2nd INTERNATIONAL CONFERENCE ON LANGUAGE AND AUTOMATA THEORY AND APPLICATIONS (LATA 2008)</h3>
+<p>Tarragona, Spain, March 13-19, 2008<br/>Website http://www.grlmc.com <br/><strong>AIMS:</strong><br/>LATA is a yearly conference in theoretical computer science and its applications. As linked to the International PhD School in Formal Languages and Applications that is being developed at the host institute since 2001, LATA 2008 will reserve significant room for young computer scientists at the beginning of their career. It will aim at attracting scholars from both classical theory fields and application areas (bioinformatics, systems biology, language technology, artificial intelligence, etc.). <strong>SCOPE:</strong><br/>Topics of either theoretical or applied interest include, but are not limited to:<br/>- words, languages and automata <br/>- grammars (Chomsky hierarchy, contextual, multidimensional, unification, categorial, etc.)<br/>- grammars and automata architectures<br/>- extended automata<br/>- combinatorics on words<br/>- language varieties and semigroups<br/>- algebraic language theory<br/>- computability<br/>- computational and structural complexity<br/>- decidability questions on words and languages<br/>- patterns and codes<br/>- symbolic dynamics<br/>- regulated rewriting<br/>- trees, tree languages and tree machines<br/>- term rewriting<br/>- graphs and graph transformation<br/>- power series<br/>- fuzzy and rough languages<br/>- cellular automata<br/>- DNA and other models of bio-inspired computing<br/>- symbolic neural networks<br/>- quantum, chemical and optical computing<br/>- biomolecular nanotechnology<br/>- automata and logic<br/>- algorithms on automata and words<br/>- automata for system analysis and programme verification<br/>- automata, concurrency and Petri nets<br/>- parsing<br/>- weighted machines<br/>- transducers<br/>- foundations of finite state technology<br/>- grammatical inference and algorithmic learning<br/>- text retrieval, pattern matching and pattern recognition<br/>- text algorithms<br/>- string and combinatorial issues in computational biology and bioinformatics<br/>- mathematical evolutionary genomics<br/>- language-based cryptography<br/>- data and image compression<br/>- circuits and networks<br/>- language-theoretic foundations of artificial intelligence and artificial life<br/>- digital libraries<br/>- document engineering<br/><strong>STRUCTURE:</strong><br/>LATA 2008 will consist of:<br/>- 3 invited talks (to be announced in the second call for papers)<br/>- 2 tutorials (to be announced in the second call for papers)<br/>- refereed contributions<br/>- open sessions for discussion in specific subfields or on professional issues<br/><strong>SUBMISSIONS:</strong><br/>Authors are invited to submit papers presenting original and unpublished research. Papers should not exceed 12 pages and should be formatted according to the usual LNCS article style. Submissions have to be sent through the <a href="http://www.easychair.org/LATA2008/">web page</a>.<br/><strong>PUBLICATION:</strong><br/>A volume of proceedings (expectedly LNCS) will be available by the time of the conference. A refereed volume of selected proceedings containing extended papers will be published soon after it as a special issue of a major journal.<br/><strong>REGISTRATION:</strong><br/>The period for registration will be open since January 7 to March 13, 2008. Details about how to register will be provided through the website of the conference.<br/>Early registration fees: 250 euros<br/>Early registration fees (PhD students): 100 euros<br/>Registration fees: 350 euros<br/>Registration fees (PhD students): 150 euros<br/><strong>FUNDING:</strong><br/>25 grants covering partial-board accommodation will be available for nonlocal PhD students. To apply, the candidate must e-mail her/his CV together with a copy of the document proving her/his status as a PhD student.<br/><strong>IMPORTANT DATES:</strong><br/>Paper submission: November 16, 2007<br/>Application for funding (PhD students): December 7, 2007<br/>Notification of funding acceptance or rejection: December 21, 2007<br/>Notification of paper acceptance or rejection: January 18, 2008<br/>Early registration: February 1, 2008<br/>Final version of the paper for the proceedings: February 15, 2008<br/>Starting of the conference: March 13, 2008<br/>Submission to the journal issue: May 23, 2008<br/><strong>FURTHER INFORMATION:</strong><br/><a href="mailto:carlos.martin@urv.cat">E-mail</a><br/>Website http://www.grlmc.com<br/><strong>ADDRESS:</strong><br/>LATA 2008<br/>Research Group on Mathematical Linguistics<br/>Rovira i Virgili University<br/>Plaza Imperial Tarraco, 1<br/>43005 Tarragona, Spain<br/>Phone: +34-977-559543<br/>Fax: +34-977-559597</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>CfP- LREC 2008 - 6th Language Resources and Evaluation Conference</h3>
+<p>Palais des Congrès Mansour Eddahbi, MARRAKECH - MOROCCO<br/>MAIN CONFERENCE: 28-29-30 MAY 2008<br/>WORKSHOPS and TUTORIALS: 26-27 MAY and 31 MAY- 1 JUNE 2008<br/><a href="http://www.lrec-conf.org/lrec2008/">Conference web site</a><br/>The sixth international conference on Language Resources and Evaluation (LREC) will be organised in 2008 by ELRA in cooperation with a wide range of international associations and organisations.<br/><strong>CONFERENCE TOPICS</strong><br/>Issues in the design, construction and use of Language Resources (LRs): text, speech, multimodality<br/>
+<ul class="unIndentedList">
+<li>Guidelines, standards, specifications, models and best practices for LRs</li>
+<li>Methodologies and tools for LRs construction and annotation</li>
+<li>Methodologies and tools for the extraction and acquisition of knowledge</li>
+<li>Ontologies and knowledge representation</li>
+<li>Terminology</li>
+<li>Integration between (multilingual) LRs, ontologies and Semantic Web technologies</li>
+<li>Metadata descriptions of LRs and metadata for semantic/content markup</li></ul><br/>Exploitation of LRs in different types of systems and applications<br/>
+<ul class="unIndentedList">
+<li>For: information extraction, information retrieval, speech dictation, mobile communication, machine translation, summarisation, web services, semantic search, text mining, inferencing, reasoning, etc.</li>
+<li>In different types of interfaces: (speech-based) dialogue systems, natural language and multimodal/multisensorial interactions, voice activated services, etc.</li>
+<li>Communication with neighbouring fields of applications, e.g. e-government, e-culture, e-health, e-participation, mobile applications, etc.</li>
+<li>Industrial LRs requirements, user needs</li></ul><br/>Issues in Human Language Technologies evaluation<br/>
+<ul class="unIndentedList">
+<li>HLT Evaluation methodologies, protocols and measures</li>
+<li>Validation, quality assurance, evaluation of LRs</li>
+<li>Benchmarking of systems and products Usability evaluation of HLT-based user interfaces, interactions and dialog systems</li>
+<li>Usability and user satisfaction evaluation</li></ul><br/>General issues regarding LRs &amp; Evaluation<br/>
+<ul class="unIndentedList">
+<li>National and international activities and projects</li>
+<li>Priorities, perspectives, strategies in national and international policies for LRs</li>
+<li>Open architectures</li>
+<li>Organisational, economical and legal issues</li></ul><br/>Special Highlights<br/>LREC targets the integration of different types of LRs - spoken, written, and other modalities - and of the respective communities. To this end, LREC encourages submissions covering issues which are common to different types of LRs and language technologies.<br/>LRs are currently developed and deployed in a much wider range of applications and domains. LREC 2008 recognises the need to encompass all those data that interact with language resources in an attempt to model more complex human processes and develop more complex systems, and encourages submissions on topics such as:<br/>
+<ul class="unIndentedList">
+<li>Multimodal and multimedia systems, for Human-Machine interfaces, Human-Human interactions, and content processing</li>
+<li>Resources for modelling language-related cognitive processes, including emotions</li>
+<li>Interaction/Association of language and perception data, also for robotic systems</li></ul><strong>PROGRAMME</strong><br/>The Scientific Programme will include invited talks, oral presentations, poster and demo presentations, and panels. There is no difference in quality between oral and poster presentations. Only the appropriateness of the type of communication (more or less interactive) to the content of the paper will be considered.<br/><strong>SUBMISSIONS AND DATES</strong><br/>Submitted abstracts of papers for oral and poster or demo presentations should consist of about 1500-2000 words.<br/>
+<ul class="unIndentedList">
+<li>Submission of proposals for oral and poster/demo papers: 31 October 2007</li></ul>Proposals for panels, workshops and tutorials will be reviewed by the Programme Committee.<br/>
+<ul class="unIndentedList">
+<li>Submission of proposals for panels, workshops and tutorials: 31 October 2007</li></ul><strong>PROCEEDINGS</strong><br/>The Proceedings on CD will include both oral and poster papers, in the same format. In addition a Book of Abstracts will be printed.</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>PREMIER APPEL POUR JEP/TALN/RECITAL 2008 - Avignon France</h3>
+<p>JEP-TALN-RECITAL'08<br/>- XXVIIemes Journees d'Etude sur la Parole (JEP'08)<br/>- 15eme conference sur le Traitement Automatique des Langues Naturelles (TALN'08)<br/>- 10eme Rencontre des Etudiants Chercheurs en Informatique pour le Traitement Automatique des Langues (RECITAL'08)<br/><br/>Universite d'Avignon et des Pays de Vaucluse<br/>Avignon du 9 au 13 Juin 2008<br/><a href="http://www.lia.univ-avignon.fr/jep-taln08/">Site web</a><br/><strong>CALENDRIER</strong><br/>Date limite de soumission: 11 fevrier 2008<br/>Notification aux auteurs: 28 mars 2008<br/>Conference: 9-13 juin 2008<br/>Organise par le LIA (Laboratoire Informatique d'Avignon), JEP-TALN-RECITAL'08 regroupe la 27eme edition des Journees d'Etude sur la Parole (JEP'08), la 15eme edition de la conference sur le Traitement Automatique des Langues Naturelles (TALN'08) et la 10eme edition des Rencontres des Etudiants Chercheurs en Informatique pour le Traitement Automatique des Langues (RECITAL'08).<br/>Pour la troisieme fois, apres Nancy en 2002 et Fes en 2004, l'AF CP (Association Francophone pour la Communication Parlee) et l'ATALA (Association pour le Traitement Automatique des Langues) organisent conjointement leur principale conference afin de reunir en un seul lieu les deux communautes du traitement de la langue orale et ecrite.<br/>Les sessions plenieres seront communes aux trois conferences ainsi qu'une session orale thematique.<br/>Des appels a communication precisant les themes ainsi que les modalites de soumission pour chaque conference suivront ce premier appel.</p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>4th IEEE Tutorial and Research Workshop on PERCEPTION AND INTERACTIVE TECHNOLOGIES FOR SPEECH-BASED SYSTEMS</h3>
+<p>June 16 - 18, 2008<br/>Kloster Irsee, Germany<br/>The 4th IEEE Tutorial and Research Workshop on PERCEPTION AND INTERACTIVE TECHNOLOGIES FOR SPEECH-BASED SYSTEMS (PIT08)will be held at the Kloster Irsee in southern Germany from June 16 to June 18, 2008.<br/>The workshop focuses on advanced speech-based human-computer interaction where various contextual factors are modelled and taken into account when users communicate with computers. This includes mechanisms, architectures, design issues, applications, evaluation and tools. Prototype and product demonstrations will be very welcome.<br/>The workshop will bring together researchers from various disciplines such as, for example, computer science and engineering sciences, medical, psychological and neurosciences, as well as mathematics. It will provide a forum for the presentation of research and applications and for lively discussions among researchers as well as industrialists in different fields.<br/><strong>WORKSHOP THEMES</strong><br/>Papers may discuss theories, applications, evaluation, limitations, general tools and techniques. Discussion papers that critically evaluate approaches or processing strategies and prototype demonstrations are especially welcome.<br/>- Speech recognition and semantic analysis <br/>- Dialogue management models<br/>- Adaptive dialogue modelling<br/>- Recognition of emotions from speech, gestures, facial expressions and physiological data<br/>- User modelling<br/>- Planning and reasoning capabilities for coordination and conflict description<br/>- Conflict resolution in complex multi-level decisions<br/>- Multi-modality such as graphics, gesture and speech for input and output<br/>- Fusion and information management<br/>- Computer-supported collaborative work<br/>- Attention selection and guidance<br/>- Learning and adaptability<br/>- Visual processing and recognition for advanced human-computer interaction<br/>- Databases and corpora<br/>- Psychophysiological evaluation and usability analysis<br/>- Evaluation strategies and paradigms<br/>- Prototypes and products<br/><strong>WORKSHOP PROGRAMME</strong><br/>The format of the workshop will be a non-overlapping mixture of oral and poster sessions. A number of tutorial lectures will be given by internationally recognised experts from the area of Perception and Interactive Technologies for Speech-Based Systems.<br/>All poster sessions will be opened by an oral summary by the session chair. A number of poster sessions will be succeeded by a discussion session focussing on the subject of the session. It is our belief that this general format will ensure a lively and valuable workshop.<br/>The organisers would like to encourage researchers and industrialists to take the opportunity to bring their applications as well as their demonstrator prototypes and design tools for demonstration to the workshop. If sufficient interest is shown, a special demonstrator/poster session will be organised and followed by a discussion session.<br/>The official language of the workshop is English. At the opening of the workshop hardcopies of the proceedings, published in the LNCS/LNAI/LNBI Series by Springer, will be available.<br/><strong>TIMING AND DATES</strong><br/>February 10, 2008: Deadline for Long, Short and Demo Papers<br/>March 15, 2008: Author notification<br/>April 1, 2008: Deadline for final submission of accepted paper<br/>April 18, 2008: Deadline for early bird registration<br/>June 7, 2008: Final programme available on web<br/>June 16 - 18, 2008: Workshop<br/>Further information may be found on our <a href="http://it.e-technik.uni-ulm.de/World/Research.DS/irsee-workshops/pit08/introduction.html">workshop website</a>.<br/><strong>CONTACT</strong><br/><a href="http://it.e-technik.uni-ulm.de/World/Research.DS/">Wolfgang Minker,/a&gt;<br/>University of Ulm<br/>Department of Information Technology<br/>Albert-Einstein-Allee 43<br/>D-89081 Ulm<br/>Phone: +49 731 502 6254/-6251<br/><br/>Fax: +49 691 330 3925516 </a></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>JHU Summer Workshop on Language Engineering</h3>
+<p><br/><a href="http://www.clsp.jhu.edu/ws2008/CFP">JHU Summer Workshops</a><br/>CALL FOR TEAM RESEARCH PROPOSALS<br/><strong>Deadline:</strong> Wednesday, October 17, 2007<br/>The Center for Language and Speech Processing at Johns Hopkins University invites one-page research proposals for a Summer Workshop on Language Engineering, to be held in Baltimore, MD, USA, July 7 to August 14, 2008.<br/>Workshop proposals should be suitable for a six-week team exploration, and should aim to advance the state of the art in any of the various fields of Language Engineering including speech recognition, machine translation, information retrieval, text summarization and question answering. Research topics selected for investigation by teams in previous workshops may serve as good examples for your proposal. (See http://www.clsp.jhu.edu/workshops.)<br/>This year's workshop will be sponsored by NSF and supported in part by the newly established Human Language Technology Center of Excellence (CoE). All relevant topics of scientific interest are welcomed. Proposals can receive special priority if they contribute to one of the following long-term challenges:<br/>* AUTOMATIC POPULATION OF A KNOWLEDGE BASE FROM TEXT: Devise and develop technology to automatically populate a large knowledge base (KB) by accumulating entities, events, and relations from vast quantities of text from various formal and informal genres in multiple languages. Devise methods to do this effectively for resource rich and/or resource poor languages. The aim is to disambiguate and normalize entities, events, and relations in such a way that the KB could represent changes over time thus reflecting text sources.<br/>* ROBUST TECHNOLOGY FOR SPEECH: Technologies like speech-to-text, speaker identification, and language identification share a common weakness: accuracy degrades disproportionately with changes in input (microphone, genre, speaker, etc.). Seemingly small amounts of noise or diverse data sources cause machines to break where humans would quickly and effectively adapt. The aim is to develop technology whose performance would be minimally degraded by input signal variations.<br/>* PARALLEL PROCESSING FOR SPEECH AND LANGUAGE: A broad variety of pattern recognition problems in speech and language require a large amount of computation and must be run on a large amount of data. There is a need to optimize these algorithms to increase throughput and improve cost effectiveness. Proposals are invited both for novel parallelizable algorithms and for hardware configurations that achieve higher throughput or lower speed-power product than can be achieved by optimizing either alone.<br/>An independent panel of experts will screen all received proposals for suitability. Results of this screening will be communicated no later than October 19, 2007. Authors passing this initial screening will be invited to Baltimore to present their ideas to a peer-review panel on November 2-4, 2007. It is expected that the proposals will be revised at this meeting to address any outstanding concerns or new ideas. Two or three research topics and the teams to tackle them will be selected for the 2008 workshop.<br/>We attempt to bring the best researchers to the workshop to collaboratively pursue the selected topics for six weeks. Authors of successful proposals typically become the team leaders. Each topic brings together a diverse team of researchers and students. The senior participants come from academia, industry and government. Graduate student participants familiar with the field are selected in accordance with their demonstrated performance, usually by the senior researchers. Undergraduate participants, selected through a national search, will be rising seniors who are new to the field and have shown outstanding academic promise.<br/>If you are interested to participate in the 2008 Summer Workshop we ask that you submit a one-page research proposal for consideration, detailing the problem to be addressed. If your proposal passes the initial screening, we will invite you to join us for the organizational meeting in Baltimore (as our guest) for further discussions aimed at consensus. If a topic in your area of interest is chosen as one of the two or three to be pursued next summer, we expect you to be available for participation in the six-week workshop. We are not asking for an ironclad commitment at this juncture, just a good faith understanding that if a project in your area of interest is chosen, you will actively pursue it.<br/>Proposals should be submitted via e-mail to clsp@jhu.edu by 5PM ET on Wed, October 17, 2007.<br/>
+<p> </p>
+<p><a href="file:///O:/user/welleken/ISCA/Iscapad/Pad111.html#top">top</a></p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>CFP:The International Workshop on Spoken Languages Technologies for Under- The International Workshop on Spoken Languages Technologies for Under-resourced languages (SLTU)</h3>
+<p><pre>The International Workshop on Spoken Languages Technologies for Under-resourced languages (SLTU) </pre><pre>languages (SLTU) Hanoi University of Technology, Hanoi, Vietnam, </pre><pre>May 5 - May 7, 2008. </pre><pre> Workshop Web Site :        <a href="http://www.mica.edu.vn/sltu">http://www.mica.edu.vn/sltu</a>  </pre><pre>The STLU meeting is a technical conference focused on spoken language processing for </pre><pre>under-resourced languages. This first workshop will focus on Asian languages, and </pre><pre>the idea is to mainly (but not exclusively) target languages of the area (Vietnamese, </pre><pre>Khmer, Lao, Chinese dialects, Thai, etc.). However, all contributions on other </pre><pre>under-resourced languages of the world are warmly welcomed.  The workshop aims </pre><pre>at gathering researchers working on:  </pre><pre>* ASR, synthesis and speech translation for under-resourced languages  </pre><pre>* portability issues  * fast resources acquisition (speech, text, lexicons, parallel corpora)  </pre><pre>* spoken language processing for languages with rich morphology  </pre><pre>* spoken language processing for languages without separators  </pre><pre>* spoken language processing for languages without writing system  </pre><pre><strong>Important dates</strong>   </pre><pre>* Paper submission: January 15, 2008  </pre><pre>* Notification of Paper Acceptance: February 20, 2008  </pre><pre>* Author Registration Deadline: March 1, 2008   Scientific Committee   </pre><pre>* Pr Tanja Schultz, CMU, USA  </pre><pre>* Dr Yuqing Gao, IBM, USA  </pre><pre>* Dr Lori Lamel, LIMSI, France  </pre><pre>* Dr Laurent Besacier, LIG, France  </pre><pre>* Dr Pascal Nocera, LIA, France  </pre><pre>* Pr Jean-Paul Haton, LORIA, France  </pre><pre>* Pr Luong Chi Mai, IOIT, Vietnam  </pre><pre>* Pr Dang Van Chuyet, HUT, Vietnam  </pre><pre>* Pr Pham Thi Ngoc Yen, MICA, Vietnam  </pre><pre>* Dr Eric Castelli, MICA, Vietnam  </pre><pre>* Dr Vincent Berment, LIG Laboratory, France  </pre><pre>* Dr Briony Williams, University of Wales, UK   </pre><pre><strong>Local Organizing Committee</strong>   </pre><pre>* Pr Nguyen Trong Giang, HUT/MICA  </pre><pre>* Pr Ha Duyen Tu, HUT  </pre><pre>* Pr Pham Thi Ngoc Yen, HUT/MICA  </pre><pre>* Pr Geneviève Caelen-Haumont, MICA  </pre><pre>* Dr Trinh Van Loan, HUT  </pre><pre>* Dr Mathias Rossignol, MICA  </pre>
+<div align="justify"><pre>* M. Hoang Xuan Lan, HUT</pre></div></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>ICMI2007 9th ACM International Conference on Multimodal Interfaces</h3>
+<p><div align="justify"><pre><font face="times new roman,times" size="3">ICMI2007 9th ACM International Conference on Multimodal Interfaces  </font></pre></div>
+<div align="justify"><pre><font face="times new roman,times" size="3">Date and Location: Nov. 12-15, 2007, Nagoya, Japan </font></pre></div>
+<div align="justify"><pre><a href="http://www.acm.org/icmi/2007/"><font face="times new roman,times" size="3">http://www.acm.org/icmi/2007/</font></a><font face="times new roman,times" size="3">  </font></pre></div>
+<div align="justify"><pre><font face="times new roman,times" size="3">The 9th International Conference on Multimodal Interfaces (ICMI 2007) will take place </font><font face="times new roman,times" size="3">at </font><font face="times new roman,times" size="3">NAGOYA NOH THEATER,  Nagoya, Japan, during Nov. 12-15, 2007, with the </font><font face="times new roman,times" size="3">theme of </font><font face="times new roman,times" size="3">multimodal collaboration through different platforms and applications. </font></pre></div>
+<div align="justify"><pre><strong><font face="times new roman,times" size="3">Aim:</font></strong></pre></div>
+<div align="justify"><pre><font face="times new roman,times" size="3">The main aim of ICMI 2007 is to further scientific research within the broad field of </font><font face="times new roman,times" size="3">multimodal i</font><font face="times new roman,times" size="3">nteraction and systems. The conference will focus on major trends and </font><font face="times new roman,times" size="3">challenges </font><font face="times new roman,times" size="3">in this area, i</font><font face="times new roman,times" size="3">ncluding distilling the development of a roadmap for future </font><font face="times new roman,times" size="3">research and </font><font face="times new roman,times" size="3">commercial success. </font></pre></div>
+<div align="justify"><pre><font face="times new roman,times" size="3">We are very pleased to announce this information </font><font face="times new roman,times" size="3">for authors that invites experts from </font><font face="times new roman,times" size="3">academia and industry to actively participate </font><font face="times new roman,times" size="3">in ICMI 2007. </font></pre></div>
+<div align="justify"><pre><font face="times new roman,times"><font size="3"><strong>Keynote Speakers</strong>: </font></font></pre></div>
+<div align="justify"><pre><font face="times new roman,times" size="3">- Dr. Yuri A Ivanov (MERL, USA) </font></pre><pre><font face="times new roman,times" size="3">- Dr. Norihiro Hagita (ATR, Japan) </font></pre></div>
+<div align="justify"><pre><font face="times new roman,times" size="3">- Prof. Dominic Massaro(UC Santa Cruz, USA)  </font></pre></div>
+<div align="justify"><pre><font face="times new roman,times"><font size="3"><strong>Workshops:</strong> </font></font></pre></div>
+<div align="justify"><pre><font face="times new roman,times" size="3">Three post-conference workshops will be held at Nagoya Marunouchi Tokyu Inn, </font></pre></div>
+<div align="justify"><pre><font face="times new roman,times" size="3">on Nov. 15th, </font></pre></div>
+<div align="justify"><pre><font face="times new roman,times" size="3">- Multimodal Interfaces in Semantic Interaction </font></pre></div>
+<div align="justify"><pre><font face="times new roman,times" size="3">- Tagging, Mining and Retrieval of Human Related Activity Information </font></pre></div>
+<div align="justify"><pre><font face="times new roman,times" size="3">- Massive Datasets  </font></pre></div>
+<div align="justify"><pre><font face="times new roman,times"><font size="3"><strong>Registration and Accommodation</strong>: </font></font></pre></div>
+<div align="justify"><pre><font face="times new roman,times" size="3">To attend the ICMI, use the following online registration link: </font></pre></div>
+<div align="justify"><pre><a href="http://www.acm.org/icmi/2007/registration.html"><font face="times new roman,times" size="3">http://www.acm.org/icmi/2007/registration.html</font></a><font face="times new roman,times" size="3">   </font></pre></div>
+<div align="justify"><pre><font face="times new roman,times"><font size="3"><strong>ONLINE REGISTRATION DEADLINE</strong> : Oct. 31, 2007</font></font> </pre></div></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>2ndes Journees de Phonetique clinique</h3>
+<p><p><font face="times new roman,times" size="3">Les inscriptions au colloque JPC2 "Deuxièmes Journees de Phonetique </font><font face="times new roman,times" size="3">Clinique" qui se tiendra les 13 et 14 decembre 2007 a Grenoble sont </font><font face="times new roman,times" size="3">ouvertes.</font></p>
+<p><font face="times new roman,times" size="3">Le formulaire d'inscription est disponible sur le site a l'adresse suivante: </font><font face="times new roman,times" size="3">http://www.icp.inpg.fr/JPC2/</font></p>
+<p><font face="times new roman,times" size="3">Attention, Grenoble accueille tout au long de l'annee de nombreux </font><font face="times new roman,times" size="3">colloques et seminaires; Nous vous conseillons donc de reserver un hotel </font><font face="times new roman,times" size="3">dans les plus brefs delais (Une liste d'hebergements vous est proposee sur </font><font face="times new roman,times" size="3">le site).</font></p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+<li>
+<h3>Seminaire special du LPL-Aix en Provence France</h3>
+<p><p> </p>
+<p>Vendredi 12 Octobre 2007</p>
+<p>Salle B242 </p>
+<p>Faculté de lettres, 2ème étage</p>
+<p>29 Avenue Robert Schuman, Aix-en-Provence</p>
+<p> </p>
+<p>Trois collègues, professeurs aux Etats-Unis, effectueront un séjour de recherche d'une année au LPL. Ils présenteront leurs travaux lors d'un séminaire spécial, ouvert à tous.</p>
+<p>9:30 - 10:15 Claire Cardie (Cornell University)</p>
+<p>Automatic Analysis of Subjective Language</p>
+<p>10:30 - 11:15 Maryellen MacDonald (University of Wisconsin-Madison)</p>
+<p>Statistical Learning and Syntactic Processing</p>
+<p>11:30 - 12:15 Mark Seidenberg (University of Wisconsin-Madison)</p>
+<p>Plasticity, critical periods, and language acquisition </p>
+<p> </p>
+<p><strong>ABSTRACTS</strong></p>
+<p><strong>Claire Cardie</strong></p>
+<p>Automatic Analysis of Subjective Language</p>
+<p>Within the field of natural language processing, subjectivity analysis concerns the computational study of non-factual language --- opinions, emotions, sentiments, judgments, and any other private states that are expressed in text. This talk will provide an overview of our recent work in this rapidly growing area of research. In particular, I'll describe the statistical machine learning techniques that we have developed for extracting and summarizing subjective language in unstructured text. I will also present the results of experiments that evaluate the performance of these techniques on a data set of ~500 documents from the world press.</p>
+<p>(No background in machine learning will be needed or presumed.)</p>
+<p>-------------------------------</p>
+<p><strong>Maryellen MacDonald</strong></p>
+<p>Statistical Learning and Syntactic Processing</p>
+<p>Psycholinguistic research on adult language use studies how comprehension or production proceeds but does not typically investigate how the adult came to have the knowledge and skill necessary to use language. Some of my research attempts to link acquisition and adult processing. I will argue that many classic syntactic psycholinguistic phenomena, typically thought to stem from some autonomous parser or syntactic production component, instead are shaped by statistical learning. Examples will include production of grammatical agreement, comprehension of relative clauses, and learning of an artificial grammar.</p>
+<p>-------------------------------</p>
+<p><strong>Mark Seidenberg</strong></p>
+<p>Plasticity, critical periods, and language acquisition </p>
+<p>In this "get to know you" talk, I will provide a brief overview of my recent research on reading and language acquisition. I will then go into some further detail about an account of critical periods in L1 and L2 acquisition that was proposed by J. Zevin and myself, which attributes critical period effects to learning rather than an innately determined "window of opportunity." This theory is based on the behavior of simple neural network models, and seems to be consistent with the kinds of facts normally taken as supporting the classical notion of a critical period dating from Lenneberg (1967). </p>
+<p>References: Seidenberg, M.S., &amp; Zevin, J. (2006). Critical periods and the paradox of success. In Y. Munakata., &amp; M. Johnson. (Eds.), Processes of Change in Brain and Cognitive Development. Attention and Performance XXI . Oxford, UK: Oxford University Press. Lenneberg, E. (1967). Biology of language. New York: Wiley.</p></p>
+<a class="notLink" href="#top"><strong>Back to Top</strong></a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div style="clear:both;"></div>
+<div id="footer">
+              Powered by ISCApadMaker | Copyright Chris Wellekens</div>
+</div>
+</body>
+</html>

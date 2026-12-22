@@ -1,0 +1,112 @@
+Subject: ESCApad #11
+Date: Wed, 3 Mar 1999 08:37:56 GMT
+From: Isabel Trancoso <imt@ghost.inesc.pt>
+To: esca_list@speech.inesc.pt
+
+============================================================================
+ESCApad                        number 11                   March 3, 1999
+============================================================================
+
+Dear ESCA members,
+
+Welcome to ESCApad #11. Here's a summary of our current issue:
+
+- New web pages
+- NESCA
+- Workshop announcements including
+  Call for "Open and/or Unresolved Questions"
+- Short announcements
+
+ESCA Greetings,
+Isabel Trancoso
+
+=============================================================================
+NEW WEBPAGES
+
+The esca pages (www.esca-speech.org) have been throroughly
+modified. We hope you'll like the new look and find it easier to get
+the information you need.
+
+A new alias had been added to the ESCA Board list: Liaison with other
+organizations (liaison@esca-speech.org). The board member in charge of
+this coordination is Maria Gozy.
+
+=============================================================================
+NESCA
+
+Due to other professional committments in his University, our NESCA
+Editor had to resign. The NESCA-23 issue (celebrating 10 years of
+ESCA), which was recently mailed, was his last issue. Our great thanks
+to Antonio Rubio for his enthousiam and dedication!
+
+=============================================================================
+WORKSHOP ANNOUNCEMENTS
+
+Accessing information in spoken audio
+The programme for the ESCA workshop is now available on the web:
+http://svr-www.eng.cam.ac.uk/~ajr/esca99.html
+The workshop will be held in Cambridge, UK on  April 19-20.
+
+AVSP99
+More information about the ESCA workshop on the web:
+http://mambo.ucsc.edu/avsp99/
+The workshop will be held on the campus of the University of
+California at Santa Cruz, USA, August 7-9.
+
+ESCA Tutorial and Research Workshop on
+"Interactive Dialogue in Multi-Modal Systems"
+June 22 - 25, 1999, Kloster Irsee, Germany
+http://www.cpk.auc.dk/IDS99
+
+Call for  "Open and/or Unresolved Questions"
+The Programme Committee for the ESCA Workshop on "Interactive Dialogue
+in Multi-Modal Systems" call for submissions in the form of a list of
+Open and/or Unsolved Questions within practical and theoretical research
+topics related to the area of multi-modal dialogues.
+Open and/or Unsolved questions can be anything from general
+considerations (e.g. which phenomena to treat how) to on-the-job
+problems (e.g. how can I best formulate my system prompting in a given
+context to optimise the users interaction with the application in
+given dialogue context).
+The Programme Committee would like to see such list of Open and/or
+Unsolved Questions be presented to the workshop attendees. The
+presentations will be in the form of poster presentations in an aim to
+foster discussions among colleagues.
+Each poster should take the form of a brief explanation of the
+background to the Open and/or Unsolved Question, some preliminary
+ideas as to how to handle the problem and the observed difficulties
+accompanying the problem in a given context.
+In posing your problem you should take into consideration that
+* You may stimulate interesting discussions (among other attendees and
+yourself),
+* You may end up having your Question Solved in part or fully And,
+please, remember that there are now stupid questions, only
+inappropriate answers.
+
+=============================================================================S
+SHORT ANNOUNCEMENTS
+
+For the development of a Brazilian Portuguese text-to-speech system,
+Lernout & Hauspie (http://www.lhs.com) is currently looking for
+LANGUAGE SPECIALIST BRAZILIAN PORTUGUESE
+Profile:
+- university degree in philology or linguistics
+- experience with and interest in computers
+- good knowledge and/or experience in the area of phonetics
+- fluent in English
+If interested, please send your application form to:
+                 Lernout & Hauspie Speech Products
+                  attn. Mr. Patrick Thomas
+                  Sint-Krispijnstraat, 7
+                  B-8900 Ieper
+                  BELGIUM
+
+=============================================================================
+All additional information at the ESCA web-site:
+http://www.esca-speech.org
+The ESCA secretariat can be contacted at: info@esca-speech.org
+Requests concerning membership, Speech Communication and ordering
+Proceedings should be forwarded to the Secretariat.
+For message distribution at esca_list contact: publicity@esca-speech.org
+
+=============================================================================

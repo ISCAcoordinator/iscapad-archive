@@ -1,0 +1,498 @@
+  ============================================================================
+  ISCApad number 57  February 6th, 2003  
+  ============================================================================
+                          
+  Dear ISCA members,
+   
+  The regular date of issue is the first week of each
+  month.  Do not forget to send the information you want to display
+  for the members in time to be included (last week of each month).  
+  Next issue will appear in the first week of March 2003.
+  
+     
+  TABLE OF CONTENTS
+  =================
+  *ISCA News
+
+  *COurses, data bases, softwares
+
+  *Job openings 
+   
+  *Journals and Books
+  
+  *Future ISCA Tutorial and Research Workshops (ITRW)
+
+  *Future ISCA supported events
+   
+  *Future Speech Science and technology events 
+ 
+  =============================================================================
+  ISCA NEWS
+  =========
+   -New Membership Scheme in 2003
+
+After a major change in 1998, ISCA modified its membership
+scheme in 2002. Membership is no longer synchronized to a
+calendar year as it used to be before 1998. The reason for this
+decision is that ISCA gets many members via participation in
+workshops and conferences which may take place in any month
+of the year. It is ISCA's policy that the difference between the
+member and nonmember registration fees equals the ISCA
+one-year membership fee, and we offer a free one-year
+membership to nonmember participants of such an event. If the
+event takes place late in the year, it would be unfair to make the
+participants members of ISCA for a year which is coming to an
+end few months later. However, the monthly membership
+scheme, as it was practised between 1998 and 2002, proved
+complicated, hard to understand, and hard to handle for our
+administration. For this reason the ISCA Board decided to move
+to a biannual membership scheme where membership can start
+at any time but will end either on December 31 or on June 30,
+depending on the month of entry. This new scheme is valid from
+January 2003 on. 
+
+1. Persons entering ISCA for the first time via regular
+   application (i.e., not via a workshop or conference), will be
+   members of ISCA starting with the month in which the
+   application is received and processed by the ISCA
+   Secretariat. The same holds for former ISCA members
+   whose membership has ended more than six months
+   before the new application. 
+2. Persons entering ISCA via a conference (EUROSPEECH
+   or ICSLP) or a workshop (ITRW) will be members of
+   ISCA starting with the month in which the event takes
+   place. 
+3. Membership lasts: 
+   - for members entering in January through April:
+     until December 31 of the same year; 
+   - for members entering in May through October:
+     until June 30 of the following year; 
+   - for members entering in November and
+     December: until December 31 of the following
+     year; 
+4. A person registering for an ISCA conference
+   (Eurospeech; also for ICSLP) or an ISCA Workshop (ITRW) must 
+   be an ISCA member AT THE TIME OF THE EVENT in order
+   to get the member's registration fee. Otherwise (s)he
+   must pay the nonmember's registration fee and will then
+   become a member of ISCA according to Rule 2. 
+
+This text is also displayed on the ISCA Webpage.
+
+-------------------------------------------
+
+   -ISCA CDROM 2002
+
+The ISCA CDROM for 2002 is now in preparation and will
+be sent to all ISCA members (as of 31 December 2002)
+within the next two months.
+
+The ISCA Board decided during its last meeting that this
+CDROM shall no longer be sent around Christmas but in
+spring. We received a couple of reports that mailing of CDs
+went astray or were damaged. By sending it in spring we
+want to avoid the annual peak of workload post offices have
+with season's greetings.
+
+--------------------------------------
+     
+   - ISCApad publishes now a list of accepted papers for publication in 
+   Speech Communication. These papers can be also viewed on the website of
+   ScienceDirect (http://www.sciencedirect.com) if your institution has
+   subscribed to Speech Communication. 
+   
+   -ISCA Grants are available for students attending meetings. Even if 
+   no information on the  grants is advertised on the conference
+   announcement,students may apply. 
+   For more information: http://www.isca-speech.org
+
+==============================================================================
+ COURSES, DATABASES, SOFTWARES
+ =============================
+   -Information on on-going theses could be very useful for 
+    thesis  supervizors, researchers as well as PhD students.
+    A list of speech theses is available at http://HLTheses.elsnet.org
+
+   -Victor Zue and Jim Glass  are offering a 3 day spectrogram reading
+    course this summer at MIT.  The URL for the course is
+    http://web.mit.edu/professional/summer/courses/engineering/6.67s.html
+
+   - We are pleased to announce the release of EUSTACE, the Edinburgh
+     University Speech Timing Archive and Corpus of English, available at
+     http://www.cstr.ed.ac.uk/projects/eustace (see attached files)
+
+   -The Faculty of Humanities of the University of Amsterdam offers a new MA
+    programme for talented students who are interested in conducting research 
+    in one of the many areas of linguistics that are studied in its research
+    institutes. This Research MA in Linguistics offers the opportunity to
+    specialize in a wide range of linguistic subdisciplines and pays serious
+    attention to methodological issues. All courses are taught in English or,
+    in the case of language-specific courses, in the target language. 
+    The programme takes two years for selected students with a relevant 
+    BA or equivalent, and one year for selected students with a relevant MA 
+    or equivalent. Since the University of Amsterdam is interested in 
+    attracting talented researchers, tuition rates are competitive. 
+    Further information about the programmes may be found at
+    http://www.hum.uva.nl/graduateschool or requested from
+    graduateschool@hum.uva.nl. 
+
+  =============================================================================
+  JOB OPENINGS 
+  =============
+THE UNIVERSITY OF EDINBURGH
+SCHOOL OF INFORMATICS 
+CHAIR IN SPEECH TECHNOLOGY 
+
+The University invites applications for a Chair of Speech Technology,
+to be held within the School of Informatics. We seek a candidate who
+will further develop the strengths of the School, and in particular
+the Centre for Speech Technology Research (CSTR), operated jointly
+with the School of Philosophy, Psychology & Language Sciences
+(PPLS). Example areas of interest are: Speech Recognition; Speech
+Signal Processing; Speech Synthesis; Statistical Models for Speech and
+Language Processing; Spoken Information Extraction and Retrieval. 
+
+In addition to outstanding strength in research and scholarship, the
+successful candidate should provide leadership and inspiration for
+fundamental research in CSTR and the School, encourage the integration
+of his/her own research with that of others, and play an active role
+in teaching and administration. The appointment is full-time and the
+salary will be within the normal professorial salary range. 
+
+Edinburgh was the only university in the UK to have achieved a 5*A
+rating in Computer Science in the 2001 RAE. With 87 research-active
+staff submitted for assessment, it has the UK's biggest research group
+in this area. With over 1000 research active staff in 5 or 5* units,
+Edinburgh was also 5*-rated in Electrical and Electronic Engineering
+(29) and 5-rated in Linguistics (22). 
+
+For informal inquiries, contact Professor Mark Steedman (by telephone:
++44 (0)131 650 4631, or e-mail to steedman @ informatics.ed.ac.uk). 
+
+Further particulars including details of the application procedure can
+be obtained from the World Wide Web at
+http://www.informatics.ed.ac.uk/events/vacancies/ or from: 
+
+Human Resources 
+The University of Edinburgh 
+9 - 16 Chambers Street 
+Edinburgh EH1 1HT 
+
+e-mail: jobs@ed.ac.uk 
+telephone: +44 (0) 131 650 9601 
+
+Please quote Ref: 312143
+Mark Steedman
+School of Informatics
+University of Edinburgh
+2 Buccleuch Place
+EDINBURGH, EH8 9LW
+Scotland, United Kingdom
+
+email: steedman@informatics.ed.ac.uk
+tel:   (0)131 650 4631
+Fax:   (0)131 650 6626
+www:   http://www.informatics.ed.ac.uk/~steedman/home.html
+       http://www.cis.upenn.edu/~steedman/home.html
+home:  12 Hermitage Place, Leith Links, Edinburgh EH6 8AF, Scotland, UK
+
+-------------------------------------------------------------------------------
+
+Positions at the University of Amsterdam (see attached files)
+
+=============================================================================
+  JOURNALS and BOOKS
+ ===================
+
+ 
+   -Natural Language Engineering Volume 8:4 out now. For more information, 
+    visit http://journals.cambridge.org/jid_NLE
+
+    Contents
+    Dedication to William A. Gale
+    KENNETH CHURCH
+
+    Introduction to the special issue on evaluating word sense disambiguation
+    systems
+    PHILIP EDMONDS, ADAM KILGARRIFF
+
+    Evaluating sense disambiguation across diverse parameter spaces
+    DAVID YAROWSKY, RADU FLORIAN
+
+    Parameter optimization for machine-learning of word sense disambiguation
+    V. HOSTE, I. HENDRICKX, W. DAELEMANS, A. VAN DEN BOSCH
+
+    Combining Classifiers for word sense disambiguation
+    RADU FLORIAN, SILVIU CUCERZAN, CHARLES SCHAFER, DAVID YAROWSKY
+
+    Word sense disambiguation with pattern learning and automatic feature
+    selection
+    RADA F. MIHALCEA
+
+    The role of domain information in Word Sense Disambiguation
+    BERNARDO MAGNINI, CARLO STRAPPARAVA, GIOVANNI PEZZULO, ALFIO GLIOZZO
+
+    Evaluating lexical resources using SENSEVAL
+    NICOLETTA CALZOLARI, CLAUDIA SORIA, FRANCESCA BERTAGNA, FRANCESCO BARSOTTI
+
+ -------------------------------------------------------------------------
+   
+ -Papers accepted for future publication in Speech Communication.
+   Full text available on http://www.sciencedirect.com for Speech 
+   Communication subscribers and subscribing institutions. Click 
+   on Publications, then on Speech Communication and on Articles in press.
+   The list of papers in press appear and a .pdf file for each paper is
+   available.
+
+  1. Cortical processing of temporal modulations, In Press, Corrected Proof,
+     Available online 1 February 2003
+     Xiaoqin Wang, Thomas Lu and Li Liang
+  2. Asymmetries in vowel perception, In Press, Corrected Proof, 
+     Available online 1 February 2003
+     Linda Polka and Ocke-Schwen Bohn
+  3. Matrix quantization and mixed excitation based linear predictive
+     speech coding at very low bit rates, In Press, Uncorrected Proof, 
+     Available online 28 January 2003
+     Selma Özaydn and Buyurman Baykal
+  4. A spatio-temporal speech enhancement scheme for robust speech 
+     recognition in noisy environments, In Press, Uncorrected Proof, 
+     Available online 28 January 2003
+     Erik Visser, Manabu Otsuka and Te-Won Lee
+  5. Sensitivity to change in perception of speech, In Press, 
+     Corrected Proof, Available online 14 January 2003
+     Keith R. Kluender, Jeffry A. Coady and Michael Kiefte                      
+==============================================================================
+ FUTURE INTERSPEECH CONFERENCES
+================================
+ -Eurospeech 2003, Geneva, Switzerland,
+  Sept 1-4, 2003,   http://www.eurospeech2003.org
+  (see ISCApad55)
+
+ -ICSLP-2004 , Jeju, KOREA, OCTOBER 5-9, 2004
+------------------------------------------------------------------------------
+
+ FUTURE ISCA TUTORIAL AND RESEARCH WORKHOPS (ITRW) 
+==================================================
+  
+  Publication policy:
+  Hereunder, you will find very short announcements of future events. The
+  full call for participation appears in attached files ext#.doc or ext#.pdf
+  only once  and 
+  later referred to a previous issue of ISCApad.
+  See also our Web pages (http://www.isca-speech.org) on conferences and
+  workshops.
+
+                                       
+  -ITRW on Multilingual Spoken Document Retrieval     
+   Macau, prior to ICASSP 2003 in Hong Kong.
+   April 4-5, 2003   (see ISCApad49)
+   http://www.se.cuhk.edu.hk/MSDR
+
+ 
+  -ISCA and IEEE Workshop on Spontaneous Speech Processing 
+   and Recognition,
+   Tokyo, April 14th-16th ,2003 
+   (after ICASSP 2003 in Hong Kong). 
+   http://www.crl.go.jp/pub/orc-speech/sspr03.html (see ISCApad49 
+   and attached files to ISCApad 54)
+
+
+  - First ITRW on AUDITORY QUALITY OF SYSTEMS
+   Akademie Mont-Cenis, Germany, 23-25 April 2003
+   Contact person: Ute Jekosch
+   Institute of Communication Acoustics
+   Ruhr-University Bochum
+   D-44780 Bochum, Germany
+   Email:  jekosch@ika.ruhr-uni-bochum.de
+   Phone:  +49 234 322 2495
+   Fax:    +49 234 321 4165
+   Web:    http://www.ruhr-uni-bochum.de/ika/
+
+  
+  -ITRW NOLISP 03, Le Croisic, France, May 20-23rd , 2003
+   Non Linear Speech Processing
+   Contact: nolisp03@irisa.fr (see ISCApad 53)
+
+  - Preliminary call for papers for
+    ISCA Tutorial and Research Workshop on                   
+    VOICE QUALITY: FUNCTIONS, ANALYSIS AND SYNTHESIS
+    University of Geneva, 27-29 August 2003 
+    (week before EUROSPEECH03) 
+    Organizer:  Christophe d'Alessandro 
+    LIMSI-CNRS
+    Christophe.D'Alessandro@limsi.fr
+    http://www.limsi.fr (see ISCApad55)
+
+
+  -ISCA Tutorial and Research Workshop on Error Handling in Spoken 
+   Dialogue Systems,  August 28-31, 2003
+   Location: Hotel Roc et Neige
+   http://www.cm.be/images/intersoc/Chateau/chateaug.htm
+   Chateau-d'Oex-Vaud, Switzerland
+   http://www.skiswitzerland.com/chateau/chateau.htm
+   Workshop website: http://www.speech.kth.se/error/
+   (see ISCApad52)
+
+ - ISCA Tutorial and Research Workshop on Audio Visual Speech Processing   
+   September 4-7, 2003,  St Jorioz France.
+   http://www.icp.inpg.fr/AVSP03/
+
+           
+ - DiSS03 Disfluency in Spontaneous Speech, Gotenburg University, 
+  September 2003 (to be convenient for participants to Eurospeech  2003 
+  in Geneva). (see ISCApad52)  
+  
+===========================================================================
+FUTURE ISCA SUPPORTED EVENTS
+============================
+    
+-   HLT-NAACL 2003 (Human Language Technology/North American 
+    Association for Computational Linguistics)
+    CALL FOR PAPERS, TUTORIALS and WORKSHOPS:deadline December 30, 2002
+    http://www.hlt-naacl03.org
+    May 27-June 1, 2003
+    Edmonton, Canada  (see ISCApad52)
+
+-  4th SIGdial Workshop on Discourse and Dialogue
+   Sapporo, July 5 and 6, 2003
+   (immediately preceding the 41st annual meeting of the ACL)
+   Workshop website: http://www.speech.cs.cmu.edu/sigdial2003/ 
+   Sigdial website: http://www.sigdial.org/
+   ACL website: http://www.ec-inc.co.jp/ACL2003/
+   (see ISCApad 56)
+
+-  TSD 2003 International Conference on Text Speech and Dialogue,
+    September 8 - 11, 2003 (right after Eurospeech 2003)
+    Hotel Gomel, ®esk? Bud?jovice,Czech Republic 
+    http://www.kiv.zcu.cz/events/tsd2003/
+    Contact person: Ms. Helena Benesova
+    University of West Bohemia in Pilsen
+    Faculty of Applied Sciences
+    Department of Computer Science
+    Univerzitni 8 
+    CZ - 306 14 PLZEN Czech Republic 
+    Tel: (+420 19) 7491 212, 27 62 50 
+    Fax: (+420 19) 7491 213  (see ISCApad55)
+
+-  MAVEBA 2003, 
+   3rd International Workshop on Models and Analysis of Vocal
+    Emissions for Biomedical Applications
+    December 10-12, 2003, Firenze, Italy
+    http://www.maveba.org (see attached files to ISCApad54)
+
+-   Multimodal User Authentication, Santa Barbara, California, USA. 
+    December 11-12,  03
+    http://mmua.cs.ucsb.edu/
+
+
+-   Speech Prosody 2004, 
+    the second International Conference on Prosody
+    Date: March 23 (Tuesday) to 26 (Friday), 2004
+    Venue: Nara New Convention Center, Nara, Japan
+    Contact person: Keikichi HIROSE
+    e-mail: pro-office@gavo.t.u-tokyo.ac.jp
+    Web: http://www.gavo.t.u-tokyo.ac.jp/sp2004/
+    (see ISCApad 56))
+
+
+=============================================================================
+
+FUTURE SPEECH SCIENCE AND TECHNOLOGY EVENTS
+===========================================
+  
+ 
+  - Call for papers for Workshop on DSP in Mobile and  Vehicular Systems
+    April 3-4, 2003  
+    Nagoya, Japan                  
+    http://dspincars.sdsu.edu  (corrected URL)
+                                                                    
+  - EACL 2003 in Budapest, April 12-17, 2003
+    Main conference: http://www.conferences.hu/EACL03/
+    Workshops:       http://www.elsnet.org/workshops
+    (see attached files ISCApad 54)
+  
+  - UK Speech Meeting Announcement and Call for Abstracts
+    One Day Meeting for Young Speech Researchers 
+    Thursday 24th April 2003
+    University College London 
+    www.sys.uea.ac.uk/people/sjc/one-day-meeting/ 
+    (see attached files)
+
+  - The Speech Technology for Linguistics/Linguistics 
+    for Speech  Technology (STL 03) conference 
+    May 17-18, 2003 at the University of Joensuu (Finland).
+    Contact: Stefan Werner
+    stl03@joensuu.fi 
+    (see ISCApad 56)
+  
+  - Phonetics and Phonology in Iberia (PAPI 2003)
+    June 11-12, 2003
+    Faculdade de Letras  University of Lisbon
+    Contact: PAPI2003@mail.telepac.pt
+    http://fl.ul.pt/eventos/PAPI
+    (see attached files)
+
+  - PROPOR'2003
+    6th Workshop on Computacional Processing of the 
+    Portuguese Language - Written and Spoken
+    Universidade do Algarve-FCHS, Faro, Portugal
+    June 26-27, 2003
+    http://www.ualg.pt/propor 
+
+  - SPEECH DYNAMICS BY EAR, EYE, MOUTH AND MACHINE
+    An Interdisciplinary Workshop
+    Kyoto, Japan
+    June 27, 2003
+    For further information:
+    IEICE Workshop Secretariat
+    Professor Takayuki Arai
+    Department of Electrical and Electronics Engineering
+    Sophia University
+    arai@hoffman.cc.sophia.ac.jp
+    Workshop Web Site: http://www.ieice.or.jp/iss/sp/jpn/sp-200306workshop.htm
+    (see attached files)
+
+
+
+
+   -XVII International Congress of Linguists,  
+    24-29 July 2003
+    Prague, Czeck Republic.
+    http://www.cil17.org
+
+  -15th ICPhS 2003, Barcelona, 3-9 August 2003
+    http://shylock.uab.es/icphs/
+    Submission deadline: September 15,2002   (see ISCApad49)
+
+  -Summer Workshop on Language Engineering, July 14-August 22,2003
+    The Johns Hopkins University Baltimore
+    (see ISCApad52)
+
+  -2003 International Conference on Natural Language Processing 
+   and Knowledge Engineering Oct 26-29, 2003
+   Beijing China
+   Submisson deadline June 30, 2003
+   http://www.cie-china.org/nlpke2003
+   http://www.caaai.org.cn
+
+   -Fifth International Conference on Multimodal Interfaces (ICMI-PUI'03)
+    Vancouver, BC, Canada
+    November 5-7th, 2003
+    Submission deadline: April 21st
+    CFP and further information available at: http://icmi.cs.ucsb.edu
+    Conference Chair: Sharon Oviatt
+    (see attached files)
+
+  - Preliminary Announcement - ASRU2003
+    IEEE Workshop on Automatic Speech Recognition and Understanding
+    St. Thomas, U.S. Virgin Islands.
+    December 2003
+    CO-chairs: Jeff Bilmes,<bilmes@u.washington.edu>, University of Washington
+               Bill Byrne, <byrne@jhu.edu>,  Johns Hopkins University
+
+
+   -----------------------------------------------------------------------------
+
+  
+  
+

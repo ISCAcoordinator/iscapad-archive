@@ -1,0 +1,456 @@
+  ============================================================================
+  ISCApad number 48   May 4th, 2002
+  ============================================================================
+  
+  Dear ISCA members,
+   
+  The regular date of issue is the first week of each
+  month. Do not forget to send the information you want to display
+  for the members in time to be included (last week of
+  each month). Next issue will appear in the first week of June.
+  
+  TABLE OF CONTENTS
+  =================
+  *ISCA News
+   
+  *Journals
+  
+  *Job openings
+  
+  *Future ISCA Tutorial and Research Workshops (ITRW)
+
+  *Future ISCA supported events
+   
+  *Future Speech Science and technology events 
+ 
+  =============================================================================
+  ISCA NEWS
+  =========
+ 
+  - ISCApad publish now a list of accepted papers for publication in 
+   Speech Communication. These papers can be viewed on the website of
+   ScienceDirect (http://www.sciencedirect.com) if your institution has
+   subscribed to Speech Communication. 
+
+  - Organizers of ITRW workshops and ISCA and ISCA supported conferences
+    are invited to publish a short report after the event.
+  
+  - Proceedings of the ITRW and ISCA-conferences can be ordered at the
+   secretariat of ISCA info@isca-speech.org. An order form is also
+   available via the ISCA website.
+
+   -For our French speaking members:  AFCP (Association Francaise pour 
+    la Communication Parlee) has agreement with ISCA.
+
+     Inscription AFCP et Reduction JEP2002 - President AFCP
+
+    L'inscription a l'AFCP vous permet une reduction de 50 Euro (25 Euro
+    pour les etudiants).
+    L'inscription a l'AFCP pour un an  revient a 70 Euro (24 pour les
+    etudiants).
+
+    La reduction accordee aux membres de l'AFCP recouvre presque les frais
+    d'inscription (totalement pour les etudiants)
+
+    Cette inscription a l'AFCP donne egalement droit a une inscription
+    a l'ISCA d'un an (pour les personnes deja membres de l'ISCA, 
+    l'inscription    a l'AFCP prolonge leur inscription d'un an)
+
+    Il est NECESSAIRE de s'inscrire a l'AFCP pour profiter de la reduction
+    de l'inscription JEP/TALN 2002
+    Les informations utiles sont accessibles aux adresses suivantes :
+    http://www.afcp-parole.org/doc/formulaireAFCP.txt
+    http://www.afcp-parole.org
+
+    En attendant de vous voir aux JEP/TALN 2002,
+    Jean-Francois Bonastre
+    President de l'AFCP
+-----------------------------------------------------------------------------
+
+ANOUNCEMENT OF ELECTIONS AND CALL FOR NOMINATIONS
+
+The current Steering Committee of the ISCA Special Interest Group on
+Speech Synthesis (SynSIG) calls for nominations for the four SynSIG
+officers to be elected: Chairperson; Vice Chairperson and ISCA Liaison
+Representative; Secretary and Treasurer; and Evaluations Liaison
+Officer. The SynSIG constitution requires three months notice prior to
+the election. We consequently announce hereby that elections for
+officers will be held between May 15 and June 15, 2002.
+
+All members of SynSIG may nominate any other members for these
+positions. Candidates for Chairperson and Secretary shall be members
+in good standing of ISCA at the date of the election. All candidates
+must be nominated by at least two other members of SynSIG and must
+agree to be candidates. Members of SynSIG are assumed to be any
+persons subscribing to the SynSIG list or who have otherwise expressed
+their desire to be members of SynSIG. Name and country (if known) of
+all SynSIG members will be displayed on the SynSIG web site
+(http://www.slt.atr.co.jp/cocosda/synthesis/synsig.html); please
+notify us within a week if you object to this information being
+accessible on the web.
+
+If you wish to nominate candidates as SynSIG officers, please do so by
+email to the current steering committee (synsig@isca-speech.org) or to
+one of the acting officers.
+
+The present acting officers are:
+
+Chairperson: Wolfgang Hess (University of Bonn, Germany),
+wgh@ikp.uni-bonn.de
+
+Vice Chairperson and ISCA Liaison Representative: Nick Campbell (ATR
+Japan), nick@atr.co.jp
+
+Secretary and Treasurer: Bernd Möbius (University of Stuttgart,
+Germany), bernd.moebius@ims.uni-stuttgart.de
+
+Evaluations Liaison Officer: Jan van Santen (CSLU at OGI, USA),
+vansanten@ece.ogi.edu
+
+Wolfgang Hess has decided that his responsibilities as the ISCA
+Secretary need to have first priority and that he will therefore not
+accept nominations to continue as the SynSIG Chairman. Likewise, Jan
+van Santen has decided that his responsibilities as the Director of
+CSLU will not allow him to continue as the SynSIG Evaluations Liaison
+Officer and that he will therefore not accept nominations for this
+post.
+
+Closing date of the nomination period is May 12, 2002. Once the list
+of candidates has been established you will be informed by email
+(around May 15, 2002) of the list of candidates and of the procedure
+for voting.
+
+Please forward any questions, suggestions or comments directly to one
+of us or to synsig@isca-speech.org unless you think it is a question
+which deserves public discussion, in which case please send it
+directly to the list (synsig@slt.atr.co.jp).
+
+Best wishes to everyone - you might be interested to know that at the
+last count there were 194 subscribers to the SynSIG list!
+
+For the ISCA Special Interest Group on Speech Synthesis (SynSIG),
+Wolfgang Hess, Nick Campbell, Bernd Möbius, Jan van Santen
+
+
+==============================================================================
+
+    JOURNALS
+  ============
+    
+  -ACM Transactions on Computer-Human Interaction  (TOCHI)
+  Special Issue on Mobile and adaptive conversational interfaces
+  Submission deadline: JUNE 1st 2002
+  Gust editors:  Sharon Oviatt (oviatt@cse.ogi.edu) and Stephanie Seneff
+  (seneff@sls.lcs.mit.edu)  (see attached files)
+
+  -Speech Communication 
+  Special Issue on Recognition and Organization of Real-World Sound:
+  Papers related to the 2001 Workshop on 
+          Consistent and Reliable Acoustic Cues, CRAC-2001
+  Deadline May 15th,2002
+  Special issue editors:
+    Dan Ellis, Columbia University (USA) dpwe@ee.columbia.edu
+    Martin Cooke, Sheffield University (UK) m.cooke@dcs.shef.ac.uk
+  Updates/information will appear on the CRAC website, 
+  	http://www.ee.columbia.edu/crac/   (see attached files)
+
+
+
+   
+  -Papers accepted for future publication in Speech Communication.
+   Full text available on http://www.sciencedirect.com for Speech 
+   Communication subscribers and subscribing institutions. Click 
+   on Publications and then on Speech Communication. The list of 
+   Papers in press appear and a .pdf file for each paper is available.
+   No update of the list of articles in press at the date (May 4th).
+     
+ ===============================================================================
+JOB OPENINGS
+================
+  - Postdoctoral research positions in speech processing and 
+    speech-to-speech  translation at TALP Research Center, UPC, 
+    Barcelona, Spain. Contact:
+    climent@talp.upc.es
+ 
+  -Senior speech scientists and tenure track assistant professor positions
+   available at IDIAP Martigny Switzerland
+   http://www.idiap.ch/cgi-bin/w3-msql/open-positions/open-positionsNF.html
+	and
+   http://admwww.epfl.ch/pres/signal_inf.html for further information.
+   
+  -LANGUAGE LOCALISATION TEAM - 20/20 Speech Ltd. UK.
+   Language Localisation Team Leader, who will be responsible for building
+   and managing the Language Localisation Team to transfer our existing
+   technology to a number of non-English languages.
+   German Language Expert, who will provide linguistic and phonological
+   expertise.
+   Speech Technologists to develop speech technology for non-English
+   languages.
+   See http://www.2020speech.com/jobs.asp for more details.
+
+==============================================================================
+
+ FUTURE ISCA TUTORIAL AND RESEARCH WORKHOPS (ITRW) 
+==================================================
+  
+  Publication policy:
+  Hereunder, you will find very short announcements of future events. The
+  full call for participation appears in attached files only once  and
+  later referred to a previous issue of ISCApad.
+  See also our Web pages (http://www.isca-speech.org) on conferences and
+  workshops.
+
+
+  - ITRW on MULTI-MODAL DIALOGUE IN MOBILE ENVIRONMENTS(IDS'02)
+  June 17-21, 2002 , Kloster Irsee, Germany
+  http://www.sigmedia.org/ids02 (see ISCApad41)
+  EXTENDED DEADLINE  MARCH 4.
+
+  - ITRW on Advanced ASR for Telecom Applications
+  Palais des Papes, Avignon, France, 27-29 November 2002
+  NEW WEBSITE: http://lands.let.kun.nl/SMADA
+  (Click on Events and Activities)
+  (see ISCApad40)
+
+
+  - MMSP-02 (IEEE Signal Processing Society / ISCA)
+  2002 International Workshop on Multimedia Signal Processing
+  St. Thomas, US Virgin Islands, December 9-11, 2002
+  http://mmsp02.njit.edu
+  (see ISCApad40)
+
+  -ISCA and IEEE Workshop on Spontaneous Speech Processing 
+   and Recognition,
+   Tokyo, April 14th-16th, 2003 
+   (after ICASSP 2003 in Hong Kong). (see updated info in 
+   attached files)
+
+  - First ITRW on AUDITORY QUALITY OF SYSTEMS
+  Akademie Mont-Cenis, Germany, 23-25 April 2003
+  Contact person: Ute Jekosch
+  Institute of Communication Acoustics
+  Ruhr-University Bochum
+  D-44780 Bochum, Germany
+  Email:  jekosch@ika.ruhr-uni-bochum.de
+  Phone:  +49 234 322 2495
+  Fax:    +49 234 321 4165
+  Web:    http://www.ika.ruhr-uni-bochum.de
+
+===========================================================================
+FUTURE ISCA SUPPORTED EVENTS
+============================
+
+  -The Fifth Symposium on Natural Language Processing 2002
+  Oriental COCOSDA Workshop 2002
+  Hua Hin, Prachuapkirikhan, Thailand, 9-11 May 2002
+  http://kind.siit.tu.ac.th/snlp-o-cocosda2002/ or
+  http://www.links.nectec.or.th/itech/snlp-o-cocosda2002/
+  (see ISCApad40)
+
+  -International Conference on Audio,Speech and Signal Processing
+  (ICASSP2002)
+  Orlando (Florida) May 13-17.
+  Chairman: Fred Taylor (University of Florida
+  Techn.Chairmen: Jose Principe (University of Florida) and Herve Bourlard
+  (IDIAP/EPFL, Switzerland).
+  http://www.icassp2002.com
+
+  -LREC 2002
+  Las Palmas,
+  27th May 2002-2nd June 2002  (see ISCApad42)
+  http://www.lrec-conf.org
+
+
+  -NATO Advanced study institute on Dynamics of Speech Production and
+  Perception
+  June 23-July 6, 2002, Il Cioccio, Italy
+  Organizing Committee:
+  Pierre L. Divenyi, Director
+  Klára Vicsi, Co-Director
+  (see ISCApad42)
+
+  - XXIVèmes Journées d'Études sur la Parole (JEP 2002)
+    24-27 juin 2002
+    NANCY, France
+    Organisées par le LORIA et l'AFCP
+    Co-organisées avec TALN
+    http://www.loria.fr/projets/JEP/
+    (voir fichiers attaches pour inscriptions)
+
+  -3rd SIGdial Workshop on Discourse and Dialogue
+   Philadelphia, Pennsylvania, July 11 and 12, 2002
+   Just following the 40th Anniversary ACL. (see ISCApad46)
+
+  -10th ELSNET European Summer School on Language and Speech Communication.
+   Evaluation and Assessment of Text and Speech Systems
+   Odense, Denmark, 15-26 July 2002
+   http://www.summerschool2002.nis.sdu.dk  (see ISCApad47)
+
+-   ICSLP 2002: SATELLITE WORKSHOPS:
+
+    * ICVPB: Workshop on Voice Physiology and Biomechanics. 
+    Theme: physiology research on the larynx and voice 
+    Dates: Sept. 13-16, 2002
+
+    *ISCA Tutorial and Research Workshop
+     Pronunciation Modeling and Lexicon Adaptation for Spoken Language
+     Technology
+     September 14-15, 2002
+     Aspen Lodge, Estes Park, Colorado, USA
+     http://www.clsp.jhu.edu/pmla2002/ (see ISCApad47)                           
+    * IEEE 2002 WORKSHOP ON SPEECH SYNTHESIS (see ISCApad 45)
+    11-13 September 2002, Santa Monica, CA
+    Dedicated to the memory of Michael Macon
+    Sponsored by the IEEE Signal Processing Society
+    http://www.research.att.com/conf/ttsworkshop/
+
+    for more information, please see:
+    http://www.icslp2002.org/information/satellite_workshops.html
+
+
+ -7th ICSLP 2002 (International Conference on Spoken Language Processing)
+   September 16 - 20, 2002
+   Adams Mark Hotel and Conference Center
+   Denver, Colorado
+   http://www.icslp2002.org  (see ISCApad43)
+
+ -At ICSLP 2002,
+   Special session on "NOISE ROBUST RECOGNITION - Robust Algorithms and 
+   a  Comparison of their Performance on the "Aurora 2 & 3" Databases" 
+   Submission of full paper for publication:               1 May 2002
+	(results on Aurora databases must be included)
+   Notification of acceptance:                            10 June 2002
+   ICSLP Special Session:                   day TBD in 17-20 Sept 2002 
+   http://www.icslp2002.org/papers/index.html  (see ISCApad 45)
+
+
+ -International Symposium  on Past, Present and Future of the Speech
+   Transmission Index honouring the work of Herman Steeneken and Tammo 
+   Houtgast
+   24 and 25 October 2002, Soesterberg, The Netherlands
+   http://wwww.sti-symposium.org  (see ISCApad46)
+
+=============================================================================
+
+FUTURE SPEECH SCIENCE AND TECHNOLOGY EVENTS
+===========================================
+  
+    
+  -First International Workshop on
+  Scalable Natural Language Understanding
+  ScaNaLU 2002
+  May 23-24 2002, Villa Bosch, Heidelberg, Germany
+  http://www.eml.org/SCANALU (see ISCApad43)
+  
+ 
+ -Workshop on
+  Portability Issues in Human Language Technologies
+  A satellite event of LREC 2002 ,1st June 2002, 
+  Las Palmas, Canary Islands - Spain  (see ISCApad45)
+  http://www.lrec-conf.org/lrec2002/
+  Contact person: Boyan.Petek@Uni-Lj.si
+  
+  
+  -TALN 2002
+  Traitement Automatique des Langues Naturelles
+  Palais des Congres de Nancy
+  June 24 - 27 2002
+  organized by the ATILF Laboratory  and the LORIA
+  http://www.loria.fr/projets/TALN
+  taln2002@loria.fr (see ISCApad43)
+
+  -International CLASS Workshop on
+   Natural, Intelligent and Effective Interaction in
+   Multimodal Dialogue Systems
+   Copenhagen, Denmark
+   28-29 June 2002
+   http://www.class-tech.org/events/NMI_workshop2.html (see ISCApad47)
+
+  -Final Call for Papers: 
+   Second International Natural Language Generation Conference (INLG2002)
+   NOTE: Special Theme on Generation for Spoken Language
+   PAPER SUBMISSION DEADLINE: FEBRUARY 14, 2002.  
+   Simultaneous submission to other conferences permissible.
+   Conference web site: http://inlg02.cs.columbia.edu/
+		(see ISCApad45)
+ 
+  -COLING-2002: Call for Papers
+  19th International Conference on Computational Linguistics
+  August, 24 - September, 1, 2002
+  Howard International House, Taipei, Taiwan
+  Academia Sinica, ACLCLP and Tsing Hua University
+  The International Committee on Computational Linguistics
+  URL: http://www.coling2002.sinica.edu.tw/  (see ISCApad43)
+  
+  -7th International Workshop Speech and Computer (SPECOM'2002)
+   ROBUST SPEECH UNDERSTANDING (RSU)problem and some closely connected
+   aspects.
+   02-05 September 2002
+   St.-Petersburg, Russia
+   Organized by St-Petersburg Institute for Informatics and Automation of
+   the Russian Academy of Sciences (SPIIRAS)
+   E-mail: specom@mail.iias.spb.su
+   http://www.spiiras.nw.ru/eng/structure/speech.htm (see ISCApad41)
+
+  -EDILOG 2002   Call for papers
+        SIXTH WORKSHOP ON THE SEMANTICS AND PRAGMATICS OF DIALOGUE
+                         Edinburgh University
+                           Sept 4th-6th 2002
+                  http://www.ltg.ed.ac.uk/edilog/
+   	IMPORTANT DATES:
+	Abstracts due: May 10th
+	Acceptance notice: July 5th
+	Final version due: August 9th
+	Conference: Sept 4th-6th  (see ISCApad46)
+
+  -EUSIPCO-2002
+  XI European Signal Processing Conference
+  September 3-6, 2002 Toulouse, France
+  http://www.tesa.prd.fr/eusipco2002/  (see ISCApad42)
+  
+  -Fifth International Conference on TEXT, SPEECH and DIALOGUE
+   (TSD 2002)
+   Brno, Czech Republic, 9-12 September 2002  (see ISCApad47)
+   http://www.fi.muni.cz/tsd2002/
+ 
+  -3rd Biennial ICVPB:  International Conference on Voice Physiology and
+   Biomechanics  (in conjunction with the 7th ICSLP)
+   Denver, USA, 14-16 September 2002
+   http://www.nwu.edu/csd/ICVPB/   (see ISCApad43)
+
+  -LangTech 2002 , technologies of spoken and written language.
+   Hotel Schweizerhof, Berlin, Sept 26-27,2002 (see ISCApad47)
+  
+  -UKROBRAZ-2002 - FIRST ANNOUNCEMENT
+   The Sixth All-Ukrainian International Conference on Signal/Image Processing
+   and Pattern Recognition (UKROBRAZ-2002)
+   The Conference will be held from the 8 to 12 of October 2002 
+   in NAS Cybernetics Centre (40 Academician Hlushkov Ave, Kyjiv 03680, Ukraine)
+   Deadline 1st August 2002 (see ISCApad46)
+
+  - WECOL 2002 Western Conference on Linguistics 
+    UNIVERSITY OF BRITISH COLUMBIA, VANCOUVER 
+    November 1-3, 2002
+    Abstract deadline: Friday, May 3, 2002 (see attached files)
+    http://www.linguistics.ubc.ca/wecol2002.htm 
+
+  -8th INTERNATIONAL SYMPOSIUM ON SOCIAL COMMUNICATION
+   Center for applied linguistics
+   Santiago de Cuba
+   January 20-24, 2003
+   Dr. Eloina Miyares Bermudez
+   E-mail: leonel@lingapli.ciges.inf.cu  (see ISCApad46)
+
+   -XVII International Congress of Linguists,  24-27 July 2003
+   Prague, Czeck Republic.
+   http://www.cil17.org
+
+   -ICPhS 2003, Barcelona, 3-9 August 2003
+   http://shylock.uab.es/icphs/defaultvella.htm
+   Deadline: September 15,2002
+
+
+
+================================================================================
+
+

@@ -1,0 +1,720 @@
+Subject: ISCApad #37
+Date: Fri, 8 Jun 2001 16:55:11 +0100
+From: Isabel Trancoso <Isabel.Trancoso@inesc.pt>
+To: isca_members@isca-speech.org
+
+============================================================================
+ISCApad                        number 37                      June 8th, 2001
+============================================================================
+
+Dear ISCA members,
+
+Welcome to ISCApad #37. Here's the table of contents of this issue:
+
+ISCA news:
+
+- Latest news from Eurospeech 2001 - Scandinavia
+
+Journals:
+
+- Journal of Phonetics: discounted subscription rate to ISCA members
+
+- International Journal of Speech Technology: call for papers
+
+Books:
+- Spoken Language Processing: A Guide to Theory, Algorithm and
+  System Development
+  Xuedong Huang, Alex Acero, Hsiao-Wuen Hon
+
+News from SIGs:
+
+- SIGDIAL - Special Interest Group on Discourse and Dialogue
+  The ISCA Board has approved SIGDIAL as a joint Special Interest
+  Group of ISCA and ACL. Visit the SIGDIAL webpage <http://www.sigdial.org>
+  for aims, activities and participation.
+
+Future events:
+
+- ISCA Tutorial and Research Workshop on
+  Adaptation Methods in Automatic Speech Recognition
+  Sophia Antipolis, France, August 29-30
+  Advance program available on
+  http://www.eurecom.fr/ITRW
+
+- ISCA Tutorial and Research Workshop on:
+  Prosody in Speech Recognition and Understanding
+  The Molly Pitcher Inn, Red Bank NJ, October 22-24, 2001
+  http://ssli.ee.washington.edu/conferences/prosody
+  Early registration deadline: 15 June 2001
+
+- ISCA Tutorial and Research Workshop on:
+  TIPS - Temporal Integration in the Perception of Speech
+  Aix-en-Provence, France, 8-10 April 2002
+  http://www.lpl.univ-aix.fr/~tips/
+  (Preliminary announcement)
+
+- ISCA supported event: Speech Prosody 2002
+  Aix-en-Provence, France, 11-13 April 2002
+  http://www.lpl.univ-aix.fr/projects/aix02/sp2002.htm
+
+- IMAGINATION2001 at Eurospeech
+  Aalborg, Denmark, September 4th
+  http://www.elsnet.org/imagination2001
+
+- ICoS-3
+  Third workshop on Inference in Computational Semantics
+  Siena, Italy, June 18-19, 2001
+  http://www.cs.cmu.edu/~kohlhase/event/icos3/
+  Early Registration until: May 15, 2001.
+
+- Workshop on Tone and Intonation in Europe
+  Univ. of the Basque Country, Spain, June 28-30 2001
+
+- EUROLAN 2001
+  Summer School on
+  "Creation and Exploitation of Annotated Language Resources"
+  Iasi, Romania, 30 July - 11 August 2001
+  http://www.infoiasi.ro/~eurolan2001/fees.html
+
+- Scandinavian Summer School on Constrained-Based Grammar
+  Norwegian University of Science and Technology, Trondheim,
+  6 - 11 August 2001
+  http://www.ling.hf.ntnu.no/HPSG2001.
+
+- NLPRS 2001
+  6th Natural Language Processing Pacific Rim Symposium
+  National Center of Science, Tokyo, Japan, 27 - 29 November, 2001
+  http://www.r.dl.itc.u-tokyo.ac.jp/NLPRS2001.html
+  Paper registration deadline:                 July, 10th, 2001
+  Paper submissions deadline:                  July, 16th, 2001
+  Notification of acceptance:                  August, 26th, 2001
+  Camera ready papers due:                     September, 26th, 2001
+
+
+Jobs:
+
+ - Research Assistant Position in MARCS in
+   Signal Processing &/or Computing &/or Speech Science/Technology
+   &/or Music Technology
+
+Others:
+
+- Language9: Your first portal in the Language field
+  www.language9.com
+
+ISCA Greetings,
+Isabel Trancoso
+
+=============================================================================
+Latest news from Eurospeech 2001 - Scandinavia
+
+The Review Committee met in Aalborg from May 18 through May 20 to
+conduct reviewing of all regular papers submitted to the conference
+and subsequently reviewed by the Scientific Committee.  The conference
+received an overwhelming number of 844 full and final paper
+submissions, and out of these it was possible to accommodate 614 into
+the technical programme.
+
+The Conference Committee and the ISCA Board want to thank those -
+close to 2300 - authors who have been involved in preparing a paper
+for the conference. The session programme formed out of the accepted
+papers is now available from the conference Web server:
+http://eurospeech2001.org.  Further to the above papers - to be
+presented in the regular oral and poster Sessions - the conference has
+also received 50 Papers as submission Proposals one of the Eurospeech
+Special Events (ESE's). Thus, the Conference Committee and the ISCA
+Board are confident that also this Eurospeech conference will become a
+scientific event of the highest quality.
+
+We are looking forward to seeing you all in Aalborg. Early
+registration deadline is June 15, 2001. Just go to the web server and
+fill-in the Registration Form.
+
+Kind regards
+Paul Dalsgaard
+
+=============================================================================
+Journal of Phonetics
+
+Academic Press would like to offer the members of the International
+Speech Communication Asssociation a discounted subscription rate to
+the Journal of Phonetics.
+
+The Journal of Phonetics publishes papers of an experimental or
+theoretical nature that deal with phonetic aspects of language and
+linguistic communication processes.  Papers dealing with technological
+and/or pathological topics, or papers of an interdisciplinary nature
+are also published, providing that linguistic-phonetic principles
+underlie the work.  Regular articles, review articles, and letters to
+the editor are published. Theme issues are also published, devoted
+entirely to a specific subject of interest within the field of
+phonetics.
+
+More information about the journal can be found at:
+http://www.academicpress.com/phonetics
+
+The special member rates set up for your association are:
+$140.00 or  £80.00 per year
+
+To subscribe, members should use the following contact information:
+
+In the US and Canada:              All other countries:
+ACADEMIC PRESS                     HARCOURT PUBLISHERS LTD.
+Journal Business Office            Customer Service Department
+525 B Street, Suite 1900           Foots Cray High Street
+San Diego, CA 92101-4495 USA       Sidcup, Kent, DA14 5HP UK
+
+Tel: 800-894-3434                  Tel: +44 (0)20 8308 5700
+Fax: 619-699-6877                  Fax: +44 (0)20 8308 5702
+E-mail: apsubs@acad.com            E-mail: cservice@harcourt.com
+www.academicpress.com/phonetics
+
+=============================================================================
+INTERNATIONAL JOURNAL OF SPEECH TECHNOLOGY WELCOMES APPLIED PAPERS, SPECIAL
+ISSUE EDITORS
+
+The International Journal of Speech Technology welcomes
+applications-oriented
+submissions in any area of speech technology - speech recognition, speech
+synthesis, TTS, voice identification and verification, interactive voice
+response (IVR), speech-enabled web and desktop applications, and voice
+portals.  Papers concerning the development, implementation, evaluation, and
+extension of domain-specific applications in areas like medicine and
+rehabilitation, international business, industry, education, and
+telecommunications, among others, are especially desirable.
+
+Instructions and requirements for submitting a manuscript can be found
+on-line at http://www.wkap.nl/kaphtml.htm/IFA1381-2416, along with a sample
+copy of the journal.
+
+IJST recently published a special issue on speech technology research in
+Hungary, and would like to begin work on the next such issue, featuring the
+work of another country.   If you would be interested in editing such an
+issue, please contact the Editor, Daryle Gardner-Bonneau at
+JDNBonneau@cs.com. We would also like to publish other issues devoted to
+special topics, so if you have an idea for such an issue and would like to
+serve as its guest editor, please contact Dr. Gardner-Bonneau.  There are
+two
+special issues currently in process - on Multi-Media (edited by Matt
+Yuschik)
+and Natural Language Processing (edited by David Novick, Nils Dahlback, and
+Candace Kamm).
+
+Finally, please don't hesitate to contact Dr. Gardner-Bonneau if you would
+be
+interested in reviewing manuscripts for the journal and/or in becoming a
+member of its Editorial Board.
+
+Daryle Gardner-Bonneau, Ph.D.
+Editor, International Journal of Speech Technology
+JDNBonneau@cs.com
+
+=============================================================================
+New Book:
+Spoken Language Processing: A Guide to Theory, Algorithm and
+System Development
+
+Xuedong Huang, Alex Acero, Hsiao-Wuen Hon,
+All of Microsoft Research, Redmond, Washington
+Copyright 2001, 960 pp.
+Sample Chapter http://vig.prenhall.com/samplechapter/0130226165.pdf
+
+1. Introduction.
+I. FUNDAMENTAL THEORY.
+2. Spoken language Structure.
+3. Probability, Statistics, and Information Theory.
+4. Pattern Recognition.
+II. SPEECH PROCESSING.
+5. Digital Signal Processing.
+6. Speech Signal Representations.
+7. Speech Coding.
+III. SPEECH RECOGNITION.
+8. Hidden Markov Models.
+9. Acoustic Modeling.
+10. Environmental Robustness.
+11. Language Modeling.
+12. Basic Search Algorithms.
+13. Large-Vocabulary Search Algorithms.
+IV. TEXT-TO-SPEECH SYSTEMS.
+14. Text and Phonetic Analysis.
+15. Prosody.
+16. Speech Synthesis.
+V. SPOKEN LANGUAGE SYSTEMS.
+17. Spoken Language Understanding.
+18. Applications and User Interfaces.
+
+=============================================================================
+TIPS
+TEMPORAL INTEGRATION IN THE PERCEPTION OF SPEECH
+ISCA International Tutorial and Research Workshop
+Aix-en-Provence, France, 8-10 April 2002
+
+mailto:tips@lpl.univ-aix.fr
+http://www.lpl.univ-aix.fr/~tips
+
+OVERVIEW
+The workshop will aim to get researchers from different fields
+discussing their views on current issues in speech perception. The
+workshop's unifying focus is temporal integration in the perception of
+speech. It is well established that many cues associated with
+distinctive features are confined to short stretches of
+speech. However, in addition to these short-time acoustic landmarks,
+long-domain phonetic dependencies can play a significant role in the
+recognition of words. The short-domain vs. long-domain distinction is
+challenging for current models of speech perception and lexical
+access, and raises crucial issues about how auditory representations
+are mapped onto lexical representations, as well as about the nature
+of these representations. Central questions include: how does the
+listener combine short-domain and long-domain acoustic cues to a
+phonemic distinction, and what is the nature of the perceptual "glue"
+that allows different chunks of acoustic information to hold together?
+
+The workshop will comprise five oral sessions dedicated to the
+following topics:
+. Phonetic and phonological issues (role of long-domain phonetic
+dependencies in word recognition, and its implications for current
+research in non-segmental phonology)
+. Developmental aspects (sensitivity to long-domain phonetic cues in
+word recognition acquisition)
+. Computational modelling (dynamics of information processing in
+connexionist models of speech perception and word recognition)
+. Cognitive and neural bases (cognitive/neural underpinnings of
+temporal integration in speech perception; relevance of the Auditory
+Scene Analysis framework to speech perception)
+. Pathology (temporal aspects of speech perception and phonological
+dyslexia)
+
+Each session will include two or three invited papers, followed by
+commentaries by up to three designated discussants, and then open
+discussion. In addition, there will be three poster sessions for
+contributed papers. Only one session will be held at a time (no
+parallel sessions). This will be an international workshop with a
+limited number of active participants. Priority for places will be
+given to authors of presentations.
+
+The workshop is organized by the laboratoire Parole et Langage, CNRS,
+Aix-en-Provence, under the aegis of the International Speech
+Communication Association. It is sponsored by the Groupe Francophone
+de la Communication Parlee and by the Cognisud research network. It
+will be held in conjunction with Speech Prosody 2002, an international
+conference held at Aix-en-Provence from 11 to 13 April 2002.
+
+CALL FOR POSTER COMMUNICATIONS
+Poster papers are invited on the topics covered by the
+workshop. Abstracts not exceeding 400 words must be submitted by
+e-mail or in hard copy by 15 October 2001. They will be selected by
+the Scientific Committee on the basis of their scientific merit and
+relevance to the workshop. A booklet containing the abstracts will be
+available at the start of the workshop.
+
+PUBLISHED PROCEEDINGS
+Oxford University Press has expressed an interest in publishing the
+invited papers and discussions, together with selected poster
+presentations. There will be no other proceedings. In particular,
+camera-ready papers need not be produced before the workshop, although
+invited papers will be circulated beforehand to the designated
+discussants.
+
+IMPORTANT DATES
+15 Oct 2001: Submission of abstracts
+01 Dec 2001: Notification of acceptance/rejection
+
+ORGANIZERS
+Noel Nguyen, Universite de Provence
+Sarah Hawkins, University of Cambridge
+
+VENUE
+The workshop will be held in the Maison Mediterraneenne des Sciences
+Humaines. Facilities include a conference room and a
+cafeteria. Accommodation will be in some of the many attractive hotels
+in the city of Aix-en-Provence. The MMSH is about 15 minutes away by
+bus from the center of the city.
+
+=============================================================================
+SPEECH PROSODY 2002
+International Conference
+
+Aix-en-Provence, France, 11-13 April 2002
+
+http://www.lpl.univ-aix.fr/projects/aix02/sp2002.htm
+Email: <sp2002@lpl.univ-aix.fr>
+
+Overview
+Speech Prosody 2002 will be an international conference aiming to bring
+together researchers working in all areas of the field of speech prosody. It
+will provide a natural forum for scientific exchange both for established
+workers in the field and for those who are new to the area and wish to get
+up to date on this exciting and rapidly expanding field.
+
+The conference is organised by the Laboratoire Parole et Langage, CNRS,
+Université de Provence, Aix-en-Provence under the aegis of SProSIG, the
+Speech Prosody Special Interest Group, with the support of The International
+Speech Communication Association (ISCA). It will be held in conjunction with
+the ISCA international workshop Temporal Integration in the Perception of
+Speech (TIPS).
+
+Format
+Duration: three days.
+The conference will be organised in nine sessions with one oral session each
+morning and one each afternoon, together with one poster session held in the
+middle of each day. There will be no parallel sessions.
+
+Each oral session will be organised around a specific topic and will consist
+of
+   * a keynote lecture
+   * two invited discussions
+   * general discussion
+   * submitted oral presentations
+
+Poster sessions will be held in the middle of each day. These sessions are
+designed to allow participants to divide their time as they wish between the
+posters, lunch, discussion and resting.
+
+Oral-session topics
+ i. Prosody and linguistic typology
+ ii. Prosody and the brain
+iii. Prosody and emotions
+ iv. Prosody and syntactic/semantic/pragmatic interpretation.
+  v. Prosody and the lexicon
+ vi. Prosody and speech technology
+
+Call for papers
+Papers are invited presenting original work in any area of the field of
+speech prosody. The majority of accepted papers will be presented in the
+poster sessions which provide more opportunities for discussion.
+Participants will be invited to indicate whether they wish their paper to be
+considered for oral presentation in one of the six oral sessions.
+The deadline for submission of a full 4 page text for the meeting will be
+November 1st 2001.
+Papers will be reviewed by at least two anonymous referees under the
+responsibility of members of the International Scientific Committee and the
+local Organising Committee.
+
+Registration
+The cost of the workshop is expected to be in the region of 200 Euros. This
+includes registration, tea and coffee and the conference proceedings in both
+paper and CD format. There will be reductions for ISCA members, for students
+and for early payments.
+
+Important dates
+   * 1 Nov 2001 Submission of full 4 page texts
+   * 15 Dec 2001 Notification of acceptance
+
+Announcement list
+To receive regular news about this event, please send an empty message to:
+sp2002-subscribe@egroups.com
+---------------------
+ Organisation and committees
+ Honorary President: Mario Rossi
+ Chairman: Daniel Hirst
+
+ Organising committee:
+ Cyril Auran, Bernard Bel, Philippe Blache, Geneviève Caelen-Haumont
+ Nick Campbell, Albert Di Cristo, Danielle Duez, Martine Faraco
+ Christel Portes, Joel Pynte
+
+Contact: <sp2002@lpl.univ-aix.fr>
+
+To Post a message: mailto:sprosig@eGroups.com
+To Unsubscribe, send a blank message to:
+    mailto:sprosig-unsubscribe@eGroups.com
+Archive: http://www.egroups.com/group/sprosig/
+Home page: http://www.lpl.univ-aix.fr/projects/sprosig/
+
+=============================================================================
+IMAGINATION2001 at Eurospeech
+
+  The deadline for abstracts for the IMAGINATION2001 contest is July 1,
+  2001. Send a one-page abstract to <Gerrit.Bloothooft@let.uu.nl>.
+
+  You can win 5000 Euro by demonstrating or simulating the most
+  imaginative idea about an application of speech and language
+  technology on Tuesday September 4 in Aalborg. Visit
+  <http://www.elsnet.org/imagination2001> for detailed information.
+
+  ELSNET's IMAGINATION2001 is organised by Gerrit Bloothooft and Els
+  den Os, and supported by Hewlett-Packard European Research Labs.
+
+=============================================================================
+                  * CALL FOR PARTICIPATION *
+                     third workshop on
+              INFERENCE IN COMPUTATIONAL SEMANTICS
+                            ICoS-3
+                Siena, Italy, June 18-19, 2001
+          http://www.cs.cmu.edu/~kohlhase/event/icos3/
+
+ABOUT ICoS
+Traditional inference tools (such as theorem provers and model
+builders) are reaching new levels of sophistication and are now widely
+and easily available. A wide variety of new tools (statistical and
+probabilistic methods, ideas from the machine learning community) are
+likely to be increasingly applied in computational semantics. Most
+importantly of all, computational semantics seems to have reached the
+stage where the exploration and development of inference is one of its
+most pressing tasks - and there's a lot of interesting new work which
+takes inferential issues seriously.
+
+The Workshop on Inference in Computational Semantics (ICoS) intends to
+bring researchers from areas such as Computational Linguistics,
+Artificial Intelligence, Computer Science, and Logic together, in
+order to discuss approaches and applications of Inference in natural
+language semantics.
+
+ICoS-3 will be co-located with the the International Joint Conference
+on Automated Reasoning (IJCAR 2001, which takes place June 18-23, 2001
+at Siena, Italy. IJCAR is a joint meeting of all major conferences on
+automated theorem proving (CADE, FTP, TABLEAUX), and is therefore a
+good chance to meet the automated reasoning community.
+
+ICoS-3 is endorsed by SIGSEM, the Association for Computational
+Linguistics (ACL) Special Interest Group (SIG) on computational
+semantics.
+
+DATES
+     Early Registration until: May 15, 2001.
+     ICoS-3 Workshop: June 18-19, 2001.
+     IJCAR: June 18-23, 2001
+
+REGISTRATIION
+In a nutshell, there are two registration options:
+
+ - ICoS only:  covers all of the ICoS-3 workshop including the tutorials
+               and the IJCAR opening reception, this is 260 Euro (early)
+               and 335 Euro (late).
+
+ - with IJCAR: you register for IJCAR and add on ICoS as a workshop
+               (65 Euro).
+
+Registration is handled by IJCAR at
+http://www.dii.unisi.it/~ijcar/Logistics/registration.html
+
+FURTHER INFORMATION
+If you have any questions, please contact the Program Chairs
+Patrick Blackburn and Michael Kohlhase via icos3@ags.uni-sb.de.
+
+For further information concerning ICoS-3 please consult
+    http://www.cs.cmu.edu/~kohlhase/event/icos3/
+
+=============================================================================
+Workshop on Tone and Intonation in Europe
+University of the Basque Country, Vitoria-Gasteiz (Spain), June 28-30
+2001.
+
+This workshop aims at gathering experts on issues of tone and intonation
+of pitch accent languages and dialects spoken in Europe, such as
+Swedish, Serbian/Croatian, Lithuanian, and Bizkaian Basque, as well as
+non-pitch accent languages that surround these languages. The main goal
+is to continue advancing on our understanding of the main tonal and
+intonational properties of languages with lexical tonal accent, but a
+comparison with some of the so-called stress-accent languages that
+surround these pitch accent languages (Spanish, Russian, Dutch, German,
+among others) can also serve to better illustrate parametric differences
+among both types of prosodic systems. Finally, there will also be a few
+presentations focusing mainly on theoretical issues on tone and
+intonation.
+
+The workshop leads into the research activities to be held by a Network
+on Tone and Intonation in Europe funded by the European Science
+Foundation, that some of the presenters in this workshop are
+coordinators of. Among the participants there are researchers from the
+INTAS-funded project "The Typology of Intonation, Stress and Lexical
+Tones in Slavic, Baltic and Germanic Languages (TYPIST)". In fact, the
+Workshop on Tone and Intonation in Europe will also host the Second
+INTAS workshop.
+
+For more information on the workshop, please contact Gorka Elordieta,
+workshop organizer.
+Tel.:   +34 945 014039
+Fax:    +34 945 013200
+Email:  fepelalg@vh.ehu.es
+
+=======================================================================
+                SCANDINAVIAN SUMMER SCHOOL
+                ON CONSTRAINT-BASED GRAMMAR
+
+                    6 - 11 AUGUST 2001
+
+     at the Linguistics Department, Norwegian University of
+             Science and Technology, Trondheim
+
+                 http://www.ling.hf.ntnu.no/HPSG2001
+
+The Linguistics Department, NTNU (Norwegian University of Science and
+Technology, Trondheim), will offer a one week summer school in
+Constraint-based grammars, primarily HPSG. Topics include Syntax and
+Semantics in HPSG (and also Construction Grammar), Statistical
+approaches to grammar, and Grammar Engineering.  Course titles are
+given below.
+
+The school is sponsored by the Norwegian Research Council and the
+Language Technology Programme of NorFA, and is open to all interested
+parties.  (Enrollment limits will be imposed only for the practical
+course on Grammar engineering.)  There is no participation fee, and
+housing reservations can be made through the organizers
+
+The summer school will take place after HPSG-2001 (Aug. 3-5, also in
+Trondheim) and just before ESSLLI 2001 (Aug. 13-24, in Helsinki).
+http://www.helsinki.fi/esslli/). It begins in the afternoon of Monday,
+August 6, and ends in the early afternoon of Saturday, August 11.
+
+The summer school's location is the University Center at Dragvoll (in
+beautiful, hilly surroundings at the outskirts of town, with a view of
+the fjord, and direct access to hiking and biking trails). Hotel rooms
+in Trondheim during the summer school are scarce, due to a number of
+conferences and exhibitions in the area. Therefore, a bulk reservation
+has been made at Trondheim Vandrerhjem (youth hostel style).
+Reservations can be made through the organizers. In addition, a few
+guesthouse facilities near the school site will be available.
+
+More information: Lars Hellan and Torbjorn Nordgard (organizers)
+lars.hellan@hf.ntnu.no
+torbjorn.nordgard@hf.ntnu.no
+http://www.ling.hf.ntnu.no/HPSG2001
+
+COURSE TITLES
+Ivan Sag, Stanford University:
+Core Clauses and Construction Theory
+Carl Pollard, Ohio State University:
+Higher-Order Grammar: a Constraint-Based and Type-Logical Foundation for
+Linguistic Theory
+Jean-Pierre Koenig, State University of New York, Buffalo:
+Semantics and the Lexicon
+Robert Malouf, University of Groningen:
+Statistics for linguists
+Stephan Oepen, YY Software and CSLI Stanford,
+  and Frederik Fouvry, Universitaet des Saarlandes
+An Introduction to Practical Grammar Engineering using HPSG
+Robert Levine and Detmar Meurers, Ohio State University:
+Locality of grammatical relations
+
+==========================================================================
+                 NLPRS 2001 Second Call For Papers
+                    6th Natural Language Processing
+                      Pacific Rim Symposium
+                        27 - 29 November, 2001
+                      National Center of Science
+                            Tokyo, Japan
+
+   URL: http://www.r.dl.itc.u-tokyo.ac.jp/NLPRS2001.html
+
+Organization
+General Conference Chair: Jun-ichi Tsujii (Univ. of Tokyo, Japan;
+CCL/UMIST, UK)
+Program Chair:            Keh-Yih Su (Behavior Design Corporation, Taiwan)
+Program Co-Chairs:        Yuji Matsumoto (NAIST, Nara, Japan)
+                          Tian-Shun Yao (Northeastern University, China)
+Advisory Board Members:   Key-Sun Choi (KAIST, Korea)
+                          Jun-ichi Tsujii (Univ. of Tokyo, Japan;
+CCL/UMIST,UK)
+Local Organization Chair: Hiroshi Nakagawa (Univ. of Tokyo, Japan)
+
+Scope of the Conference
+NLPRS has contributed to the promotion and circulation of both
+research efforts and application development in Natural Language
+Processing related fields, and has been held every other year in the
+past. Papers are invited on substantial, original, and unpublished
+research on all aspects of natural language processing related areas,
+including, but not limited to: pragmatics, discourse, semantics,
+syntax, morphology and lexical acquisition; knowledge acquisition
+(especially via unsupervised learning); corpus analysis; statistical
+language modeling; spoken and written language analysis and
+generation; machine translation and translation aids;
+language-oriented information retrieval and information extraction;
+text mining; approaches to coordinating the linguistic in multi-modal
+interaction; reading comprehension; natural language interfaces and
+dialogue systems; message and narrative understanding systems;
+Internet applications; tools and resources; and evaluation of systems.
+
+Both Regular Papers and Project Notes are welcome.
+
+Important Dates
+     Paper registration deadline:                 July, 10th, 2001
+     Paper submissions deadline:                  July, 16th, 2001
+     Notification of acceptance:                  August, 26th, 2001
+     Camera ready papers due:                     September, 26th, 2001
+     NLPRS 2001 Conference:                       November, 27-29, 2001
+
+=============================================================================
+Research Assistant Position in MARCS in
+Signal Processing &/or Computing &/or Speech Science/Technology &/or Music
+Technology
+
+The Position
+--------------
+A full-time research assistant (HEW Level 5 or 6) with at least a good
+honours degree in signal processing, computer science, speech science,
+electrical engineering or related area is required to prepare speech
+stimuli, analyse and synthesise speech, analyse large data sets, run neural
+net and modelling applications, monitor a beta version of a new auditory
+perception toolbox, and write computer programs (especially in MATLAB and C
+environments). Knowledge of or interest in any of the following would be an
+advantage - human information processing, music production, music
+sampling/sequencing, linguistics/phonetics, statistical analysis, tone
+languages or mathematical modelling. A broad range of skills would be
+useful in this position, but it is unlikely that a particular applicant
+will have all of these. Similarly, skills in these areas may have been
+attained through various avenues. So even if you do not fulfil the
+requirements set out above we urge you to apply.
+
+In the first instance a 12-month contract can be offered with prospects of
+extension beyond this period. Salary Range: $33,617 - $42,022 pa depending
+upon qualifications and experience. Inquiries about the position may be
+directed to Professor Denis Burnham, +61 (2) 9772-6681,
+<d.burnham@uws.edu.au>
+
+Please send applications including a covering letter, curriculum vitae, and
+the names of three referees by Monday June 18 to:
+Professor Denis Burnham
+Director, Macarthur Auditory Research Centre Sydney
+Building 24, Bankstown Campus
+University of Western Sydney
+LOCKED BAG 1797
+PENRITH SOUTH DC NSW 1797
+AUSTRALIA
+
+See the MARCS website: http://www.uws.edu.au/marcs/
+
+=============================================================================
+Language9 Your first portal in the Language field
+
+Prestige Network Limited today launched its new Language portal at
+www.language9.com This site was created to celebrate 9 very successful years
+in the Language Technology field and to provide easy access to the company's
+extensive range of services.
+
+"We decided to put a lot of useful services that we have used and provided
+to our clients in the past on line," said Maryam Khorassani Head of
+Marketing. "Our aim was to provide almost all of these services Free of
+Charge to all the major accounts that we are serving. We then took the
+decision to offer this to the wider audience and develop it as a unique
+source for Languages on net"
+
+There are many plans for the development of Language9 and they will be
+announced later in the year.
+Some of the current features on Language9 include:
+·       Online Multilingual Dictionary
+·       Online Language Consultant
+·       Gateway to a Language Software E-Commerce site.
+·       Background information on History of Languages.
+·       Free e-mail (web mail) accounts
+Others tools include, Multilingual Chat Room, Language Courses,
+International News and more.
+
+The press release can also be found on our website at
+http://www.prestigenetwork.com/news12.htm
+Contact: Maryam Khorassani
+Email: maryam@prestigenetwork.com
+
+=============================================================================
+All additional information at the ISCA web-site:
+http://www.isca-speech.org
+
+The ISCA secretariat can be contacted at: info@isca-speech.org
+Requests concerning membership, Speech Communication and ordering
+Proceedings should be forwarded to the Secretariat.
+
+For message distribution at ISCA list contact:
+public@isca-speech.org
+Short messages will be forwarded on a monthly scheme basis to all ISCA
+members.
+============================================================================

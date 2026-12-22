@@ -1,0 +1,9 @@
+These issues were not available on the live server and were provided by the ISCA server admin:
+  escapads/Pad79/index.html
+  escapads/Pad82/index.html
+  escapads/iscaPad83/index.html
+  escapads/iscapad84/index.html
+  escapads/iscapad85/index.html
+  escapads/iscapad86/index.html
+  escapads/ISCApad87/index.html
+  escapads/ISCApad no 81/index.html

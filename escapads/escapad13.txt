@@ -1,0 +1,117 @@
+Subject: ESCApad #13
+Date: Tue, 4 May 1999 09:44:30 +0100
+From: Isabel Trancoso <imt@ghost.inesc.pt>
+To: esca_list@speech.inesc.pt
+
+============================================================================
+ESCApad                        number 13                     April 30, 1999
+============================================================================
+
+Dear ESCA members,
+
+Welcome to ESCApad #13. This is a short issue concerning mainly
+education and some conference announcements.
+
+Greetings from ESCA,
+
+Isabel Trancoso
+
+========================================================================
+MATISSE
+
+The ESCA/SOCRATES workshop MATISSE (Method And Tool Innovations for
+Speech Science Education) was a big success. In the extraordinary
+headquarters of the Magic Circle, participants were amazed and excited
+about new developments in interactive and web-based teaching. You can
+order the proceedings with Valerie Hazan (v.hazan@phon.ucl.ac.uk)
+
+EduSIG - Special Interest Group on Education in preparation:
+At the MATISSE workshop the first steps were taken to start an
+EduSIG. If you want to join this SIG please contact Gerrit Bloothooft
+(gerrit.bloothooft@let.uu.nl).
+
+========================================================================
+EDUCATION ARENA at EUROSPEECH'99.
+
+A Tuesday afternoon full of entertaining demonstrations, a job fair, a
+meeting point for students and book authors, and maybe some Hungarian
+music. That's what will be in store at Eurospeech'99 in Budapest
+(September 5-9, 1999). Any DEMONSTRATION / TUTORIAL / INTERACTIVE TOOL
+for Education, show it and forward materials to be put on a CD-ROM
+that visitors will get for free! There also is a JOB FAIR and a corner
+to meet AUTHORS of books. Contacts:
+
+General information:    Gerrit Bloothooft <Gerrit.Bloothooft@let.uu.nl>
+Demonstration proposal: Anders Eriksson   <anderse@ling.umu.se>
+Materials for CD-ROM:   Martin Cooke      <m.cooke@dcs.sheffield.ac.uk>
+Job fair:               Klaus Fellbaum    <fellbaum@naxos.kt.tu-cottbus.de>
+Local arrangements:     Klara Vicsi       <vicsi@ttt-202.ttt.bme.hu>
+
+========================================================================
+
+CONFERENCE ANNOUCEMENTS:
+
+                DSP Aspects of Speech Processing
+
+               A one-day seminar organized by the
+
+             IEEE Benelux Signal Processing Chapter
+                              and
+               Flanders Languages Valley Education
+
+                       December 8, 1999
+
+                Flanders Language Valley Campus
+                        Ieper (Belgium)
+
+The IEEE Benelux Signal Processing Chapter and Flanders Language
+Valley Education are organizing a one-day seminar on DSP Aspects of
+Speech Processing.
+
+Speech processing systems are now ubiquitous. They perform tasks such
+as speech recognition, speech synthesis, speech coding, or speech
+enhancement in a wide variety of applications ranging from
+telecommunication networks to video games and from car navigation
+systems to hearing aids.  Digital Signal Processing (DSP) techniques
+are at the heart of these speech processing systems.  This one-day
+seminar is aimed at providing a sample of current DSP research
+activities in speech processing at universities as well as in
+industry.  Special emphasis will be given to the following topics:
+
+      - speech coding for new communication channels,
+      - speech processing for man-machine interaction,
+      - perceptually-motivated speech signal processing,
+      - DSP hardware issues for the implementation of
+        speech processing systems.
+
+In addition, an introduction to speech signal processing techniques
+will be given by Biing-Hwang Juang (Lucent Technologies Bell Labs),
+1999 IEEE Distinguished Lecturer, one of the leading experts in the
+field.
+
+The seminar will be held on Flanders Language Valley Campus, near
+Ieper, Belgium, on December 8, 1999.
+
+More detailed information can be found on the seminar web site:
+
+       http://www.esat.kuleuven.ac.be/~moonen/IEEEspeech/
+
+Inquiries about the seminar should be directed to
+
+       Christophe Couvreur or Filiep Vanpoucke
+       Lernout & Hauspie Speech Products
+       Koning Albert I laan 64
+       B-1780 Wemmel (BELGIUM)
+       Tel. +32-2-456.05.00
+       Fax. +32-2-460.01.72
+       E-mail: Christophe.Couvreur@lhs.be or Filiep.Vanpoucke@lhs.be
+
+=============================================================================
+All additional information at the ESCA web-site:
+http://www.esca-speech.org
+The ESCA secretariat can be contacted at: info@esca-speech.org
+Requests concerning membership, Speech Communication and ordering
+Proceedings should be forwarded to the Secretariat.
+For message distribution at esca_list contact: publicity@esca-speech.org
+
+=============================================================================

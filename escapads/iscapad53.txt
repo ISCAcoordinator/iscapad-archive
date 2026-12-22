@@ -1,0 +1,489 @@
+  ============================================================================
+  ISCApad number 53   OCTOBER  16th, 2002
+  ============================================================================
+  
+  Dear ISCA members,
+   
+  The regular date of issue is the first week of each
+  month. I apaologize for the delay of this issue. 
+  Do not forget to send the information you want to display
+  for the members in time to be included (last week of each month).  
+  Next issue will appear in the first week of NOVEMBER.
+  
+  TABLE OF CONTENTS
+  =================
+  *ISCA News
+
+  *Job openings
+   
+  *Journals
+  
+  *Future ISCA Tutorial and Research Workshops (ITRW)
+
+  *Future ISCA supported events
+   
+  *Future Speech Science and technology events 
+ 
+  =============================================================================
+  ISCA NEWS
+  =========
+  - The principle of common action between ISCA and PC-ICSLP has been signed at last 
+    ICSLP in Denver. 
+    A mixed team  has been set up to analyze the practical details of the cooperation. 
+
+  - Around 160 student attendees at ICSLP 2002 in Denver recently attended an
+    ISCA Student Reception organised with support from local organisers. The aim
+    of the 'Billiards and Beer' reception, which took place at one of the oldest
+    microbreweries in Denver, was to give student attendees the opportunity to
+    network with other students in an informal environment, to meet members of
+    the ISCA board and the coordinators of ISCA special interest groups.
+    Students were also given an information pack about ISCA and a questionnaire
+    requesting their views on ISCA and on membership services that they would
+    like to see expanded. The evening was highly successful and certainly worked
+    as an 'ice breaker', especially for students who were not part of a large
+    group. Student members of ISCA who were not at the reception but who would
+    like the opportunity to give their views on ISCA can request an electronic
+    copy of the questionnaire from the following email address:
+    edu@isca-speech.org. (Valerie Hazan)
+
+  -Information on on-going theses could be very useful for thesis supervizors, 
+   researchers as well as PhD students.A list of speech theses is available at 
+   http://HLTheses.elsnet.org
+
+  - ISCApad publish now a list of accepted papers for publication in 
+   Speech Communication. These papers can be viewed on the website of
+   ScienceDirect (http://www.sciencedirect.com) if your institution has
+   subscribed to Speech Communication. 
+  
+  -Microsoft, AT&T and KTH Offer Speech Analysis Library For Free via Web Download.
+   Goal is to Provide Tools for Research in Speech Recognition, Analysis and Synthesis 
+   (see attached files)
+
+  -ISCA Grants are available for students attending meetings. Even if no information on the 
+   grants is advertised on the conference announcement, students may apply. 
+   For more information: http://www.isca-speech.org
+
+
+  ==============================================================================
+  JOB OPENINGS
+  ==============
+
+ The research center TALP of the Technic University of Catalonia
+ (www.talp.upc.es ) offers 8 grants for Phd students on Human Language
+ Technologies. (see attached file: TALPoffer.pdf)
+
+===============================================================================
+   JOURNALS
+  ============
+
+- Electronic Journal "Technical Acoustics"   (EJTA) is a peer-reviewed journal publishing original articles
+  in all areas of acoustics. EJTA is available without charge to readers via the Internet:
+  http://webcenter.ru/~eeaa/ejta/. EJTA is principally funded by article charges from authors of published papers.
+  Detailed information about the journal you can find on the above website.
+  Further information can be obtained from Igor Grushetsky, eeaa@online.ru
+  Alexei Nikiforov, editor-in-chief
+
+  _  Call for Papers
+               International Journal of Speech Technology
+           Special Issue on Chinese Spoken Language Technology
+           (see attached files)
+-------------------------------------------------------------------------
+ -Papers accepted for future publication in Speech Communication.
+   Full text available on http://www.sciencedirect.com for Speech 
+   Communication subscribers and subscribing institutions. Click 
+   on Publications and then on Speech Communication. The list of 
+   Papers in press appear and a .pdf file for each paper is available.
+
+  1. A psychoacoustic-masking model to predict the perception of 
+     speech-like stimuli in noise, In Press, 
+     Uncorrected  Proof, Available online 10 October 2002
+     James J. Hant and Abeer Alwan
+  2. Age differences in the influence of metrical structure on 
+    phonetic identification, In Press, Corrected Proof,
+     Available online 9 October 2002
+     Shari R. Baum
+  3. Changes in the perception of synthetic nasal consonants as a result
+     of vowel formant manipulations, In Press, 
+     Corrected Proof, Available online 9 October 2002
+     Sue Harding and Georg Meyer
+  4. Relating articulation and acoustics through a sinusoidal description
+     of vocal tract shape, In Press, Corrected 
+     Proof, Available online 9 October 2002
+     Hollis L. Fitch, Joseph J. Kupin, Irving J. Kessler and James DeLucia
+  5. A data-driven method for modeling pronunciation variation, In Press,
+     Uncorrected Proof, 
+     Available online 24 September 2002
+     Judith M. Kessens, Catia Cucchiarini and Helmer Strik        
+  6. On methods for perfect reconstruction WI speech coding with preprocessing,
+     In Press, Corrected Proof, 
+     Available online 21 September 2002
+     Mikko Tammi, Ari Heikkinen and Jukka Saarinen       
+  7. Measuring the effect of fundamental frequency raising as a strategy 
+     for increasing vocal intensity in soft, 
+     normal and loud phonation, In Press, Corrected Proof, 
+     Available online 21 September 2002
+     Paavo Alku, Juha Vintturi and Erkki Vilkman
+  8  Cross-task portability of a broadcast news speech recognition system, 
+     In Press, Corrected Proof,
+     Available online 21 September 2002
+     N. Bertoldi, F. Brugnara, M. Cettolo, M. Federico and D. Giuliani       
+  9. Generation of robust phonetic set and decision tree for Mandarin 
+     using chi-square testing, In Press, 
+     Corrected Proof, Available online 21 September 2002
+     Yeou-Jiunn Chen, Chung-Hsien Wu, Yu-Hsien Chiu and Hsiang-Chuan Liao       
+ 10. Hybrid multimode/multirate CS-ACELP speech coding for adaptive voice 
+     over IP, In Press, Corrected Proof,
+     Available online 21 September 2002
+     F. Beritelli, S. Casale and G. Ruggeri      
+ 11. Diphone subspace mixture trajectory models for HMM complementation, 
+     In Press, Corrected Proof,
+     Available online 21 September 2002
+     K. Reinhard and M. Niranjan
+ 12. A hybrid syllable recognition system based on vowel spotting, 
+     In Press, Corrected Proof,
+     Available online 21 September 2002
+     John Sirigos, Nikos Fakotakis and George Kokkinakis
+ 13. Validation of the revised STIr method, In Press, Corrected Proof, 
+     Available online 21 September 2002
+     Herman J. M. Steeneken and Tammo Houtgast
+ 14. Changes in syllable magnitude and timing due to repeated correction, 
+     In Press, Uncorrected Proof, 
+     Available online 13 September 2002
+     Caroline Menezes, Bryan Pardo, Donna Erickson and Osamu Fujimura
+ 15. Can we hear the prosody of smile?, In Press, Uncorrected Proof, 
+     Available online 13 September 2002
+     Véronique Aubergé and Marie Cathiard
+ 16. Emotions, speech and the ASR framework, In Press, Uncorrected Proof, 
+     Available online 13 September 2002
+     Louis ten Bosch    
+ 17. Sub-band SNR estimation using auditory feature processing, 
+     In Press, Uncorrected Proof, 
+     Available online 13 September 2002
+     Michael Kleinschmidt and Volker Hohmann
+ 18. Experimental study of affect bursts, In Press, Uncorrected Proof, 
+     Available online 13 September 2002
+     Marc Schröder
+ 19.  How to find trouble in communication, In Press, Uncorrected Proof,
+      Available online 13 September 2002
+     A. Batliner, K. Fischer, R. Huber, J. Spilker and E. Nöth
+ 20. Modeling drivers' speech under stress, In Press, Uncorrected Proof,
+     Available online 13 September 2002
+     Raul Fernandez and Rosalind W. Picard
+ 21. Strategy-selective noise reduction for binaural digital hearing aids, 
+     In Press, Uncorrected Proof,
+      Available online    13 September 2002
+     Thomas Wittkop and Volker Hohmann
+ 22. Editorial od a special issue on emotional speech, In Press, 
+     Uncorrected Proof, 
+     Available online 13 September 2002
+     Ellen Douglas-Cowie, Roddy Cowie and Nick Campbell        
+ 23. The role of voice quality in communicating emotion, mood and attitude, 
+     In Press, Uncorrected Proof, 
+     Available online 13 September 2002
+     Christer Gobl and Ailbhe Ní Chasaide
+ 24. Temporal variability in speech segments of Spanish: context and 
+     speaker related differences, In Press, 
+     Uncorrected Proof, Available online 13 September 2002
+     E. Mendoza, G. Carballo, A. Cruz, M. D. Fresneda, J. Muñoz and V. Marrero
+ 25. A corpus-based speech synthesis system with emotion, In Press, 
+     Uncorrected Proof, 
+     Available online 13 September 2002
+     Akemi Iida, Nick Campbell, Fumito Higuchi and Michiaki Yasumura
+ 26. Flow of information in the spoken word recognition system, 
+     In Press, Uncorrected Proof, 
+     Available online 13 September 2002
+     James M. McQueen, Anne Cutler and Dennis Norris
+ 27. Modeling lexical stress in continuous speech recognition for Dutch, 
+     In Press, Uncorrected Proof, 
+     Available online 13 September 2002
+     Henk van den Heuvel, David van Kuijk and Lou Boves
+ 28. Affective encoding in the speech signal and in event-related 
+      brain potentials, In Press, 
+     Uncorrected Proof, Available online 13 September 2002
+     Kai Alter, Erhard Rank, Sonja A. Kotz, Ulrike Toepel, Mireille Besson, 
+     Annett Schirmer and Angela D. Friederici
+ 29. Vocal communication of emotion: A review of research paradigms, 
+     In Press, Uncorrected Proof, 
+     Available online 13 September 2002
+     Klaus R. Scherer
+ 30. Sensitivity to change in perception of speech, In Press, 
+     Uncorrected Proof, Available online 13 September 2002
+     Keith R. Kluender, Jeffry A. Coady and Michael Kiefte
+ 31. PET and fMRI studies of the neural basis of speech perception, In Press, 
+     Uncorrected Proof, 
+     Available online 13 September 2002
+     Sophie K. Scott and Richard J. S. Wise        
+ 32. Functional imaging and language: A critical guide to methodology 
+     and analysis, In Press, Uncorrected Proof,
+     Available online 13 September 2002
+     Sophie K. Scott and Richard J. S. Wise        
+ 33. Cortical processing of temporal modulations, In Press, Uncorrected Proof, 
+     Available online 13 September 2002
+     Xiaoqin Wang, Thomas Lu and Li Liang       
+ 34. The analysis of speech in different temporal integration windows: 
+     cerebral lateralization as asymmetric sampling in time', 
+     In Press, Uncorrected Proof, 
+     Available online 13 September 2002
+     David Poeppel
+ 35. Coding of temporal onset envelope in the auditory system, 
+     In Press, Uncorrected Proof, Available online 13 September 2002
+     Peter Heil      
+ 36. Offline learning and the role of autogenous speech: new suggestions 
+     from birdsong research, In Press, 
+     Uncorrected Proof, Available online 13 September 2002
+     Daniel Margoliash
+ 37. Descending system and plasticity for auditory signal processing:
+     neuroethological data for speech scientists, 
+     In Press, Uncorrected Proof, Available online 13 September 2002
+     Nobuo Suga, Xiaofeng Ma, Enquan Gao, Masashi Sakai and Syed A. Chowdhury
+ 38. Asymmetries in vowel perception, In Press, Uncorrected Proof, 
+     Available online 13 September 2002
+     Linda Polka and Ocke-Schwen Bohn
+ 39. The end of categorical perception as we know it, In Press, 
+     Uncorrected Proof, Available online 13 September 2002
+     Bert Schouten, Ellen Gerrits and Arjan van Hessen      
+ 40. Physiological and psychophysical assessments of the dynamic range of 
+     vowel representations in the auditory periphery, 
+     In Press, Uncorrected Proof, Available online 13 September 2002
+     Bradford J. May      
+ 41. Speech processing for the hearing-impaired: successes, failures, 
+     and implications for speech mechanisms,
+     In Press, Uncorrected Proof, Available online 13 September 2002
+     Brian C. J. Moore     
+ 42. Perception and acquisition of linguistic rhythm by infants, 
+     In Press, Uncorrected Proof,
+     Available online 13 September 2002
+     Thierry Nazzi and Franck Ramus      
+ 43. Aggregate neural responses to speech sounds in the central auditory 
+     system, In Press, Uncorrected Proof, Available online 13 September 2002
+     Nina Kraus and Trent Nicol
+ 44. Temporal coding of the pitch of complex sounds by presumed multipolar
+     cells in the ventral cochlear nucleus, 
+     In Press, Uncorrected Proof, Available online 13 September 2002
+     Ian M. Winter, Alan R. Palmer, Lutz Wiegrebe and Roy D. Patterson       
+ 45. Modeling aspects of speech processing in bats behavioral 
+     and neurophysiological studies, In Press, 
+     Uncorrected Proof, Available online 13 September 2002
+     Karl-Heinz Esser       
+ 46. The nature of speech perception (The psychophysics of speech 
+     perception III), In Press, Uncorrected Proof, 
+     Available online 13 September 2002
+     Bert Schouten
+ 47. Representation of CV-sounds in cat primary auditory cortex: 
+     intensity dependence, In Press, Uncorrected Proof, 
+     Available online 13 September 2002
+     Sarah W. Wong and Christoph E. Schreiner      
+ 48. Speech/music segmentation using entropy and dynamism features in a
+     HMM classification framework, 
+     In Press, Uncorrected Proof, Available online 13 September 2002
+     Jitendra Ajmera, Iain McCowan and Hervé Bourlard       
+ 49. Modeling word-level rate-of-speech variation in large
+     vocabulary conversational speech recognition, 
+     In Press, Uncorrected Proof, Available online 13 September 2002
+     Jing Zheng, Horacio Franco and Andreas Stolcke
+ 50. Interactions between speech coders and disordered speech, In Press,
+     Uncorrected Proof, 
+     Available online 13 September 2002
+     V. Parsa and D. G. Jamieson      
+ 51. Assessment of dialogue systems by means of a new simulation technique,
+     In Press, Uncorrected Proof, 
+     Available online 13 September 2002
+     R. López-Cózar, A. De la Torre, J. C. Segura and A. J. Rubio
+ 52. Phonetic alignment: speech synthesis-based vs. Viterbi-based, In Press, 
+     Uncorrected Proof, 
+     Available online 13 September 2002
+     F. Malfrère, O. Deroo, T. Dutoit and C. Ris
+ 53. Interaction between the native and second language phonetic subsystems, 
+     In Press, Uncorrected Proof, 
+     Available online 13 September 2002
+     James E. Flege, Carlo Schirru and Ian R. A. MacKay
+ 54. Data-driven spectral basis functions for automatic speech recognition, 
+     In Press, Uncorrected Proof, 
+     Available online 13 September 2002
+     Naren Malayath and Hynek Hermansky       
+ 55. Combining MRI, EMA and EPG measurements in a three-dimensional 
+     tongue model, In Press, Uncorrected Proof, 
+     Available online 13 September 2002
+     Olov Engwall
+ 56. Perception of stress and speaking style for selected elements of the
+     SUSAS database, In Press, 
+     Uncorrected Proof, Available online 13 September 2002
+     Robert S. Bolia and Raymond E. Slyh
+ 57. Word-level intelligibility of time-compressed speech: prosodic 
+     and segmental factors, In Press, 
+     Uncorrected Proof, Available online 13 September 2002
+     Esther Janse, Sieb Nooteboom and Hugo Quené      
+ 58. Brainstem mechanisms for analyzing temporal patterns of echolocation 
+     sounds: a model for understanding 
+     early stages of speech processing?, In Press, Uncorrected Proof,
+     Available online 13 September 2002
+     Ellen Covey
+ 59. Auditory cortical plasticity under operation: reorganization of auditory
+     cortex induced by electric  cochlear stimulation reveals adaptation 
+     to altered sensory input statistics, In Press,
+     Uncorrected Proof, Available online 13 September 2002
+     Hubert R. Dinse, Ben Godde, Günter Reuter, Sven M. Cords and Thomas Hilger
+                   
+==============================================================================
+ FUTURE INTERSPEECH CONFERENCES
+================================
+ -Eurospeech 2003, Geneva, Switzerland,
+  Sept 1-4, 2003,   http://www.eurospeech2003.org
+
+ -ICSLP-2004 , Jeju, KOREA, OCTOBER 5-9, 2004
+------------------------------------------------------------------------------
+
+ FUTURE ISCA TUTORIAL AND RESEARCH WORKHOPS (ITRW) 
+==================================================
+  
+  Publication policy:
+  Hereunder, you will find very short announcements of future events. The
+  full call for participation appears in attached files ext#.doc or ext#.pdf
+  only once  and 
+  later referred to a previous issue of ISCApad.
+  See also our Web pages (http://www.isca-speech.org) on conferences and
+  workshops.
+
+  - CANCELED 
+    ITRW on Advanced ASR for Telecom Applications
+    Palais des Papes, Avignon, France, 27-29 November 2002  
+    NEW WEBSITE: http://lands.let.kun.nl/SMADA
+    (Click on Events and Activities)
+    (see ISCApad40)
+
+  - MMSP-02 (IEEE Signal Processing Society / ISCA)
+    2002 International Workshop on Multimedia Signal Processing
+    St. Thomas, US Virgin Islands, December 9-11, 2002
+    http://mmsp02.njit.edu
+     (see ISCApad40)
+
+ 
+  -ITRW on Multilingual Spoken Document Retrieval     
+   Macau, prior to ICASSP 2003 in Hong Kong.
+   April 4-5, 2003   (see ISCApad49)
+   http://www.se.cuhk.edu.hk/MSDR
+
+  -ISCA and IEEE Workshop on Spontaneous Speech Processing 
+   and Recognition,
+   Tokyo, April 14th-16th ,2003 
+   (after ICASSP 2003 in Hong Kong). 
+   http://www.crl.go.jp/pub/orc-speech/sspr03.html (see ISCApad49)
+
+  -ITRW NOLISP 03, Le Croisic, France, May 20-23rd , 2003
+   Non Linear Speech Processing
+   Contact: nolisp03@irisa.fr (see attached files: NOLISP03.doc)
+
+  -ISCA Tutorial and Research Workshop on Error Handling in Spoken 
+   Dialogue Systems,  August 28-31, 2003
+   Location: Hotel Roc et Neige
+   http://www.cm.be/images/intersoc/Chateau/chateaug.htm
+   Chateau-d'Oex-Vaud, Switzerland
+   http://www.skiswitzerland.com/chateau/chateau.htm
+   Workshop website: http://www.speech.kth.se/error/
+   (see ISCApad52)
+              
+   - First ITRW on AUDITORY QUALITY OF SYSTEMS
+   Akademie Mont-Cenis, Germany, 23-25 April 2003
+   Contact person: Ute Jekosch
+   Institute of Communication Acoustics
+   Ruhr-University Bochum
+   D-44780 Bochum, Germany
+   Email:  jekosch@ika.ruhr-uni-bochum.de
+   Phone:  +49 234 322 2495
+   Fax:    +49 234 321 4165
+   Web:    http://www.ruhr-uni-bochum.de/ika/
+
+  - DiSS03 Disfluency in Spontaneous Speech, Gotenburg University, 
+  September 2003 (to be convenient for participants to Eurospeech  2003 
+  in Geneva). (see ISCApad52)  
+  
+===========================================================================
+FUTURE ISCA SUPPORTED EVENTS
+============================
+   
+ -International Symposium  on Past, Present and Future of the Speech
+   Transmission Index honouring the work of Herman Steeneken and Tammo 
+   Houtgast
+   24 and 25 October 2002, Soesterberg, The Netherlands
+   http://wwww.sti-symposium.org  (see ISCApad46)
+
+  - COST275 Workshop on " The Advent of Biometrics on the Internet"
+   Rome, Italy, 7-8 November 2002
+   http://www.fub.it/cost275/rome2002/
+   Responsible: Aladdin Ariyaeeinia, Herts University, UK (see ISCApad49)
+
+ - Spoken Language Processing, TIFR, India,
+   January 9-11, 2003.
+   Contact persons: Prof. S.S.Agrawal (shyam_agrawal@indiatimes.com)
+   Dr.Samudravijaya K. (speech@tifr.res.in)
+   http://speech.tifr.res.in/wslp
+
+ -TSD 2003 International Conference on Text Speech and Dialogue,
+    September 8 - 11, 2003 (right after Eurospeech 2003)
+    Hotel Gomel, Èeské Budìjovice,Czech Republic 
+    http://www.kiv.zcu.cz/events/tsd2003/
+    Contact person: Ms. Helena Benesova
+    University of West Bohemia in Pilsen
+    Faculty of Applied Sciences
+    Department of Computer Science
+    Univerzitni 8 
+    CZ - 306 14 PLZEN Czech Republic 
+    Tel: (+420 19) 7491 212, 27 62 50 
+    Fax: (+420 19) 7491 213 
+
+
+=============================================================================
+
+FUTURE SPEECH SCIENCE AND TECHNOLOGY EVENTS
+===========================================
+   - WECOL 2002 Western Conference on Linguistics 
+    UNIVERSITY OF BRITISH COLUMBIA, VANCOUVER 
+    November 1-3, 2002
+    Abstract deadline: Friday, May 3, 2002 (see ISCApad48)
+    http://www.linguistics.ubc.ca/wecol2002.htm 
+
+  - 3ème JOURNÉE «TROUBLES D'APPRENTISSAGE DU LANGAGE ORAL ET ÉCRIT»,
+    Aix-en-Provence, le 15 novembre 2002
+    Contact person: Isabelle Marlien (isabelle.marlien@lpl.univ-aix.fr)
+    (see attached files) 
+
+  - 8th INTERNATIONAL SYMPOSIUM ON SOCIAL COMMUNICATION
+    Center for applied linguistics
+    Santiago de Cuba
+    January 20-24, 2003
+    Dr. Eloina Miyares Bermudez
+    E-mail: leonel@lingapli.ciges.inf.cu  (see ISCApad46)
+
+  - EACL-03:  European chapter for Computational Linguistics
+    2nd Call for Workshop Proposals
+    Proposal submission deadline: October 1, 2002
+    EACL-03 will take place in Budapest, Hungary, April 12-17, 2003
+    with workshops being held on Sunday and Monday, April 13 and 14, 2003.
+    (see attached files) 
+
+  -HLT-NAACL 2003 (Human Language Technology/North American 
+    Association for Computational Linguistics)
+    http://www.hlt-naacl03.org
+    May 27-June 1, 2003
+    Edmonton, Canada  (see ISCApad52)
+
+  -Summer Workshop on Language Engineering, July 14-August 22,2003
+    The Johns Hopkins University 
+    Deadline for proposals: October 15, 2002
+    (see ISCApad52)
+
+  -XVII International Congress of Linguists,  
+    24-29 July 2003
+    Prague, Czeck Republic.
+    http://www.cil17.org
+
+  -15th ICPhS 2003, Barcelona, 3-9 August 2003
+    http://shylock.uab.es/icphs/
+    Submission deadline: September 15,2002   (see ISCApad49)
+
+   -----------------------------------------------------------------------------
+
+  
+  
+
+

@@ -1,0 +1,296 @@
+Subject: ISCApad #31
+Date: Tue, 12 Dec 2000 09:16:22 GMT
+From: Isabel Trancoso <Isabel.Trancoso@inesc.pt>
+To: isca_members@isca-speech.org
+CC: imt@weenie.inesc.pt, wgh@ikp.uni-bonn.de
+
+============================================================================
+ISCApad                        number 31                 December 12th, 2000
+============================================================================
+
+Dear ISCA members,
+
+Welcome to ISCApad #31. Here's the table of contents for this month's
+bulletin:
+
+ISCA news:
+
+- The ISCA booth at ICSLP'2000 in Beijing was visited by many attendees.
+  It included posters of future events, sample proceedings, an on-line
+  power-point display, pins and other relevant information.
+  A photo of the booth can be found at
+  http://www.isca-speech.org/photos/ICSLP0010_2.jpg
+
+- Membership package
+  ISCA's "Christmas present" will be a CDROM with several files:
+  . membership directory (1504 members)
+  . information about Eurospeech2001 - Scandinavia
+  . Workshop information
+  and of course Season's Greetings!
+  This will be distributed by the end of December to every member
+  (between Sept 99 and October 2000)
+
+- Message from the Secretary about subscribing to Speech Communication
+  (see below)
+
+Future events (see summaries below):
+
+- ISCA Tutorial and Research Workshop on:
+  Prosody in Speech Recognition and Understanding
+  The Molly Pitcher Inn, Red Bank NJ
+  October 22-24, 2001
+  http://ssli.ee.washington.edu/conferences/prosody
+
+- Call for bids for ICSLP'2004
+  http://www.icslp.org
+
+See also:
+
+- IMAGINATION'2001 (a contest for young innovative researchers)
+  An international jury will choose a winner who will receive a prize
+  of 5000 Euro, contributed by Hewlett-Packard European Research Labs.
+  Special event at EUROSPEECH'2001, organized by ELSNET
+  Aalborg, Denmark, September 3-7, 2001
+  http://www.elsnet.org/imagination2001
+  Deadline for receiving message of intent: March 30, 2001
+
+- International workshop on
+  Computational Models of Natural Language Argument
+  to be held in conjunction with ICCS'2001
+  San Francisco, May 28-30, 2001
+  Abstracts due 9 February 2001.
+  http://www.csc.liv.ac.uk/~floriana/CMNLA.html
+
+- 3rd International Conference on
+  AUDIO- and VIDEO-BASED BIOMETRIC PERSON AUTHENTICATION Halmstad,
+  Sweden, June 6-8, 2001
+  http://www.hh.se/avbpa
+  Paper submission deadline: January 15, 2001
+  Acceptance notification: March 1, 2001
+  Camera ready papers: April 10, 2001
+
+- BI-DIALOG 2001
+  FIFTH WORKSHOP ON THE SEMANTICS AND PRAGMATICS OF DIALOGUE
+  Bielefeld University, Germany, June 14-16 2001
+  Abstracts due 15 February 2001.
+  http://www.uni-bielefeld.de/BIDIALOG/
+
+- third workshop on
+  INFERENCE IN COMPUTATIONAL SEMANTICS
+  ICoS-3
+  Siena, Italy, June 18-20, 2001
+  Submission deadline: March 15, 2001
+  http://www.cs.cmu.edu/~kohlhase/event/icos3/
+
+- EUROLAN 2001
+  Summer Institute on
+  "Creation and Exploitation of Annotated Language Resources"
+  30 July - 11 August 2001, Romania
+  Workshop proposals due 8 Dec 2000.
+  http://www.infoiasi.ro/~eurolan2001/
+
+- HPSG-2001
+  8th International Conference on
+  Head-Driven Phrase Structure Grammar
+  Trondheim, Norway, 3-5 August 2001
+  Abstracts due 24 February 2001
+
+- ESSLLI Workshop on
+  Information Stucture, Discourse Structure and Discourse Semantics
+  Helsinki,  Finland, August 20-24, 2001
+  Submissions due by 30 March 2001.
+  http://www.cogsci.ed.ac.uk/~ivana/esslli01-wsh/
+
+- ESSLLI 2001 STUDENT SESSION
+  Helsinki, Finland, August 13-24 2001
+  Deadline: February 18, 2001
+  http://www.coli.uni-sb.de/~kris/esslli
+
+Season's Greetings from ISCA and all the best for 2001
+
+Isabel Trancoso
+
+=============================================================================
+Message from ISCA Secretary
+
+Reminder - Subscription to Speech Communication
+
+Dear ISCA Members:
+
+one of your rights as a member of ISCA is the possibility to subscribe
+to the journal Speech Communication at reduced rate [195 Dutch guilders
+plus VAT (where it applies) per year for individuals; 110
+guilders + VAT for students]. Those members whose membership will
+run out at the end of the year should have received their renewal
+invoice by now where they can check a box if they wish to subscribe to
+Speech Communication.
+
+Subscription to the journal, however, is open to any member of ISCA.
+To subscribe to Speech Communication in 2001 you must be a member
+of ISCA at some time during 2001. This means that all those who are
+a member of ISCA in January 2001 are entitled to subscribe to the
+journal in 2001.
+
+Subscription to Speech Communication is handled via the ISCA
+Secretariat but is paid directly to the publisher (Elsevier, Amsterdam).
+If you are a member in January 2001 and want to subscribe to
+Speech Communication or to extend an existing subscription, please
+send an e-mail to the ISCA Secretariat and tell us 1) that you
+want to subscribe to the journal, 2) at what rate (individual member
+or student rate), and 3) where to ship the journal (in case of
+a new subscription or if your address has changed). Please
+remember that the subscription period for Speech Communication always
+coincides with a calendar year although ISCA membership, due to
+the monthly membership scheme, may differ from that.
+
+I wish you a pleasant Christmas and a happy and successful
+New Year 2001.
+
+Sincerely,
+Wolfgang Hess, Secretary, ISCA
+
+=============================================================================
+                ISCA Tutorial and Research Workshop on:
+         Prosody in Speech Recognition and Understanding
+
+                Advance Notice and Call for Participation
+
+                        The Molly Pitcher Inn
+                        Red Bank NJ
+
+                        October 22-24, 2001
+        http://ssli.ee.washington.edu/conferences/prosody
+
+Aims:
+While there is a long tradition of experimentation with the use of
+prosodic information in speech recognition, these experiments have
+been largely unsuccessful from the point of view of improving
+transcription accuracy.  However, more recently, there have been
+renewed and more successful efforts to find ways of incorporating
+prosodic information into a wider variety of ASR-related tasks, such
+as identifying speech acts, locating 'important' words and phrases,
+improving rejection accuracy, finding topic segment boundaries,
+locating and processing disfluencies, identifying user corrections,
+identifying speakers and languages, detecting speaker emotions, and so
+on.  For all of these research areas, the collection of appropriate
+corpora and the development of useful prosodic labeling schemes for
+them have been critical.
+
+This workshop will focus on new ways to use prosodic information to
+enhance speech recognition/understanding and supporting tasks.  Papers
+on speech technologies and their applications involving any aspect of
+prosody in recognition and understanding are encouraged.  We
+especially encourage papers on prosody in:
+
+        * language modeling
+        * acoustic modeling
+        * lexicon design
+        * confidence modeling (e.g. improving rejection)
+        * identifying speech acts
+        * analyzing user corrections
+        * identifying disfluencies
+        * topic and discourse segmentation
+        * speaker identification
+        * identifying speaker emotions
+        * prosodic labeling conventions and corpus collection
+
+Important Dates:
+Submissions due: April 13, 2001
+Notification of Acceptance: June 1, 2001
+Deadline for Early Registration: June 15, 2001
+Deadline for Regular Registration: July 15, 2001
+Workshop: October 22-24, 2001
+
+Workshop Location:
+The Molly Pitcher Inn (http://www.mollypitcher.com) is a waterfront
+inn, located on the Navasink River in Red Bank NJ, part of the New
+Jersey Shore region.  It is convenient to boating and beaches, with
+good public transportation to New York City and convenient to Newark
+Airport.
+
+Accommodation and Registration Fees:  TBA
+
+Proceedings:
+Workshop proceedings will be available upon registration at the
+conference center and subsequently on the workshop web site.
+
+Language:
+The official language of the workshop will be English.
+
+Organizing Committee:
+        Michiel Bacchiani, AT&T Labs -- Research
+        Julia Hirschberg, AT&T Labs -- Research
+        Diane Litman, AT&T Labs -- Research
+        Mari Ostendorf, University of Washington
+
+International Scientific Committee:
+James Allen, University of Rochester
+Peter Heeman, Oregon Graduate Institute
+Allen Gorin, AT&T Labs -- Research
+Keikichi Hirose, University of Tokyo, Japan
+Dan Jurafsky, University of Colorado at Boulder
+Gina Levow, University of Maryland at College Park
+Elmar Noeth, Erlangen University
+Richard Rose, AT&T Labs -- Research
+Chilin Shih, Bell Laboratories
+Elizabeth Shriberg, SRI International and ICSI
+Andreas Stolcke, SRI International and ICSI
+Marc Swerts, IPO and CNTS
+Paul Taylor, Edinburgh University
+Colin Wightman, MSUS
+
+=============================================================================
+      PERMANENT COUNCIL FOR THE ORGANISATION OF INTERNATIONAL
+        CONFERENCES ON SPOKEN LANGUAGE PROCESSING (ICSLP)
+
+               WWW Home Page -  http://www.icslp.org
+
+         *****************************************************
+         *                                                   *
+         *           Call for bids for ICSLP'2004            *
+         *                                                   *
+         *****************************************************
+
+ The Permanent Council for the Organization of International
+ Conferences on Spoken Language Processing (PC-ICSLP) calls for bids
+ to convene the 8th conference in the ICSLP series, also designated as
+ INTERSPEECH'2004, currently scheduled to take place in the latter
+ half of 2004.  This will follow the last ICSLP conference which was
+ organized in Beijing, China in October 2000, and the next one
+ ICSLP'2002 (INTERSPEECH'2002) in Denver, USA.
+
+ The selection criteria that will be used to evaluate bids are posted on
+ the WWW Home Page of the Permanent Council http://www.icslp.org
+ All bids should specifically address the details of the selection
+ criteria.
+
+ Potential bidders should take into account the fact that, at its
+ recent meeting in Beijing, the PC-ICSLP voted unanimously to accept
+ an offer from the International Speech Communication Association
+ (ISCA) to provide the same financial and organisational support to
+ ICSLP conferences as they do to the Eurospeech series (subject to
+ local needs).  Bidders may refer to
+ http://www.isca-speech.org/guidelinesEurospeech.html for more
+ information on ISCA's procedures.
+
+ The deadline for receipt of bid documents (electronic form) by the
+ Council Secretary is February 28th, 2001.  Notification of an
+ intention to bid should be directed to the Council Secretary as soon
+ as possible.
+
+ Bids will be considered by the Permanent Council in April 2001.
+ Please Reply to Council Secretary by EMAIL: Isabel.Trancoso@inesc.pt
+
+=============================================================================
+All additional information at the ISCA web-site:
+http://www.isca-speech.org
+
+The ISCA secretariat can be contacted at: info@isca-speech.org
+Requests concerning membership, Speech Communication and ordering
+Proceedings should be forwarded to the Secretariat.
+
+For message distribution at ISCA list contact:
+public@isca-speech.org
+Short messages will be forwarded on a monthly scheme basis to all ISCA
+members.
+============================================================================

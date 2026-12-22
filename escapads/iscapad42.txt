@@ -1,0 +1,188 @@
+=======================================================================
+ISCApad number 42   Dec.  4th , 2001
+=======================================================================
+
+Dear ISCA members,
+
+Welcome to ISCApad#42. It comes 20 days late due to a private life
+accident of the editor. As a consequence
+the amount of information is higher than usual. I apologize for that but
+December issue will certainly be thinner. The presentation is a little
+bit modified: concise information is displayed in the body of this mail
+while detailed information is in the attached files either .doc or .pdf.
+The regular date of issue will still remain the first week of each
+month. Do not forget to send the information
+you want to display for the members in time to be included (last week of
+each month).
+The purpose of ISCApad is to inform you about the life of your
+association and on
+the activities of the international speech science and technology
+community.
+
+TABLE OF CONTENTS
+=================
+*ISCA News
+*Journals
+*Books
+*Education
+*Future events
+* Appended detailed informations.
+
+=======================================================================
+ISCA NEWS
+=========
+
+- Organizers of ITRW workshops and ISCA and ISCA supported conferences
+are also invited to publish a short report after the event.
+
+- Proceedings of the ITRW and ISCA-conferences can be ordered at the
+secretariat of ISCA info@isca-speech.org. An order form is also
+available via the ISCA website.
+
+JOURNALS
+========
+
+- Computer Speech and Language
+Special Issue on New Computational Paradigms for Acoustic Modelling in
+Speech
+Recognition - Deadline extended to 31 October 2001 (see  below)
+
+- Speech Communication
+Special Issue on Adaptation Methods in Speech Recognition.
+Submission deadline: March 1st, 2002.
+Guest editors: Dr Jean Claude Junqua, PSTL, S.Barbara and
+Prof. Chris Wellekens, Institut Eurecom, Sophia Antipolis (see below)
+
+- Eurasip Journal on Applied Signal Processing
+Special Issue on Joint Audio-Visual Speech Processing
+Submission deadline: 31 October, 2001
+Guest Editors: Chalapathy Neti, Gerasimos Potamianos (IBM T.J. Watson
+Research Ctr), Juergen Luettin (Ascom Systec AG), Eric-Vatiokotis
+Bateson
+(ATR International
+Editorial Board Representative: Prof. Tsuhan Chen, CMU, U.S.A.
+(see below)
+
+BOOKS
+======
+Improvements in Speech Synthesis
+Edited by Eric Keller, Gérard Bailly, Alex Monaghan, Jacques Terken and
+Mark Huckvale
+published 2001 by Wiley & Sons, Chichester, UK
+ISBN: 0471 49985 4, Cloth, 408 pp, £80.00 list (~US$80 street)
+Sound examples on http://www.unil.ch/imm/cost258volume/cost258volume.htm
+(see below)
+
+========================================================================
+EDUCATION
+==========
+MSc in Speech and Language Processing
+Speech Hearing and Language Research Centre
+Department of Linguistics
+Macquarie University
+Sydney, Australia(see below)
+
+FUTURE EVENTS
+=============
+
+Publication policy:
+Hereunder, you will find very short announcements of future events. The
+full call
+for participation is appended to ISCApad only once and later referred to
+a previous issue of ISCApad.
+See also our Web pages (http://www.isca-speech.org) on conferences and
+workshops.
+
+-International Workshop on
+Information Presentation and Natural Multimodal Dialogue
+Verona, Italy, 14-15 December 2001
+http://i3p-class.itc.it/events/ipnmd2001.html
+(see ISCApad40)
+
+-HLT 2002
+March 24-27, 2002
+Catamaran Resort Hotel in San Diego, California
+http://hlt2002.org. (see below)
+
+-InSTIL 2002 Symposium
+http://dbs.tay.ac.uk/instil
+Speech Technology in the Learning and Assistive Interface
+San Diego State University
+25-26 March 2002
+Advance Notice, Preliminary Registration and Call for Papers
+InSTIL is a Special Interest Group of CALICO, EUROCALL and ISCA
+and an affiliate of IALLT (see ISCApad41)
+
+-ITRW on TEMPORAL INTEGRATION IN THE PERCEPTION OF SPEECH
+Aix-en-Provence, France, 8-10 April 2002
+mailto:tips@lpl.univ-aix.fr
+http://www.lpl.univ-aix.fr/~tips
+(see ISCApad40)
+
+-The Fifth Symposium on Natural Language Processing 2002 +
+Oriental COCOSDA Workshop 2002
+Hua Hin, Prachuapkirikhan, Thailand, 9-11 May 2002
+http://kind.siit.tu.ac.th/snlp-o-cocosda2002/ or
+http://www.links.nectec.or.th/itech/snlp-o-cocosda2002/
+(see ISCApad40)
+
+-LREC 2002
+Las Palmas,
+27th May 2002-2nd June 2002  (see below)
+Please note that the deadline for the submission of proposals for oral
+and poster papers, referenced demos, panels and workshops has been
+extended to TUESDAY, 27th NOVEMBER 2001.
+
+- ITRW on MULTI-MODAL DIALOGUE IN MOBILE ENVIRONMENTS(IDS'02)
+June 17-21, 2002 , Kloster Irsee, Germany
+http://www.sigmedia.org/ids02 (see ISCApad41)
+
+-NATO Advanced study institute on Dynamics of Speech Production and
+Perception
+June 23-July 6, 2002, Il Cioccio, Italy
+Organizing Committee:
+Pierre L. Divenyi, Director
+Klára Vicsi, Co-Director
+(see below)
+
+-EUSIPCO-2002
+XI European Signal Processing Conference
+September 3-6, 2002 Toulouse, France
+http://www.tesa.prd.fr/eusipco2002/  (see below)
+
+- 7th International Workshop SPEECH AND COMPUTER (SPECOM'2002)
+02-05 September 2002
+St.-Petersburg, Russia
+E-mail: specom@mail.iias.spb.su
+http://www.spiiras.nw.ru/eng/structure/speech.htm (see ISCApas41)
+
+-ISCA Tutorial and Research Workshop
+Pronunciation Modeling and Lexicon Adaptation for Spoken Language
+Technology
+September 14-15, 2002
+Aspen Lodge, Estes Park, Colorado, USA
+http://www.clsp.jhu.edu/pmla2002/ (see below)
+
+-ITRW on Grounding in Spoken Language Understanding and Generation;
+A satellite event of ICSLP 2002
+organized by "Deb Roy" <dkroy@media.mit.edu> and "Allen Gorin"
+<algor@research.att.com>
+
+- ITRW on Advanced ASR for Telecom Applications
+Palais des Papes, Avignon, France, 27-29 November 2002
+Provisional website: http://smada.research.kpn.com
+(Click on Events and Activities)
+(see ISCApad40)
+
+- MMSP-02 (IEEE Signal Processing Society / ISCA)
+2002 International Workshop on Multimedia Signal Processing
+St. Thomas, US Virgin Islands, December 9-11, 2002
+http://mmsp02.njit.edu
+(see ISCApad40)
+
+=======================================================================
+
+Professor Christian J. Wellekens         Tel: +33 (0) 4 93 00 26 28
+Dpt Multimedia Communications            Secr:+33 (0) 4 93 00 26 33
+EURECOM,2229 route des Cretes BP193      Fax: +33 (0) 4 93 00 26 27
+F-06904 Sophia Antipolis            Web: http://www.eurecom.fr/~welleken

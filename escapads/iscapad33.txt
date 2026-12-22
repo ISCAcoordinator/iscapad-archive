@@ -1,0 +1,227 @@
+Subject: ISCApad #33
+Date: Fri, 9 Feb 2001 19:35:22 GMT
+From: Isabel Trancoso <Isabel.Trancoso@inesc.pt>
+To: isca_members@isca-speech.org
+
+============================================================================
+ISCApad                        number 33                  February 9th, 2001
+============================================================================
+
+Dear ISCA members,
+
+Welcome to ISCApad #33. Here's the table of contents of this issue:
+
+ISCA news:
+
+- Call for bids for EUROSPEECH'2005 (INTERSPEECH'2005)
+
+- Inter and cross-disciplinarity
+
+- Message from the Secretariat
+  The ISCA Secreatariat has sent all the membership cards
+  + CDROM, but some letters have been returned because of inadequate
+  addresses. Members who received nothing and wish to receive it, can
+  contact the secretariat at info@isca-speech.org and send their
+  complete address.
+
+Upcoming deadlines for ISCA ITRW workshops:
+
+- Hands-Free Speech Communication
+  http://www.slt.atr.co.jp/hsc2001/
+  Advance registration. February 28
+
+- 2001, A Speaker Odyssey - The Speaker Recognition Workshop
+  http://www.odyssey.westhost.com/
+  Paper summary. February 15
+
+- Adaptation methods in Automatic Speech Recognition
+  http://www.eurecom.fr/ITRW
+  Abstracts. February 15
+
+- Disfluency in Spontaneous Speech
+  http://www.ling.ed.ac.uk/DISS-01
+  Abstract just passed February 2, Early registration May 18
+
+- 4th ISCA Tutorial and Research Workshop on Speech Synthesis
+  http://www.ssw4.org/
+  Full and final paper submission. April 27
+
+- Prosody in Speech Recognition and Understanding
+  http://ssli.ee.washington.edu/conferences/prosody/
+  Abstract. April 13
+
+Other future events:
+
+- Special events at Eurospeech 2001 - Scandinavia (see below)
+  http://www.eurospeech2001.org
+
+- TSD'2001
+  International Conference on Text, Speech and Dialogue
+  September 10 - 13, 2001, Zelezna Ruda, Czech Republic
+  Deadline for submission of full papers: March 15, 2001
+  http://www-kiv.zcu.cz/events/tsd2001
+
+- HLT'2001
+  Human Language Technology Conferere
+  March 18-21, 2001, San Diego, California
+  http://hlt2001.org
+
+Journals (see below):
+
+- WEB-SLS: Call for PhD Summaries
+  http://www.essex.ac.uk/web-sls/
+
+ISCA Greetings,
+Isabel Trancoso
+
+=============================================================================
+Organization of Eurospeech 2005
+
+CALL FOR PROPOSALS
+
+Individuals or organizations interested in organizing Eurospeech 2005
+should submit a brief preliminary proposal by 31 July 2001 including:
+
+(a) Name and position of the proposed general chairperson,
+(b) Place (city) and information on the venue,
+(c) Conference center capacity,
+(d) Possibilities for transportation and accommodation of the delegates,
+(c) Proposed period in September 2005,
+(d) Commercial conference organizer to be employed, and
+(e) Preliminary budget.
+
+Guidelines for the preparation of the proposal are available at
+http://www.isca-speech.org under the link "Conferences".  Additional
+information can be provided by Sadaoki Furui
+(mailto:conf@isca-speech.org).
+
+Proposals should be submitted by email at the above address.
+Candidates fulfilling basic requirements will be asked to submit a
+detailed proposal by 31 October 2001.
+
+=============================================================================
+INTER- AND CROSS-DISCIPLINARITY IN ISCA
+
+As a unique international membership organization whose purpose is
+to promote all areas of science and technology relevant to speech
+communication between humans as well as between humans and machines,
+ISCA has been providing support to individuals and groups who are
+willing to take the lead in developing already recognized fields.
+The ISCA board considers, however, that it is also very important
+to identify new and budding topics/fields of future importance,
+and to provide support for their development.  In particular, we
+are eager to promote those topics/fields for which there are not
+yet enough systematic organizational efforts in existing academic
+societies because of their inter- or cross-disciplinary characters.
+The support may be made in various ways  such as; by encouraging
+interested people to start discussions on the web, by helping them
+to give lectures/seminars, to organize workshops and (special)
+sessions at Interspeech events, and to form special interest groups.
+The purpose of this questionnaire is to ask for your opinion/
+suggestion on such topics/areas which you are either willing to
+promote by your own efforts, or hoping to see them promoted by
+others. Your cooperation will be much appreciated in planning
+future activities of ISCA.
+
+Reply to ISCA board
+(to be sent to: Hiroya Fujisaki interdis@isca-speech.org)
+
+1. Your name
+
+2. Proposed name of a new topic/field (the name can be tentative,
+or can be omitted if you cannot think of a good one for the moment).
+
+3. Aim and rough description of the topic/field (less than 500 words)
+
+4. Suggested name(s) of coordinator(s) with their affiliation and
+   e-mail/postal addresses
+
+   Name:
+   Affiliation:
+   E-mail address:
+   Postal address:
+
+   Name:
+   Affiliation:
+   E-mail address:
+   Postal address:
+
+5. Names, affiliations, and e-mail/postal addresses of researchers
+who are actively involved in the above topic/field
+
+=============================================================================
+LATEST UPDATES AND INFORMATION FROM Eurospeech 2001 - Scandinavia
+
+www.eurospeech2001.org
+
+OF MAJOR IMPORTANCE FOR YOU TO NOTE IS:
+
+A paper for Eurospeech 2001 - Scandinavia must be submitted as a full
+and final paper. Please start preparing it now.
+
+The deadline for submission is March 30, 2001.
+
+Since the last ISCApad a few updates have been advertised on the
+Eurospeech 2001 Web server. This mainly concerns the special pages on
+the "Eurospeech Special Events (ESE's)" and the Satellite Workshops
+that are arranged in connection to the conference.
+
+Please note, that we are inviting prospective authors to submit papers
+to ESE's and observe that it is planned to issue special books on the
+basis of some of the ESE's. The books will be based on extended
+versions of papers presented at the ESE's. The ESE IMAGINATION2001,
+organized by ELSNET now has the possibility to contribute a paper to a
+special issue of the International Journal of Speech Technology on the
+event  (http://www.elsnet.org/imagination2001).
+
+A new Eurospeech Special Event is the Education Arena.
+
+Also note that some of the Satellite events take place in Aalborg
+just before or after the conference.
+
+We are looking forward seeing you in Aalborg in September
+
+Kind regards
+
+Paul Dalsgaard
+
+=============================================================================
+CALL FOR PhD SUMMARIES
+
+The European Student Journal of Language and Speech (WEB-SLS)
+
+The European Student Journal of Language and Speech (WEB-SLS) is pleased to
+announce the extension of its policy which now includes summaries of
+on-going PhD theses. We believe that this will enable students working in
+neighbouring topics to be informed on one-another's work and probably
+exchange ideas, experience and initiate future cooperation. Therefore, from
+now on WEB-SLS accommodates three kinds of articles:
+Summaries (up to three pages) of on-going PhDs, explaining their main
+aspects of research.
+Extended PhD summaries, formatted as regular papers with references to all
+relevant authors' publications, accepted upon supervisor confirmation only.
+Regular papers that pass through a fast review process involving at least
+two reviewers.
+
+We welcome your (or your students') contributions in the Editor-in-Chief's
+e-mail (fakotaki@wcl.ee.upatras.gr). For other more information please check
+the WEB-SLS site: <http://www.essex.ac.uk/web-sls/>
+
+Best wishes
+
+Nikos Fakotakis
+WEB-SLS Editor-in-Chief
+
+============================================================================
+All additional information at the ISCA web-site:
+http://www.isca-speech.org
+
+The ISCA secretariat can be contacted at: info@isca-speech.org
+Requests concerning membership, Speech Communication and ordering
+Proceedings should be forwarded to the Secretariat.
+
+For message distribution at ISCA list contact:
+public@isca-speech.org
+Short messages will be forwarded on a monthly scheme basis to all ISCA
+members.
+============================================================================

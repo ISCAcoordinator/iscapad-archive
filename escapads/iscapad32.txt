@@ -1,0 +1,562 @@
+Subject: ISCApad #32
+Date: Wed, 17 Jan 2001 14:41:21 GMT
+From: Isabel Trancoso <Isabel.Trancoso@inesc.pt>
+To: isca_members@isca-speech.org
+
+============================================================================
+ISCApad                        number 32                 January 17th, 2001
+============================================================================
+
+Dear ISCA members,
+
+Welcome to ISCApad #32, the first issue of the new millenium. Here's
+the table of contents of this issue:
+
+ISCA news:
+
+- Latest news form Eurospeech 2001 - Scandinavia
+  http://eurospeeech2001.org
+
+- ISCA Board meeting
+
+- Internships in speech industries and labs
+
+- The Christian Benoit Mentoring scheme.
+
+- Institutional Membership
+
+- Distribution of ISCApad #30
+
+Future events:
+
+- 4th ISCA Tutorial and Research Workshop on Speech Synthesis
+  Perthshire Scotland, August 29th - September 1st, 2001
+  http://www.ssw4.org/
+  Details on next ISCApad!
+
+- Reminder: dealine for  submitting a one-page summary - February 15th
+  ISCA Technical and Research Workshop on
+  Adaptation Methods in Automatic Speech Recognition
+  Sophia Antipolis, France
+  http://www.eurecom.fr/ITRW/
+
+- Update on the ISCA Tutorial and Research Workshop on
+  Prosody in Speech Recognition and Understanding
+  October 22-24, 2001:
+  Abstracts of no more than 800 words in length should be submitted
+  electronically by April 13.  Information about the workshop and
+  details for submssion are available at
+  http://ssli.ee.washington.edu/conferences/prosody.
+
+- Update on the Workshop
+  2001, A Speaker Odyssey - The Speaker Recognition Workshop
+  June 18-22, 2001
+  Because of the current situation in Jerusalem, the location has been
+  changed to Anogia, Crete, Greece
+  Paper proposals due: February 15th, 2001
+  http://www.odyssey.westhost.com/
+
+- ISCA supported event:
+  Models and analysis of Vocal Emissions for Biomedical Applications
+  13-15 September 2001, Firenze, Italy
+  http://www.det.unifi.it/Conferences/maveba2001/MAVEBA.htm
+
+- ASRU'01
+  2001 IEEE Automatic Speech Recognition and Understanding Workshop
+  Madonna di Campiglio (Trento), Italy, December 9 - 13, 2001
+  http://asru01.itc.it
+
+- CRAC
+  Consistent & Reliable Acoustic Cues for sound analysis
+  One-day workshop directly before Eurospeech-2001
+  Aalborg, Denmark, Sunday September 2nd, 2001
+  http://www.ee.columbia.edu/crac/
+
+- ICASSP'01 student forum
+  The deadline for the submission of abstracts for the forum has been
+  postponed to January 31, 2001.
+  http://www.icassp2001.org
+
+- ICSP'2001
+  International Conference on Speech Processing
+  TaeJon, Korea, August 22-24, 2001
+  http://www.ask.or.kr/icsp2001.html
+
+- 2nd Workshop on
+  Knowledge and Reasoning in Practical Dialogue Systems
+  Seatlle, 5 August, 2001
+  IJCAI-01 Workshop TASK-4
+  (International Joint Congress on Artificial Intelligence)
+  Endorsed by SIGDIAL
+  Deadline for submission of papers:                2 March, 2001
+  Camera-ready paper for the workshop notes:       11 April, 2001
+  http://www.ida.liu.se/~nlplab/ijcai-ws.html
+
+Theses announcements:
+
+- Albert Rilliard defended his PhD thesis (in Cognitive Sciences of
+  INPG, lab ICP- Grenoble) Dec 14th, on the tittle:
+  Vers une mesure de l'intelligibilite linguistique de la prosodie:
+  evaluation diagnostique des prosodies synthetique et naturelle
+  Towards a mesasuremnt of the linguistic de intelligibility of prosody:
+  diagnostic evaluation  of synthetic and natural prosody.
+
+Job offers (see below):
+
+- Two positions at the Swiss Federal Institute of Technology Lausanne
+  (EPFL)
+
+Finally, we would like to congratulate ISCA's Vice-President Sadaoki
+Furui on having been recently elected President of the Permanent
+Council for the Organization of International Conferences on Spoken
+Language Processing (PC-ICSLP). The new Vice-President is Tim Bunnell,
+USA. Congratulations to both.
+
+ISCA Greetings,
+Isabel Trancoso
+
+=============================================================================
+LATEST NEWS FROM Eurospeech 2001 - Scandinavia
+
+The web server of Eurospeech 2001 - Scandinavia at
+
+http://eurospeeech2001.org
+
+has been updated.
+
+It now contains information needed by authors who plan to submit
+contribution(s) to the conference, about most of the planned
+Eurospeech Special events (ESE's) and on a number of satellite
+events linked to the conference. Some of them in Aalborg,
+others at other locations.
+
+Each paper submission includes the following documents:
+
+a)      The paper in POSTSCRIPT format - mandatory
+b)      The English abstract in TEXT format - mandatory
+c)      An optional Non-English abstract in pdf- or HTML-format
+d)      An optional link to additional information relevant to
+        the paper
+
+The Web server gives detailed information on:
+
+1)      Overall information on papers submitted to a regular
+        conference session or to a dedicated ESE session
+        and to authors acceptance/rejection information
+2)      Paper preparation guidelines, including templates
+3)      Document submission guidelines
+4)      Document submission form
+
+All document handling takes place electronically, including review
+and printing of Proceedings.
+
+We therefore kindly ask all potential authors to strictly follow
+the guidelines and formats as given in the above guidelines 2) & 3).
+
+PLEASE, note that a paper submitted for review MUST be the full
+and final paper. Therefore, we encourage authors to start preparing
+their paper now, following the guidelines and templates prepared for
+you under Item 2) above.
+
+The DEADLINE is March 30, 2001.
+
+Each author/co-Author will receive the acceptance/rejection
+notification in the beginning of June - at the latest.
+
+As compared to earlier Eurospeech conferences - where authors had
+to submit extended abstracts in December - you are given almost
+three extra months for preparing the full and final paper.
+Authors further have the option to send an optional link to
+additional information relevant to the paper, e.g. where latest
+results may be referenced.
+Note that this link will be included in the CD-ROM Proceedings.
+
+We are looking forward to receive your contributions and to see
+you all in Aaalborg
+
+Kind regards
+
+Paul Dalsgaard
+
+=============================================================================
+ISCA Board meeting
+
+The last ISCA Board meeting took placed in Lisbon during the past
+weekend, hosted by Isabel Trancoso. In the next ISCApads, we'll tell
+you more about our planned activities to expand membership services
+and specially about the new activities concerning new, budding
+fields/topics, regional activities, etc.
+
+=============================================================================
+Internships in speech industries and labs
+
+Volontary summer work and mandatory internships concern most students
+in speech processing. Summer work is generally a student demand aiming
+at improving his/her perception of the industrial life, and at meeting
+their interests in speech processing for the future of their
+curriculum and at improving his/her fluency in a given language . It
+is an excellent opportunity for the company to exhibit a positive
+image for future hiring. Mandatory internships are part of the
+curriculum and mostly last several months (4-6 months and sometimes
+more). Students have to work in a research or development team and
+contribute to a realization that could be
+demonstrated. Co-publications with members of the technical staff of
+the company are elicited. To facilitate matches between the needs of
+the speech industry and the future speech scientists, ISCA-Training
+plans to create a data base of internships .  The decision to accept a
+student in the company remains strictly in the hands of the
+company. ISCA-Training invites companies to send to
+edu@isca-speech.org internship proposals with the following
+information:
+  -Company name
+  -location
+  -dates
+  -duration
+  -topic
+  -educational level required (BSc, MSc, Engineering, mid- or end of
+   curriculum)
+  -contact administrative person with full address
+  -contact technical supervisor with full address
+  -student compensation: yes or no?
+  -other supports: lodging (help or proposed at special rate), corporate
+   cafetaria, contribution to travel   expenses.
+  -AUTHORIZATION to advertize these offers on the ISCA Web site and/or
+   ISCA News (f.i. ISCAPad)
+
+=============================================================================
+The Christian Benoit Mentoring scheme.
+
+Young researchers starting a thesis or having little experience in
+paper writing and submission can receive help of seniors through the
+Christian Benoit Mentoring scheme. With the approaching deadline for
+the major ISCA event EUROSPEECH in Aalborg (Denmark), September 3-7,
+2001, there is a good opportunity to ask help in the preparation of
+the papers. There is no correlation between mentors and future
+reviewers so that use of mentors is always a good opportunity to avoid
+future rejection of papers for weak English or presentation.  Help can
+be obtained for any other future conferences, workshops devoted to
+speech and language processing (ICASSP, ICSLP, ITRW,...)  For details,
+http://www.isca-speech.org/training.html.
+
+=============================================================================
+Institutional Membership
+
+The note in ISCApad #29 about this type of membership raised some
+questions. Here 's a more clear explanation:
+
+ISCA institutional members pay 4 times the individual member fee. They
+are entitled to up to 5 reduced inscriptions fees at "each" event
+organized by ISCA (EUROSPEECH, Tutorial & Research Workshops,
+etc.). In addition, they can also benefit from one reduced annual
+subscription to the Journal Speech Communication, and receive one ISCA
+directory once a year. Please contact the Secretariat for more
+information on how to apply for institutional membership.
+
+=============================================================================
+Distribution of ISCApad #30
+
+A problem with the ISCA server in Bonn caused some email distribution
+problems which resulted in some members not having received the
+November issue of ISCApad. Sorry for that. By clicking on "News" on
+the ISCA webpage you can read the latest issue. Previous issues can be
+found under publications.
+
+=============================================================================
+MODELS AND ANALYSIS OF VOCAL EMISSIONS FOR BIOMEDICAL APPLICATIONS
+
+13-15 September 2001, Firenze, Italy
+
+We are glad to announce you that during the Conference the following
+tutorials will be held:
+
+  a.. S. Aguilera (ETSI, Madrid, ES): "Pathological voices data bases
+      for research and education purposes".
+  b.. D. Howard (Univ. of York, UK): "The real and the non-real in
+      speech measurements".
+  c.. X. Pelorson, M.Hirschberg (INPG/ENSERG, Grenoble, F - Univ. of
+      Eindhoven, NL): "Physical models of the vocal folds including
+      pathologies".
+  d.. K. Wermke, W.Mende (Univ. of Berlin, D): "The infant cry and its
+      relation to speech and language development".  Other proposals are
+      very welcome.
+
+For further information please visit the Conference web site:
+www.det.unifi.it/Conferences/maveba2001/MAVEBA.htm
+which is constantly updated.
+
+Looking forward to meeting you in Firenze next year, we send you our
+best whishes for a Merry Christmas and a Happy New Year.
+
+Claudia Manfredi and Piero Bruscaglioni
+manfredi@det.unifi.it
+manfrediclaudia@tin.it
+bruscaglioni@dffs.unifi.it
+
+============================================================================
+   2001 IEEE AUTOMATIC SPEECH RECOGNITION AND UNDERSTANDING WORKSHOP
+
+                              ASRU'01
+
+                        December 9 - 13, 2001
+                Madonna di Campiglio (Trento), Italy
+
+                         http://asru01.itc.it
+
+
+                           CALL FOR PAPERS
+
+The workshop on Automatic Speech Recognition and Understanding (ASRU)
+sponsored by the IEEE Signal Processing Society, will be held in
+December 9-13, 2001, in Madonna di Campiglio, Italy. The workshop will
+focus on recent advances and new paradigms and systems for automatic
+speech recognition and understanding.
+
+The following topics are of particular interest:
+- Wireless ASR, Distributed Speech Recognition and Hands-Free Interaction
+- ASR Robustness: Feature Extraction, Acoustic Modeling and Adaptation
+- Broadcast News, Digital Archives and Audio-Video Information Retrieval
+- Large Vocabulary: Language Modeling and Speech Understanding
+- Multilinguality and Speech-to-Speech Translation
+- Dialogue systems: Voice Agents, Applications and Field Trials
+
+Prospective authors are invited to electronically submit a full,
+camera-ready 4 page paper.  Submission instructions are provided on
+the workshop web site. Papers accepted for presentation will be
+compiled in a compact disk and distributed at the workshop.
+Attendance will be limited (about 180 participants) with priority
+given to those who submit written technical contributions.
+
+IMPORTANT DATES:
+Electronic submission of photo-ready papers    August 15, 2001
+Super early registration, before               September 1
+Notification of acceptance                     October 1
+Advance registration, before                   October 15
+(no on-site registration)
+
+WORKSHOP COMMITTEE:
+Co-Chairs:          Alex Acero (alexac@microsoft.com)
+                    Microsoft Research
+                    Maurizio Omologo (omologo@itc.it)
+                    ITC-irst
+Local Arrangements: Gianni Lazzari (lazzari@itc.it)
+                    ITC-irst
+Technical Program:  Roberto Pieraccini (roberto.pieraccini@speechworks.com)
+                    SpeechWorks
+                    Alex Potamianos (potam@research.bell-labs.com)
+                    Bell Labs - Lucent Technologies
+                    Giuseppe Riccardi (dsp3@research.att.com)
+                    AT&T Shannon Labs
+Publicity:          Jean-Luc Gauvain (gauvain@limsi.fr)
+                    LIMSI-CNRS
+Sponsorship:        Isabel Trancoso (Isabel.Trancoso@inesc.pt)
+                    INESC
+Far East Liaison:   Sadaoki Furui (furui@cs.titech.ac.jp)
+                    Tokyo Institute of Technology
+
+In cooperation with ISCA (the International Speech Communication
+Association), the workshop will allocate a limited number of student
+grants to qualified applicants. The conditions and procedure for grant
+application can be found at http://www.isca-speech.org/grants.html.
+
+For more information, please send email to asru01@itc.it or visit
+the workshop web site at http://asru01.itc.it.
+
+============================================================================
+Call for papers:                CRAC
+
+                 Consistent & Reliable Acoustic Cues
+                          for sound analysis
+
+           One-day workshop directly before Eurospeech-2001
+             Aalborg, Denmark, Sunday September 2nd, 2001
+
+   http://www.ee.columbia.edu/crac/             crac@ee.columbia.edu
+
+CRAC is concerned with finding and exploiting reliable information
+in complex and distorted acoustic mixtures.  The workshop aims to
+strengthen connections between research in robust speech recognition
+and recent techniques for separating information in acoustic mixtures.
+We invite original submissions on the following topics:
+
+ - Identifying sources and extracting information in realistic acoustic
+   environments, including:
+    - Auditory modelling         - Computational auditory scene analysis
+    - Blind source separation    - SNR estimation
+    - Confidence measures
+ - Robust speech recognition strategies, including:
+    - Missing data techniques    - Noise modeling and compensation
+    - Multi-stream recognition
+ - Applications to nonspeech acoustic sources such as musical instrument
+   segregation and identification
+ - Psychoacoustics of corrupt and noisy speech and audio perception
+ - Combinations of any of the above, such as robust speech recognition
+   based on computational auditory scene analysis
+
+The submission date for 500 word abstracts is April 30th 2001
+
+For more information, please see:  http://www.ee.columbia.edu/crac/
+
+Organizing committee:
+  Dan Ellis, Columbia University      )
+  Martin Cooke, Sheffield University  ) co-chairs
+  Frederic Berthommier, ICP Grenoble
+  Andrzej Drygajlo, Ecole Polytechnique Federale de Lausanne
+  Phil Green, Sheffield University
+  Andrew Morris, Institut Dalle Molle d'Intelligence Artificelle Perceptive
+  Hiroshi Gitchang Okuno, Science University of Tokyo
+
+(Organized as part of European Commission project RESPITE.)
+
+============================================================================
+Subject: Student Forum, ICASSP 2001
+
+Dear Colleague:
+
+I am writing to you about the Student Forum for ICASSP 2001, which
+will be held in Salt Lake City, Utah, during May 7-11, 2001.  I hope
+you have received our previous mailing about the Forum.  All relevant
+information can be found at the conference web site
+www.icassp2001.org.
+
+The deadline for the submission of abstracts for the forum has been
+postponed to January 31, 2001.  Please submit abstracts as soon as
+possible.  In keeping with the objectives of the Student Forum, we
+will try to accomodate as many presentations as possible at the event.
+You will be notified of acceptance of the abstract by February 7,
+2001.  It is required that all student forum presenters to be
+registered for the conference by February 14th in order for their
+presentation to be included in the program.
+
+If you have any questions regarding the Student Forum, please contact
+me using e-mail at dhyoun@ee.utah.edu. I look forward seeing you in
+Salt Lake City.
+
+Sincerely,
+
+Dae Hee Youn
+Student Forum Chair, ICASSP2001
+Professor, Dept. of Electrical and Electronic Engineering
+Yonsei University, Seoul, Korea 120-749
+Visiting Professor, Dept. of Electrical Engineering
+University of Utah
+Salt Lake City, UT, 84112
+
+============================================================================
+ICSP'2001
+FIRST CALL FOR PAPERS
+
+The 2001 International Conference on Speech Processing(ICSP2001) is
+the eighteenth in a series of annual conferences organized by the
+Acoustic Society of Korea(ASK) in cooperation with the IEEE Seoul
+Section, PSK, KASS, KISS, KLIPS, HCI Korea, KIPS, HES, etc.  It will
+be held on TaeJon, Korea, August 22-24, 2001.  It will include oral
+presentations and poster sessions on all aspects of the fields of
+speech processing including natural language processing, evaluation,
+analysis, synthesis, recognition, communication coding, enhancement,
+and identification processing.  Plenary sessions, invited talks, and
+tutorials on specific advanced topics will also be included in the
+program.  Oral presentations and poster sessions will be treated
+equally in terms of review process. Topics for the regular sessions
+include, but are not limited to:
+
+1. Speech Production Modeling             8. Speech Communication Techniques
+2. Speech Analysis                        9. Speech Perception
+3. Speech Coding                          10. Psychoacoustics
+4. Speech Recognition                     11. Phonetics and Phonology
+5. Speech Synthesis                       12. Experimental Phonetics
+6. Speaker Recognition                    13. Natural Language Processing
+7. Speech Enhancement                     14. Speech Signal Processing
+
+Authors are invited to submit 4 copies of a summary, not more than 3
+pages, double-spaced and typed on standard A4 paper. The title page
+should include author(s), name(s), affiliation, mailing address,
+telephone, FAX, and e-mail. Authors should indicate or two the above
+categories that best describe the topic of the paper as well as their
+preference (if any) regarding oral or poster sessions. The program
+committee will make every effort to satisfy these
+preferences. Proposals for tutorials and special sessions should be
+submitted to the corresponding chairs by March 10, 2001. Papers should
+be submitted to:
+
+ICSP'2001 Technical Program Chair
+The Acoustical Society of Korea, Room #304
+635-4 Yucksam-Dong, Kangnam-Ku, Seoul, 135-703, Korea
+Tel: +82-2-556-3513, Fax: +82-2-569-9717
+E-mail: ask@ask.or.kr
+Home page: http://www.ask.or.kr/icsp2001.html
+            http://assp.ssu.ac.kr/icsp2001.html
+
+E-mail or Home-page submissions are strongly encouraged, postal mail
+and Fax submissions are accepted.
+
+Authors Schedule
+================
+Submission of summary:            March  10, 2001
+Notification of acceptance:       May    12, 2001
+Camera-ready papers:              June   30, 2001
+
+In addition to the technical program, a great social program will be
+offered to the participants and their companies.
+
+=============================================================================
+TWO Ph.D. STUDENT POSITIONS IN MAN-ROBOT VOICE COMMUNICATION
+
+The LTS Speech Processing Group and the Institute of Robotics Systems
+offer
+two Ph.D. student positions for research in man-machine voice
+communication.
+
+The work aims at developing key components of man-machine communication
+in the case of voice enabled mobile interfaces for human guided robots.
+The objective is to integrate smart speech signal acquisition, automatic
+speech recognition and understanding, speaker verification, speech
+synthesis and dialogue systems into a realistic multi-modal man-machine
+interface for mobile service robots.
+
+TWO Ph.D. STUDENT POSITIONS IN SPEAKER RECOGNITION FOR CRIMINAL
+INVESTIGATION
+
+The LTS Speech Processing Group and  Institute of Scientific Police and
+Criminology (IPSC) of the University of Lausanne offer two Ph.D. student
+positions for research in automatic speaker recognition for criminal
+investigations.
+
+The work aims at building basic methodological and technological support
+for designing and prototyping tools for automatic speaker recognition,
+corresponding to challenges of the criminalistic real world and modern
+communication networks. The second objective of research is to create a
+common, scientifically founded methodology for automatic speaker
+recognition in forensic applications within the framework of the support
+to the justice system.
+
+These four Ph.D. student positions are funded by the Swiss National
+Science Foundation.
+The candidates, with a university degree, are expected to have good
+knowledge of digital signal processing, particularly in the domain of
+speech processing, and have a sound experience in programming. A working
+knowledge of English and French is required.
+
+Interested candidates are invited to send a CV as soon as possible to:
+
+Dr. Andrzej Drygajlo
+EPFL-DE-LTS
+CH-1015 Lausanne
+Email: Andrzej.Drygajlo@epfl.ch
+Tel.: +41 21 693 43 28
+
+             2001 International Conference on Speech Processing(ICSP2001)
+                         August 22-24, 2001, TaeJon, Korea
+
+============================================================================
+All additional information at the ISCA web-site:
+http://www.isca-speech.org
+
+The ISCA secretariat can be contacted at: info@isca-speech.org
+Requests concerning membership, Speech Communication and ordering
+Proceedings should be forwarded to the Secretariat.
+
+For message distribution at ISCA list contact:
+public@isca-speech.org
+Short messages will be forwarded on a monthly scheme basis to all ISCA
+members.
+============================================================================
